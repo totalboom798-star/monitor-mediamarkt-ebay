@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-03T17:58:17.989305+00:00",
+  "actualizado": "2026-12-04T10:14:30.394526+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3759,
+  "total_articulos": 3750,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -27,11 +27,6 @@
       "seller_id": "mediamarktlorca",
       "nombre_mostrado": null,
       "num_articulos": 91
-    },
-    {
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null,
-      "num_articulos": 58
     },
     {
       "seller_id": "mediamarktvelezmalaga",
@@ -77,6 +72,11 @@
       "seller_id": "mediamarktvallecas",
       "nombre_mostrado": null,
       "num_articulos": 48
+    },
+    {
+      "seller_id": "mediamarktalcorcon",
+      "nombre_mostrado": null,
+      "num_articulos": 47
     },
     {
       "seller_id": "mediamarktbahiadecadiz",
@@ -276,7 +276,7 @@
     {
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null,
-      "num_articulos": 28
+      "num_articulos": 27
     },
     {
       "seller_id": "mediamarktdiagonalmar",
@@ -324,6 +324,11 @@
       "num_articulos": 23
     },
     {
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null,
+      "num_articulos": 19
+    },
+    {
       "seller_id": "mediamarktfrancescmacia",
       "nombre_mostrado": null,
       "num_articulos": 19
@@ -332,11 +337,6 @@
       "seller_id": "mediamarktvalenciacolon",
       "nombre_mostrado": null,
       "num_articulos": 19
-    },
-    {
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null,
-      "num_articulos": 16
     },
     {
       "seller_id": "mediamarkttalavera",
@@ -510,6 +510,71 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "USADO Aspirador escoba - Cecotec RX50 Pet Flex, 300 AW, 780 W, 90 min",
+      "precio": 90.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/800993323404?itmmeta=01M908NA6VWXNE5JQ6V33TA720&hash=itemba7eec298c:g:DGcAAeSwvE9rEBUJ",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-bueno-aspirador-escoba-cecotec-rx70-aquapet-flex-780-w-100-min-autonomia-cepillo-hairless-xl-sin-bolsa-negrodorado-1675161.html",
+      "fecha_visto_primera_vez": "2026-12-04 10:13:17",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Impresora multifunción tinta - Epson EcoTank ET-2956, ET-2950 series",
+      "precio": 199.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/800997322194?itmmeta=01M908NA6VW5WMQ88A9Q9ANZN1&hash=itemba7f292dd2:g:kCoAAeSw0kFrEVWm",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_impresora-epson-ecotank-et-2956-inyeccion-de-tinta-wifi-escaner-y-copia-a4-blanco-1607427.html",
+      "fecha_visto_primera_vez": "2026-12-04 10:13:03",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "USADO Plancha de vapor - Rowenta Focus Excel DW5326D1, 2700 W, 200 g/min, 0.3 L",
+      "precio": 31.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/800997521779?itmmeta=01M908NA6VAJCP28VNVBT0NJAE&hash=itemba7f2c3973:g:DmkAAeSwnJ1rEWb8",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-bueno-plancha-de-vapor-rowenta-focus-excel-dw5326d1-2700-w-200-gmin-03-l-microsteam-400-hd-laser-antigoteo-antical-1577946.html",
+      "fecha_visto_primera_vez": "2026-12-04 10:12:48",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "EMBALAJE MAL Cartucho de tinta - Canon PG-540 L, 11 ml, 300 páginas, Negro",
+      "precio": 20.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/880171363557?itmmeta=01M908KEMPDDJ0QJNHZJY713JR&hash=itemccee4d2ce5:g:miEAAeSw3v1rEBMQ",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cartucho-de-tinta-canon-pg-540-l-11-ml-300-paginas-negro-1577298.html",
+      "fecha_visto_primera_vez": "2026-12-04 10:11:45",
+      "seller_id": "mediamarktalmeria",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Exprimidor - Smeg CJF-11-RDEU, 0.2 l, 70 W, Rojo brillante",
+      "precio": 143.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/137978797235?itmmeta=01M908HT258R221ERJ8K3C331W&hash=item20202d5cb3:g:QFIAAeSw0~5rDvDi",
+      "imagen_url": "https://i.ebayimg.com/images/g/QFIAAeSw0~5rDvDi/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_exprimidor-smeg-cjf-11-rdeu-02-l-70-w-rojo-brillante-1572625.html",
+      "fecha_visto_primera_vez": "2026-12-04 10:11:21",
+      "seller_id": "mediamarktalcorcon",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Portátil HP OmniBook X 14-fe0005ns Copilot+PC, 14\"2K, 32GB RAM, 1TB SSD, W11H",
       "precio": 809.0,
@@ -3277,19 +3342,6 @@
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-iphone-18-pro-max-negro-2-tb-69-oled-super-retina-xdr-5g-chip-a20-pro-siri-ai-ios-1674361.html",
       "fecha_visto_primera_vez": "2026-11-28 16:46:30",
       "seller_id": "mediamarktcolladovillalba",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "TV LED 24\" PEAQ PTV 24GH-5025C, HD Ready, Google TV, Dolby Audio, DVB-T2, Negro",
-      "precio": 119.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137969923456?itmmeta=01M8HGJ1J65CZX7H7JEPYNV1EG&hash=item201fa5f580:g:5lAAAeSw2DhrCqU1",
-      "imagen_url": "https://i.ebayimg.com/images/g/5lAAAeSw2DhrCqU1/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-led-24-peaq-ptv-24gh-5025c-hd-ready-google-tv-dolby-audio-dvb-t2-negro-1597672.html",
-      "fecha_visto_primera_vez": "2026-11-28 16:43:33",
-      "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
     },
     {
@@ -14811,45 +14863,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Set de sartenes - Tefal C42202S2A, 2 unidades, 20/26 cm,",
-      "precio": 28.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137860189311?itmmeta=01M5DE44W1S7E02NX5B6ZA7JH5&hash=item20191b8c7f:g:wiQAAeSwW~hq15Eh",
-      "imagen_url": "https://i.ebayimg.com/images/g/wiQAAeSwW~hq15Eh/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_set-de-sartenes-tefal-c42202s2a-2026-cm-para-todo-tipo-de-cocinas-aluminio-negro-1526667.html",
-      "fecha_visto_primera_vez": "2026-10-20 20:00:54",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Bolsas de aspirador - Rowenta WB3051 Wonderbag-Mini, 5 unidades, Microfibra",
-      "precio": 5.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137860156103?itmmeta=01M5DE44VZ9414R86FPZSSVWRR&hash=item20191b0ac7:g:3xYAAeSwVFFq14xz",
-      "imagen_url": "https://i.ebayimg.com/images/g/3xYAAeSwVFFq14xz/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_bolsas-de-aspirador-rowenta-wb-3051-wonderbag-mini-5-unidades-microfibra-1135969.html",
-      "fecha_visto_primera_vez": "2026-10-20 20:00:16",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Aspirador de tapicerías - Rowenta IN5011 Clean It, Limpia tapicerías y manchas,",
-      "precio": 119.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137860150068?itmmeta=01M5DE44VYD6EB5HQV5X0H7XYT&hash=item20191af334:g:H8oAAeSwAbRq14v2",
-      "imagen_url": "https://i.ebayimg.com/images/g/H8oAAeSwAbRq14v2/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_aspirador-sin-bolsa-rowenta-clean-it-in5011f0-400-w-tapicerias-quitamanchas-deposito-18l-portatil-ergonomico-accesorios-naranja-1582130.html",
-      "fecha_visto_primera_vez": "2026-10-20 19:59:26",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Set de cuchillos - Tefal Colorfood K2733S04, 3 piezas, Acero Inoxidable, Negro",
       "precio": 9.99,
       "moneda": "EUR",
@@ -14863,19 +14876,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Aspirador de mano - ok. OVR 722 WD, 350 ml, Autonomía 20 min, Wet & Dry, Negro",
-      "precio": 14.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137860183631?itmmeta=01M5DE44VYTZS8GN7P84TWTPH0&hash=item20191b764f:g:-zgAAeSwbhdq149p",
-      "imagen_url": "https://i.ebayimg.com/images/g/-zgAAeSwbhdq149p/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-bueno-aspirador-de-mano-ok-ovr-722-wd-350-ml-autonomia-20-min-wet-and-dry-negro-1608420.html",
-      "fecha_visto_primera_vez": "2026-10-20 19:58:37",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Botella - Schou 72742, 500 ml, Termo, Acero inoxidable, Negro",
       "precio": 5.99,
       "moneda": "EUR",
@@ -14885,32 +14885,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_botella-schou-72742-500-ml-termo-acero-inoxidable-negro-1573662.html",
       "fecha_visto_primera_vez": "2026-10-20 19:57:36",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Tupper - CMP Paris KAE1477, Vidrio borosilicatado, 1 l, Apto para horno",
-      "precio": 4.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137860222551?itmmeta=01M5DE44VVHRZ7FB1G0SNQTJF4&hash=item20191c0e57:g:mbwAAeSwf-xq15Si",
-      "imagen_url": "https://i.ebayimg.com/images/g/mbwAAeSwf-xq15Si/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tupper-cmp-paris-kae1477-vidrio-borosilicatado-1-l-apto-para-horno-microondas-congelador-y-lavavajillas-azul-y-transparente-1572872.html",
-      "fecha_visto_primera_vez": "2026-10-20 19:56:41",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Fregona eléctrica - Rowenta X-Clean 2 GZ2251, Wet & dry, 35 min autonomía,",
-      "precio": 169.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137860180784?itmmeta=01M5DE44VV760AJRA817BTFV48&hash=item20191b6b30:g:vpMAAeSwq69q146g",
-      "imagen_url": "https://i.ebayimg.com/images/g/vpMAAeSwq69q146g/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-fregona-electrica-rowenta-x-clean-2-gz2251-wet-and-dry-35-min-autonomia-modos-ecomax-ligera-2-en-1-1674324.html",
-      "fecha_visto_primera_vez": "2026-10-20 19:56:24",
       "seller_id": "mediamarktalcorcon",
       "nombre_mostrado": null
     },
@@ -14932,24 +14906,11 @@
       "precio": 3.99,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/137848210421?itmmeta=01M52R73B3SVF7CDN35PN5V86H&hash=item201864c3f5:g:ZHcAAeSwTaVq0fI~",
-      "imagen_url": "https://i.ebayimg.com/images/g/ZHcAAeSwTaVq0fI~/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/r~oAAeSwkjlrDvoY/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cápsulas-monodosis-starbucks-espresso-roast-10-cápsulas-compatibles-con-nespresso-1453108.html",
       "fecha_visto_primera_vez": "2026-10-16 16:22:20",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Recambio - Philips One Blade QP420/50, 2 cuchillas flexibles 360 grados",
-      "precio": 21.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137848203248?itmmeta=01M52R73B2KCW4W8MAAB9YDTMN&hash=item201864a7f0:g:SVwAAeSwtD9q0fCM",
-      "imagen_url": "https://i.ebayimg.com/images/g/SVwAAeSwtD9q0fCM/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_recambio-para-afeitadora-philips-qp42050-2-cuchillas-con-todos-los-modelos-oneblade-negro-1556313.html",
-      "fecha_visto_primera_vez": "2026-10-16 16:22:03",
       "seller_id": "mediamarktalcorcon",
       "nombre_mostrado": null
     },
@@ -14968,10 +14929,10 @@
     },
     {
       "titulo": "Cepillo eléctrico - Philips Sonicare 2100  HX3651/13, Tecnología sónica",
-      "precio": 15.99,
+      "precio": 29.99,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/137848228895?itmmeta=01M52R73B14NC03ZKDDHJEMDMS&hash=item2018650c1f:g:ezEAAeSw6z1q0fQS",
-      "imagen_url": "https://i.ebayimg.com/images/g/ezEAAeSw6z1q0fQS/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/9r8AAeSwcPprDvqo/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cepillo-electrico-philips-1100-series-hx365113-autonomia-14-dias-tecnologia-sonica-blanco-1519968.html",
@@ -15461,58 +15422,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Batidora de vaso - Moulinex Blendforce LM4358, 800 W, 1.75 L, 6 Cuchillas,",
-      "precio": 42.2,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137821722592?itmmeta=01M4BF5TCG23BTD39WWBJ3CEQW&hash=item2016d097e0:g:xzIAAeSwlxpqxiLu",
-      "imagen_url": "https://i.ebayimg.com/images/g/WYEAAeSwO-1q3ziF/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_batidora-de-vaso-moulinex-lm435810-1-75l-6-cuchillas-cristal-negro-1427905.html",
-      "fecha_visto_primera_vez": "2026-10-07 15:21:52",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Centro de planchado - Rowenta Perfect Steam Pro DG8626F0,",
-      "precio": 229.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137821755161?itmmeta=01M4BF5TCE7X0HFAF16H6N11C9&hash=item2016d11719:g:t3gAAeSwdcdqxiZx",
-      "imagen_url": "https://i.ebayimg.com/images/g/t3gAAeSwdcdqxiZx/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_centro-de-planchado-rowenta-perfect-steam-pro-dg8626f0-120-g-min-golpe-450-g-min-gris-y-verde-1427931.html",
-      "fecha_visto_primera_vez": "2026-10-07 15:20:59",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Recambio para afeitadora - Braun 64B, Compatible con afeitadoras Series 6, Negro",
-      "precio": 35.7,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137821740097?itmmeta=01M4BF5TCDXHK0FQRRTWRWQA76&hash=item2016d0dc41:g:Sv8AAeSwTMVqxiRj",
-      "imagen_url": "https://i.ebayimg.com/images/g/PYcAAeSwXQFq3zlS/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_recambio-para-afeitadora-braun-64b-compatible-con-afeitadoras-series-6-negro-1602386.html",
-      "fecha_visto_primera_vez": "2026-10-07 15:20:15",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Heladera - Moulinex Dolci, 9 Programas de postres helados, 3 tarrinas",
-      "precio": 164.7,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137821725280?itmmeta=01M4BF5TCDVQ3RCYNFB3G4H8V8&hash=item2016d0a260:g:OosAAeSwv1tqxiN9",
-      "imagen_url": "https://i.ebayimg.com/images/g/XhwAAeSwUxdq3zi7/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-heladera-moulinex-dolci-9-programas-de-postres-helados-3-tarrinas-de-tritan-14-l-600w-resultados-cremosos-1666518.html",
-      "fecha_visto_primera_vez": "2026-10-07 15:20:00",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Radiador de aceite - Cecotec ReadyWarm 9000",
       "precio": 68.99,
       "moneda": "EUR",
@@ -15912,19 +15821,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_papel-fotografico-polaroid-cartucho-de-papel-hi-print-3x3-30-hojas-1625785.html",
       "fecha_visto_primera_vez": "2026-10-01 21:02:28",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Pilas botón- ISY IBA-3032, Pack 10 pilas de botón, Litio alcalino, Plata",
-      "precio": 2.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545465875?itmmeta=01M3WM01DP3CENB30RRNX3V2X7&hash=item2992239a13:g:~44AAeSwgwVqvn3X",
-      "imagen_url": "https://i.ebayimg.com/images/g/~44AAeSwgwVqvn3X/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pilas-boton-isy-iba-3032-pack-10-pilas-de-boton-litio-alcalino-plata-1538299.html",
-      "fecha_visto_primera_vez": "2026-10-01 21:01:58",
       "seller_id": "mediamarktalmeria",
       "nombre_mostrado": null
     },
@@ -49235,19 +49131,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Estuche - Pyramid International Escudos de Harry Potter, Con cremallera,",
-      "precio": 3.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137094575966?itmmeta=01M08T2HK9PEF145WBC3S9NZYS&hash=item1feb79375e:g:LqwAAeSwOzRpxRRn",
-      "imagen_url": "https://i.ebayimg.com/images/g/LqwAAeSwOzRpxRRn/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": null,
-      "fecha_visto_primera_vez": "2026-08-17 21:30:04",
-      "seller_id": "mediamarktalcorcon",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Funda - ISY ISC-5009, Para Samsung Galaxy A23 5G, TPU, Transparente",
       "precio": 1.82,
       "moneda": "EUR",
@@ -50932,32 +50815,6 @@
       ]
     },
     {
-      "clave": "pilas botón- isy iba-3032, pack 10 pilas de botón, litio alcalino, plata",
-      "criterio": "titulo",
-      "titulo": "Pilas botón- ISY IBA-3032, Pack 10 pilas de botón, Litio alcalino, Plata",
-      "imagen_url": "https://i.ebayimg.com/images/g/-BMAAeSwtqJq~zVF/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktciudadreal",
-          "precio": 1.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/226812870727?itmmeta=01M84C6DK1QBYXKC28B3ZVBR39&hash=item34cf19c047:g:-BMAAeSwtqJq~zVF"
-        },
-        {
-          "tienda": "mediamarktalmeria",
-          "precio": 2.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/178545465875?itmmeta=01M3WM01DP3CENB30RRNX3V2X7&hash=item2992239a13:g:~44AAeSwgwVqvn3X"
-        },
-        {
-          "tienda": "mediamarkttarragona",
-          "precio": 2.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/396873457519?itmmeta=01M89H4SY8YGAX5NHGQVE6E3N4&hash=item5c67805f6f:g:V~wAAeSwhKtqtQfX"
-        }
-      ]
-    },
-    {
       "clave": "mando nintendo switch 2 - nintendo joy-con 2 (l) izquierdo, para nintendo switch",
       "criterio": "titulo",
       "titulo": "Mando Nintendo Switch 2 - Nintendo Joy-Con 2 (L) Izquierdo, Para Nintendo Switch",
@@ -51220,26 +51077,6 @@
           "precio": 9.98,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/397884618404?itmmeta=01M0K1T0C2DSFVCYRFCK91Y34X&hash=item5ca3c576a4:g:86EAAeSwntxp7178"
-        }
-      ]
-    },
-    {
-      "clave": "recambio para afeitadora - braun 64b, compatible con afeitadoras series 6, negro",
-      "criterio": "titulo",
-      "titulo": "Recambio para afeitadora - Braun 64B, Compatible con afeitadoras Series 6, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/~rMAAeSw50hqSoNE/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalfafar",
-          "precio": 29.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/298507290673?itmmeta=01M08T46VZCZ685V3D2811Z457&hash=item45806bc831:g:a54AAeSwydZqaw-J"
-        },
-        {
-          "tienda": "mediamarktalcorcon",
-          "precio": 35.7,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/137821740097?itmmeta=01M4BF5TCDXHK0FQRRTWRWQA76&hash=item2016d0dc41:g:Sv8AAeSwTMVqxiRj"
         }
       ]
     },
@@ -52647,7 +52484,7 @@
       "clave": "cepillo eléctrico - philips sonicare 2100  hx3651/13, tecnología sónica",
       "criterio": "titulo",
       "titulo": "Cepillo eléctrico - Philips Sonicare 2100  HX3651/13, Tecnología sónica",
-      "imagen_url": "https://i.ebayimg.com/images/g/ezEAAeSw6z1q0fQS/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/9r8AAeSwcPprDvqo/s-l300.webp",
       "ofertas": [
         {
           "tienda": "mediamarktcastellon",
@@ -52657,7 +52494,7 @@
         },
         {
           "tienda": "mediamarktalcorcon",
-          "precio": 15.99,
+          "precio": 29.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/137848228895?itmmeta=01M52R73B14NC03ZKDDHJEMDMS&hash=item2018650c1f:g:ezEAAeSw6z1q0fQS"
         }
@@ -53944,26 +53781,6 @@
       ]
     },
     {
-      "clave": "aspirador de mano - ok. ovr 722 wd, 350 ml, autonomía 20 min, wet & dry, negro",
-      "criterio": "titulo",
-      "titulo": "Aspirador de mano - ok. OVR 722 WD, 350 ml, Autonomía 20 min, Wet & Dry, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/-zgAAeSwbhdq149p/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalcorcon",
-          "precio": 14.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/137860183631?itmmeta=01M5DE44VYTZS8GN7P84TWTPH0&hash=item20191b764f:g:-zgAAeSwbhdq149p"
-        },
-        {
-          "tienda": "mediamarktdonosti",
-          "precio": 15.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/198516371247?itmmeta=01M1EXH5JEJQ920T40SR0EH06R&hash=item2e387f6f2f:g:EAIAAeSwDCFqYODa"
-        }
-      ]
-    },
-    {
       "clave": "apple funda de silicona con magsafe para iphone 16, azul ultramar",
       "criterio": "titulo",
       "titulo": "Apple Funda de silicona con MagSafe para iPhone 16, Azul ultramar",
@@ -53980,6 +53797,26 @@
           "precio": 39.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/198516419251?itmmeta=01M1EXH5JFDYFV25YF1MP9D1D0&hash=item2e38802ab3:g:uHkAAeSw8OVqYOl8"
+        }
+      ]
+    },
+    {
+      "clave": "exprimidor - smeg cjf-11-rdeu, 0.2 l, 70 w, rojo brillante",
+      "criterio": "titulo",
+      "titulo": "Exprimidor - Smeg CJF-11-RDEU, 0.2 l, 70 W, Rojo brillante",
+      "imagen_url": "https://i.ebayimg.com/images/g/QFIAAeSw0~5rDvDi/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcorcon",
+          "precio": 143.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/137978797235?itmmeta=01M908HT258R221ERJ8K3C331W&hash=item20202d5cb3:g:QFIAAeSw0~5rDvDi"
+        },
+        {
+          "tienda": "mediamarktdonosti",
+          "precio": 149.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/198515784773?itmmeta=01M1EXH5JF0G8TRP9A885M8S3F&hash=item2e38767c45:g:i1UAAeSwuZlqYJHb"
         }
       ]
     },
@@ -54404,26 +54241,6 @@
       ]
     },
     {
-      "clave": "aspirador de tapicerías - rowenta in5011 clean it, limpia tapicerías y manchas,",
-      "criterio": "titulo",
-      "titulo": "Aspirador de tapicerías - Rowenta IN5011 Clean It, Limpia tapicerías y manchas,",
-      "imagen_url": "https://i.ebayimg.com/images/g/BQcAAeSwZmJrCWxq/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktmataro",
-          "precio": 98.1,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/920107835047?itmmeta=01M8GGT91Y5GK09R7XGMT74X3Z&hash=itemd63ab35ea7:g:BQcAAeSwZmJrCWxq"
-        },
-        {
-          "tienda": "mediamarktalcorcon",
-          "precio": 119.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/137860150068?itmmeta=01M5DE44VYD6EB5HQV5X0H7XYT&hash=item20191af334:g:H8oAAeSwAbRq14v2"
-        }
-      ]
-    },
-    {
       "clave": "secador - philips bhd274/00 pro drycare, ionizador, thermoprotect, 2200w",
       "criterio": "titulo",
       "titulo": "Secador - Philips BHD274/00 Pro DryCare, Ionizador, Thermoprotect, 2200W",
@@ -54680,6 +54497,26 @@
           "precio": 79.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/920041378267?itmmeta=01M8S2EWM7YHRG62ESYJR15W7A&hash=itemd636bd51db:g:PoYAAeSwqj1q0J1-"
+        }
+      ]
+    },
+    {
+      "clave": "pilas botón- isy iba-3032, pack 10 pilas de botón, litio alcalino, plata",
+      "criterio": "titulo",
+      "titulo": "Pilas botón- ISY IBA-3032, Pack 10 pilas de botón, Litio alcalino, Plata",
+      "imagen_url": "https://i.ebayimg.com/images/g/-BMAAeSwtqJq~zVF/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktciudadreal",
+          "precio": 1.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/226812870727?itmmeta=01M84C6DK1QBYXKC28B3ZVBR39&hash=item34cf19c047:g:-BMAAeSwtqJq~zVF"
+        },
+        {
+          "tienda": "mediamarkttarragona",
+          "precio": 2.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/396873457519?itmmeta=01M89H4SY8YGAX5NHGQVE6E3N4&hash=item5c67805f6f:g:V~wAAeSwhKtqtQfX"
         }
       ]
     },
