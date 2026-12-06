@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-06T01:36:16.892530+00:00",
+  "actualizado": "2026-12-06T13:10:19.484011+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3759,
+  "total_articulos": 3771,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -219,7 +219,7 @@
       "num_articulos": 38
     },
     {
-      "seller_id": "mediamarktgirona",
+      "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null,
       "num_articulos": 37
     },
@@ -237,6 +237,11 @@
       "seller_id": "mediamarktvalenciaaqua",
       "nombre_mostrado": null,
       "num_articulos": 37
+    },
+    {
+      "seller_id": "mediamarktgirona",
+      "nombre_mostrado": null,
+      "num_articulos": 36
     },
     {
       "seller_id": "mediamarktciudadreal",
@@ -299,11 +304,6 @@
       "num_articulos": 26
     },
     {
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null,
-      "num_articulos": 25
-    },
-    {
       "seller_id": "mediamarktcampanar",
       "nombre_mostrado": null,
       "num_articulos": 25
@@ -339,14 +339,14 @@
       "num_articulos": 19
     },
     {
-      "seller_id": "mediamarktvalladolid",
+      "seller_id": "mediamarktalcala",
       "nombre_mostrado": null,
       "num_articulos": 16
     },
     {
-      "seller_id": "mediamarktcalafell",
+      "seller_id": "mediamarktvalladolid",
       "nombre_mostrado": null,
-      "num_articulos": 15
+      "num_articulos": 16
     },
     {
       "seller_id": "mediamarktgoya",
@@ -510,6 +510,344 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "ASUS Vivobook 16\" F1607CA-MB301 Intel Ultra7255H, 16 GB,512GB, SSO, Sin cargador",
+      "precio": 699.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/800980733443?itmmeta=01M95QHF82GTPX616CWWZPVM4V&hash=itemba7e2c0e03:g:dSMAAeSwBfJrDBJ2",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-8435056132528-asus-156-uhd-4k-intelr-coretm-i5-4-gb-512-gb-windows-10-homeorwindows-10-proorwindows-gris-128105494.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:09:10",
+      "seller_id": "mediamarktgirona",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Monitor gaming - Samsung Odyssey OLED G6 LS27DG602SUXEN, 27\",QHD,0.03ms,Max360Hz",
+      "precio": 479.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801002746040?itmmeta=01M95QHF822GV5FPDDBMKW4TB7&hash=itemba7f7bf0b8:g:xT4AAeSwR-lrEveN",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_monitor-gaming-samsung-ls27dg602suxen-27-qhd-003-ms-max-360hz-silver-141692597.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:08:55",
+      "seller_id": "mediamarktgirona",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Portátil - Acer Chromebook Plus 514 CB514-3H-R88J, 14\" WUXGA, AMD Ryzen™ 5 7520C",
+      "precio": 343.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336923346603?itmmeta=01M95Q3DRVACC922JV624QPQAJ&hash=item4e723246ab:g:1doAAeSwm7trDYVu",
+      "imagen_url": "https://i.ebayimg.com/images/g/1doAAeSwm7trDYVu/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-acer-chromebook-plus-514-cb514-3hr5jq-14-wuxga-ryzentm-5-7520c-8gb-ram-256-gb-ssd-radeontm-onboard-graphics-chromeos-sin-cargador-1624386.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:08:17",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Monitor - Samsung VIEWFINITTY S9 LS49F950UAUXEN, 49 \" DQHD, 120 Hz, 5 ms, VA",
+      "precio": 699.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336923327800?itmmeta=01M95Q3DRVE4G9CWHS3Z31BJ8D&hash=item4e7231fd38:g:~1UAAeSwf-FrDYCc",
+      "imagen_url": "https://i.ebayimg.com/images/g/~1UAAeSwf-FrDYCc/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_monitor-samsung-viewfinity-s9-s95uc-49-dqhd-5-ms-negro-161440139.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:08:02",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Ratón inalámbrico - HP 410 Ratón Bluetooth®, Batería hasta 1 año, 2000 DPI,",
+      "precio": 19.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336923120021?itmmeta=01M95Q3DRVXFE5JJ60QYNB2AGD&hash=item4e722ed195:g:5ekAAeSwFi9rDUin",
+      "imagen_url": "https://i.ebayimg.com/images/g/5ekAAeSwFi9rDUin/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_raton-inalambrico-hp-410-raton-bluetooth®-bateria-hasta-1-ano-2000-dpi-chromebook-negro-1556583.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:07:45",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Reloj deportivo - Suunto Race, Negro, 125-175 mm, 1.43\" AMOLED, +95Modos deporte",
+      "precio": 278.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336923066760?itmmeta=01M95Q3DRVHB2CNY0KGDYC94YM&hash=item4e722e0188:g:j-EAAeSwkIVrDTsn",
+      "imagen_url": "https://i.ebayimg.com/images/g/j-EAAeSwkIVrDTsn/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reloj-deportivo-suunto-race-titanium-amethyst-125-175-mm-143--143043882.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:07:29",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Smartwatch - Google Pixel Watch 4, AMOLED, 45 mm, Correa S-L, Aluminio 100%",
+      "precio": 329.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336923059513?itmmeta=01M95Q3DRV5D08C9H8AFHVAM7E&hash=item4e722de539:g:pF0AAeSwNDRrDTq1",
+      "imagen_url": "https://i.ebayimg.com/images/g/pF0AAeSwNDRrDTq1/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Smartwatch+-+Google+Pixel+Watch+4,+AMOLED,+45+mm,+Correa+S-L,+Aluminio+100%",
+      "fecha_visto_primera_vez": "2026-12-06 13:07:02",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Altavoz inalámbrico - Vieta Pro Star, 40 W, Bluetooth 5.3,IPX 7, Radio FM, Negro",
+      "precio": 38.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336920987733?itmmeta=01M95Q3DRVYERBSK07RF44JNJT&hash=item4e720e4855:g:VsoAAeSw-bFrCu~L",
+      "imagen_url": "https://i.ebayimg.com/images/g/VsoAAeSw-bFrCu~L/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_radio-despertador-vieta-vm-rf200bk-5w-altavoz-incorporado-am-fm-sw1-sw2-negro-1598847.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:06:44",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Altavoz inalámbrico - LG XBOOM Go PN1, Hasta 5 h, 3 W, Bluetooth, USB-C, Azul",
+      "precio": 19.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336920985996?itmmeta=01M95Q3DRT9X5Z3QWTZC2QYZRC&hash=item4e720e418c:g:uLQAAeSwfn9rCu9j",
+      "imagen_url": "https://i.ebayimg.com/images/g/uLQAAeSwfn9rCu9j/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_altavoz-inalambrico-lg-xboom-go-pn1-hasta-5-h-3-w-bluetooth-usb-c-jack-de-35-mm-azul-1515025.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:06:27",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Funda tablet - Xiaomi Redmi Pad SE 8.7 Cover, Negro",
+      "precio": 9.49,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919988324?itmmeta=01M95Q3DRTJ9NA8KVSD92AR45P&hash=item4e71ff0864:g:9VUAAeSwS8prCdv3",
+      "imagen_url": "https://i.ebayimg.com/images/g/9VUAAeSwS8prCdv3/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-tablet-xiaomi-redmi-pad-se-87-cover-black-1586414.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:06:12",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cámara Nintendo Switch 2 - Nintendo Planta Piraña (Switch 2), Multicolor",
+      "precio": 22.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919987664?itmmeta=01M95Q3DRT5HR4MH8PKSSBDEK6&hash=item4e71ff05d0:g:quIAAeSw1y5rCdup",
+      "imagen_url": "https://i.ebayimg.com/images/g/quIAAeSw1y5rCdup/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_camara-nintendo-switch-2-nintendo-planta-pirana-switch-2-multicolor-1598270.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:05:56",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Auriculares gaming - Sony PULSE Explore, Intraurales, Bluetooth, Tecnología",
+      "precio": 119.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919976536?itmmeta=01M95Q3DRTSFDW8QN1WJTN1212&hash=item4e71feda58:g:pdEAAeSwJDtrCdjq",
+      "imagen_url": "https://i.ebayimg.com/images/g/pdEAAeSwJDtrCdjq/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_auriculares-gaming-sony-pulse-explore-intraurales-bluetooth-tecnologia-playstation-linktm-con-funda-blanco-1604124.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:05:40",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cámara Nintendo Switch 2 - Nintendo Switch 2, USB-C, Lente gran angular,",
+      "precio": 19.9,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919947064?itmmeta=01M95Q3DRT0AC4GP3SK9A15W2N&hash=item4e71fe6738:g:N20AAeSw2A5rCc8Z",
+      "imagen_url": "https://i.ebayimg.com/images/g/N20AAeSw2A5rCc8Z/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_camara-nintendo-switch-2-nintendo-switch-2-usb-c-lente-gran-angular-sensor-imagen-alta-sensibilidad-negro-1598269.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:05:25",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Xiaomi Redmi Note 14 Pro+ 5G, Negro medianoche, 512 GB, 12 GB RAM, 6.67\" AMOLED",
+      "precio": 226.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919940037?itmmeta=01M95Q3DRSB9M2JEEJ3M0RRY9M&hash=item4e71fe4bc5:g:SSgAAeSwFTlrCcyp",
+      "imagen_url": "https://i.ebayimg.com/images/g/SSgAAeSwFTlrCcyp/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_movil-xiaomi-redmi-note-14-pro-5g-negro-medianoche-512-gb-12-gb-ram-667-amoled-15k-snapdragon-7s-gen-3-5110-mah-android-148703820.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:05:08",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Disco duro externo 6 TB - Seagate Expansion STKR6000400, HDD, 6000 GB, USB 3.0",
+      "precio": 169.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919933990?itmmeta=01M95Q3DRS99EV3MT4R9129XRV&hash=item4e71fe3426:g:TPMAAeSwdwtrCctV",
+      "imagen_url": "https://i.ebayimg.com/images/g/TPMAAeSwdwtrCctV/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_disco-duro-externo-6-tb-seagate-expansion-stkr6000400-hdd-6000-gb-usb-30-para-windows-y-mac-negro-1519477.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:04:52",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS4 Autobahn Police Simulator 3. Edición Completa",
+      "precio": 39.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919870409?itmmeta=01M95Q3DRS50G3JY99XJEG3AZP&hash=item4e71fd3bc9:g:eyoAAeSwoCVrCbfF",
+      "imagen_url": "https://i.ebayimg.com/images/g/eyoAAeSwoCVrCbfF/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps4-autobahn-police-simulator-3-edicion-completa-1643106.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:04:37",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 BALL x PIT",
+      "precio": 21.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919869650?itmmeta=01M95Q3DRSRTGD6XX2YMF8PCVJ&hash=item4e71fd38d2:g:D0EAAeSwiZ9rCbd~",
+      "imagen_url": "https://i.ebayimg.com/images/g/D0EAAeSwiZ9rCbd~/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-ball-x-pit-1620872.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:04:20",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 I hate this place Elena's Edition",
+      "precio": 25.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919863914?itmmeta=01M95Q3DRSA82N4J636QBEXDW4&hash=item4e71fd226a:g:auwAAeSw-WFrCbb6",
+      "imagen_url": "https://i.ebayimg.com/images/g/auwAAeSw-WFrCbb6/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-i-hate-this-place-elenas-edition-1618975.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:04:04",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS4 Gran Turismo 7",
+      "precio": 59.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919861351?itmmeta=01M95Q3DRSAC676V2VHM9KQFYB&hash=item4e71fd1867:g:QzgAAeSw2NhrCbZl",
+      "imagen_url": "https://i.ebayimg.com/images/g/QzgAAeSw2NhrCbZl/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps4-gran-turismo-7-1519596.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:03:48",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 Hitman: World Of Assassination (Ed. 25 Aniversario)",
+      "precio": 44.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919860927?itmmeta=01M95Q3DRR0X3PB477DBTZCR1S&hash=item4e71fd16bf:g:4GQAAeSwHwlrCbYn",
+      "imagen_url": "https://i.ebayimg.com/images/g/4GQAAeSwHwlrCbYn/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-marvels-spiderman-2-1555834.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:03:33",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 EA Sports FC™ 26",
+      "precio": 22.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919832227?itmmeta=01M95Q3DRRT2BR6CHGJH1TG1S0&hash=item4e71fca6a3:g:6jgAAeSwFVVrCa2t",
+      "imagen_url": "https://i.ebayimg.com/images/g/6jgAAeSwFVVrCa2t/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-fc26-1603606.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:03:17",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 NBA 2K26",
+      "precio": 11.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919829040?itmmeta=01M95Q3DRRMB3BBQ8S9448TG87&hash=item4e71fc9a30:g:fk0AAeSwkKtrCazf",
+      "imagen_url": "https://i.ebayimg.com/images/g/fk0AAeSwkKtrCazf/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-nba-2k26-1603782.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:03:00",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "REACONDICIONADO Seminuevo Bueno Placa inducción - Balay 3EB865ERS, 3 zonas",
+      "precio": 299.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919689980?itmmeta=01M95Q3DRR1Y0CD5NSMTM3VXPG&hash=item4e71fa7afc:g:SxcAAeSwHtNrCYnK",
+      "imagen_url": "https://i.ebayimg.com/images/g/SxcAAeSwHtNrCYnK/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-placa-induccion-balay-3eb965lr-3-zonas-zona-gigante-28-cm-control-tactil-negro-1588377.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:02:45",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Masajeador - Medisana NM-30E, Para el cuello, Cómodo y flexible, Inalámbrico",
+      "precio": 21.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336927421881?itmmeta=01M95Q3DRNZR7CZNG12H6C68YF&hash=item4e727075b9:g:6oUAAeSw7oNrEUHF",
+      "imagen_url": "https://i.ebayimg.com/images/g/6oUAAeSw7oNrEUHF/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cojin-de-masaje-medisana-nmg-850-plata-133609745.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:01:47",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 Assassins Creed: Shadows",
+      "precio": 24.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919871050?itmmeta=01M95Q3DRNE6R4MV3PEYE9YFH8&hash=item4e71fd3e4a:g:XNEAAeSw45VrCbfx",
+      "imagen_url": "https://i.ebayimg.com/images/g/XNEAAeSw45VrCbfx/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-assassins-creed-shadows-1575649.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:01:31",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 Star Wars Outlaws Ed. Estándar",
+      "precio": 12.98,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/336919836302?itmmeta=01M95Q3DRND1JVKSN625QGT057&hash=item4e71fcb68e:g:96AAAeSwfn9rCa9b",
+      "imagen_url": "https://i.ebayimg.com/images/g/96AAAeSwfn9rCa9b/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-star-wars-outlaws-ed-estandar-1573843.html",
+      "fecha_visto_primera_vez": "2026-12-06 13:01:15",
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Set de cuchillos - Jata HACC4504, Tacoma Incluido, 5x Cuchillos, Mando Polipropi",
       "precio": 19.92,
@@ -4749,32 +5087,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Cafetera de cápsulas - Krups Nescafé® Dolce Gusto® Neo, 3 packs de cápsulas comp",
-      "precio": 53.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137968420852?itmmeta=01M8FQ1DQE9Q7F1EF58KVNGEJC&hash=item201f8f07f4:g:51UAAeSwEhBrCeDD",
-      "imagen_url": "https://i.ebayimg.com/images/g/51UAAeSwEhBrCeDD/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-de-capsulas-krups-nescafer-dolce-gustor-neo-kp3801-capsulas-de-papel-smartbrew-reconocimiento-automatico-de-bebidas-blanco-1670050.html",
-      "fecha_visto_primera_vez": "2026-11-28 00:15:09",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cafetera superautomática - KRUPS My Coffee EA201B, 3 recetas de café, Táctil, Mo",
-      "precio": 199.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137968409390?itmmeta=01M8FQ1DQ7EBG3ZC8TSM61DTQV&hash=item201f8edb2e:g:rWQAAeSwWP5rCd1q",
-      "imagen_url": "https://i.ebayimg.com/images/g/rWQAAeSwWP5rCd1q/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-superautomatica-krups-my-coffee-ea201b-3-recetas-de-cafe-tactil-molinillo-bandeja-de-goteo-extraible-compacta-15-bares-gris-1624668.html",
-      "fecha_visto_primera_vez": "2026-11-28 00:12:51",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Smartwatch - Samsung Galaxy Watch9 BT 40mm, 1.3\", Qualcomm SW6100​, 32 GB, 2 GB",
       "precio": 279.0,
       "moneda": "EUR",
@@ -4784,19 +5096,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_smartwatch-samsung-galaxy-watch9-bt-40mm-13-qualcomm-sw6100-32-gb-2-gb-ram-390-mah-wear-os-crema-1669296.html",
       "fecha_visto_primera_vez": "2026-11-28 00:07:55",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Mochila para portátil - Targus Citygear, Pantallas entre 15.6\" y 17.3\", Negro",
-      "precio": 49.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137967785218?itmmeta=01M8FQ1BCMWA9YYJD0RR1W6ZR8&hash=item201f855502:g:SOwAAeSwkddrCZ3L",
-      "imagen_url": "https://i.ebayimg.com/images/g/SOwAAeSwkddrCZ3L/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mochila-para-portatil-targus-citygear-pantallas-entre-156-y-173-negro-1585960.html",
-      "fecha_visto_primera_vez": "2026-11-28 00:06:13",
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
     },
@@ -4814,19 +5113,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Apple Cable USB-C a MagSafe 3, 2 metros, Plata",
-      "precio": 49.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137968208571?itmmeta=01M8FQ1934H8EP3DDFTVMB44BY&hash=item201f8bcabb:g:BKgAAeSwARxrCch2",
-      "imagen_url": "https://i.ebayimg.com/images/g/BKgAAeSwARxrCch2/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-cable-usb-c-a-magsafe-3-2-metros-plata-1589875.html",
-      "fecha_visto_primera_vez": "2026-11-28 00:02:07",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Nintendo Switch 2 Metal Gear Solid: Master Collection Volume 2 (Game Key Card)",
       "precio": 44.0,
       "moneda": "EUR",
@@ -4836,19 +5122,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-metal-gear-solid-master-collection-volume-2-game-key-card-1621007.html",
       "fecha_visto_primera_vez": "2026-11-28 00:00:19",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda móvil - Samsung, Para Samsung Galaxy Z Fold8, De Silicona, Magnética, Graf",
-      "precio": 49.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137968210562?itmmeta=01M8FQ1932P98M3XYK9NP3D43V&hash=item201f8bd282:g:HE0AAeSwr31rCcid",
-      "imagen_url": "https://i.ebayimg.com/images/g/HE0AAeSwr31rCcid/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-samsung-para-samsung-galaxy-z-fold8-ultra-de-silicona-magnetica-violeta-1670186.html",
-      "fecha_visto_primera_vez": "2026-11-27 23:59:50",
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
     },
@@ -4940,32 +5213,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pc-gaming-hp-omen-35l-gt16-0144ns-intelr-coretm-ultra-5-225f-16-gb-ram-512-gb-ssd-geforce-rtxtm-5060-windows-11-home-metal-negro-sombra-1669617.html",
       "fecha_visto_primera_vez": "2026-11-27 13:38:30",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "All in one - HP OmniStudio 27-cv0001ns, 27\" Full-HD, AMD Ryzen™ 5 40, 16 GB RAM,",
-      "precio": 630.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137967097919?itmmeta=01M8EKFFEE55715JFGXXMC0YHT&hash=item201f7ad83f:g:usEAAeSwUJJrCVis",
-      "imagen_url": "https://i.ebayimg.com/images/g/usEAAeSwUJJrCVis/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_all-in-one-hp-omnistudio-27-cv0001ns-27-full-hd-amd-ryzentm-5-40-16-gb-ram-512-gb-ssd-windows-11-home-blanco-1668348.html",
-      "fecha_visto_primera_vez": "2026-11-27 13:36:41",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Altavoz de gran potencia JBL PartyBox Stage 320,240W, 18h,Portátil , Ruedas",
-      "precio": 399.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137966906852?itmmeta=01M8EKFFED7VRNQVXASW65T1MA&hash=item201f77ede4:g:Xb4AAeSw3YRrCURJ",
-      "imagen_url": "https://i.ebayimg.com/images/g/Xb4AAeSw3YRrCURJ/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_altavoz-de-suelo-jbl-partybox-stage-320-hasta-18h-de-autonomia-con-luces-negro-1571232.html",
-      "fecha_visto_primera_vez": "2026-11-27 13:36:12",
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
     },
@@ -5136,32 +5383,6 @@
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mando-ps5-fr-tec-wireless-gamepad-shadow-compatible-con-pc-inalambrico-iluminacion-rgb-altavoz-integrado-bluetooth-gris-1673574.html",
       "fecha_visto_primera_vez": "2026-11-27 00:27:51",
       "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "TV LED 43\" - Philips 43PUS7001/12, UHD 4K, Philips Pixel Precise Ultra HD, Smart",
-      "precio": 269.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137965515921?itmmeta=01M8D662JFQ4NGQQX4XV1X83JJ&hash=item201f62b491:g:u~sAAeSwyndrCJAl",
-      "imagen_url": "https://i.ebayimg.com/images/g/u~sAAeSwyndrCJAl/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-led-43-philips-43pus700112-uhd-4k-philips-pixel-precise-ultra-hd-smart-tv-dvb-t2-dolby-atmos-y-dtsx-hdr10-negro-1668290.html",
-      "fecha_visto_primera_vez": "2026-11-27 00:26:10",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "TV LED 55\" - Philips 55PUS7001/12, UHD 4K, Philips Pixel Precise Ultra HD, Smart",
-      "precio": 349.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137965526117?itmmeta=01M8D662JEZR2GAV1CHSNM22YM&hash=item201f62dc65:g:tfAAAeSw-ltrCJJl",
-      "imagen_url": "https://i.ebayimg.com/images/g/tfAAAeSw-ltrCJJl/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-led-55-philips-55pus700112-uhd-4k-philips-pixel-precise-ultra-hd-smart-tv-dvb-t2-dolby-atmos-y-dtsx-hdr10-negro-1668292.html",
-      "fecha_visto_primera_vez": "2026-11-27 00:25:55",
-      "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
     },
     {
@@ -7375,19 +7596,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Barra de sonido - Samsung HW-Q990F/ZF, Bluetooth, 756 W, Subwoofer y Dolby Atmos",
-      "precio": 799.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336905996969?itmmeta=01M82XKNZCATSVWRM93C23AVW2&hash=item4e71298aa9:g:X2EAAeSw6TNq~z5b",
-      "imagen_url": "https://i.ebayimg.com/images/g/fQwAAeSwnbBrBtWT/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-barra-de-sonido-samsung-hw-q990fzf-bluetooth-756-w-subwoofer-y-dolby-atmos-inalambrico-1114-canales-wifi-1607682.html",
-      "fecha_visto_primera_vez": "2026-11-23 00:42:29",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Barbero - Braun Series 9 BT9520, 7 Accesorios para barba, 52 ajustes de longitud",
       "precio": 72.0,
       "moneda": "EUR",
@@ -9078,32 +9286,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Xiaomi Pad 8, 11.2\" 3.2K 144Hz, 8GB RAM, 128GB Snapdragon 8s Gen 4, Gray",
-      "precio": 349.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/800870782710?itmmeta=01M7Z0SJGV9Y370B9219BN295K&hash=itemba779e56f6:g:9S0AAeSwXx5q6bH5",
-      "imagen_url": null,
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_xiaomi-pad-8-128-gb-gray-112-32k-8-gb-ram-snapdragon-8s-gen-4-tablet-hyperos-172086229.html",
-      "fecha_visto_primera_vez": "2026-11-21 12:21:25",
-      "seller_id": "mediamarktgirona",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Xiaomi Pad 8, 11.2\" 3.2K 144Hz, 8GB RAM, 128GB, Snapdragon 8s Gen 4, Gray",
-      "precio": 379.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/800870794608?itmmeta=01M7Z0SJGTG3CYC0FYF2RM0H0D&hash=itemba779e8570:g:~hYAAeSwFhRq6bMf",
-      "imagen_url": null,
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_xiaomi-pad-8-128-gb-gray-112-32k-8-gb-ram-snapdragon-8s-gen-4-tablet-hyperos-172086229.html",
-      "fecha_visto_primera_vez": "2026-11-21 12:21:11",
-      "seller_id": "mediamarktgirona",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Funda eBook - Amazon, Compatible con Kindle 2022 y 2024, Tapa con imanes, Azul",
       "precio": 24.99,
       "moneda": "EUR",
@@ -9124,7 +9306,7 @@
       "imagen_url": null,
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-ebook-amazon-kindle-case-para-kindle-16gb-fina-y-ligera-plegable-tela-verde-laurel-1584173.html",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-ebook-amazon-53-106873-graphite-190224678.html",
       "fecha_visto_primera_vez": "2026-11-21 12:20:29",
       "seller_id": "mediamarktgirona",
       "nombre_mostrado": null
@@ -13674,7 +13856,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/QIYAAeSw9ONq1j~u/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_accesorios-ps5-ardistel-blanco-138827731.html",
       "fecha_visto_primera_vez": "2026-10-27 14:16:48",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
@@ -13758,19 +13940,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "TV LED 27\" - Samsung The Movingstyle UE27LSM7FAXXXE, QHD, Touch Interaction",
-      "precio": 799.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336852326468?itmmeta=01M5YVH0GB3CH978865VWBY7PN&hash=item4e6df69844:g:YVIAAeSw2uxq1hu8",
-      "imagen_url": "https://i.ebayimg.com/images/g/e28AAeSwO75q-Fo8/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-led-27-samsung-the-movingstyle-ue27lsm7faxxxu-qhd-touch-interaction-movable-screen-nq4-ai-gen2-smart-tv-blanco-1606887.html",
-      "fecha_visto_primera_vez": "2026-10-27 14:16:48",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cable USB a USB-C - Ardistel Cable USB-C, Para mando PS5, 3 metros, Negro",
       "precio": 4.99,
       "moneda": "EUR",
@@ -13791,7 +13960,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/wscAAeSw4sdq1kFM/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_bombilla-7h-sevenon-57408-e27-6-w-220-240-v-4000-k-eficiencia-energetica-f-blanco-171955410.html",
       "fecha_visto_primera_vez": "2026-10-27 14:16:48",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
@@ -31732,19 +31901,6 @@
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": null,
-      "fecha_visto_primera_vez": "2026-08-18 10:46:54",
-      "seller_id": "mediamarktgirona",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Consola retro - MyArcade Anbernic Retro RG34XX, 32GB, Glacier SIN JUEGOS",
-      "precio": 59.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/389389795817?itmmeta=01M0A7PDA6M8M47SRFMGAAR8EM&hash=item5aa970c1e9:g:DbwAAeSwdqlqUR9R",
-      "imagen_url": "https://i.ebayimg.com/images/g/DbwAAeSwdqlqUR9R/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_consola-retro-myarcade-anbernic-retro-rg34xx-32gb-1gb-ram-lpddr4-pantalla-ips-de-4-3200mah-pantalla-ips-4-wifi-y-bluetooth-glacier-1593620.html",
       "fecha_visto_primera_vez": "2026-08-18 10:46:54",
       "seller_id": "mediamarktgirona",
       "nombre_mostrado": null
@@ -51198,6 +51354,26 @@
       ]
     },
     {
+      "clave": "cámara nintendo switch 2 - nintendo planta piraña (switch 2), multicolor",
+      "criterio": "titulo",
+      "titulo": "Cámara Nintendo Switch 2 - Nintendo Planta Piraña (Switch 2), Multicolor",
+      "imagen_url": "https://i.ebayimg.com/images/g/quIAAeSw1y5rCdup/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 22.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336919987664?itmmeta=01M95Q3DRT5HR4MH8PKSSBDEK6&hash=item4e71ff05d0:g:quIAAeSw1y5rCdup"
+        },
+        {
+          "tienda": "mediamarktalfafar",
+          "precio": 22.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/298229792933?itmmeta=01M08T46VZNHCWRBYNZ5F9RGWS&hash=item456fe180a5:g:wX0AAeSwXiNqayqj"
+        }
+      ]
+    },
+    {
       "clave": "accesorio aspirador - scanpart 1190000112, 3 piezas, diámetro de 35 mm, negro",
       "criterio": "titulo",
       "titulo": "Accesorio aspirador - Scanpart 1190000112, 3 piezas, Diámetro de 35 mm, Negro",
@@ -53418,6 +53594,26 @@
       ]
     },
     {
+      "clave": "cámara nintendo switch 2 - nintendo switch 2, usb-c, lente gran angular,",
+      "criterio": "titulo",
+      "titulo": "Cámara Nintendo Switch 2 - Nintendo Switch 2, USB-C, Lente gran angular,",
+      "imagen_url": "https://i.ebayimg.com/images/g/rYAAAeSwrsFqVRXp/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktsanjuanaznalfarache",
+          "precio": 18.8,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/358791402977?itmmeta=01M0EJMG57XX81T4J98Y2EAMYA&hash=item5389a255e1:g:rYAAAeSwrsFqVRXp"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 19.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336919947064?itmmeta=01M95Q3DRT0AC4GP3SK9A15W2N&hash=item4e71fe6738:g:N20AAeSw2A5rCc8Z"
+        }
+      ]
+    },
+    {
       "clave": "gafas de realidad virtual - meta quest 3, 512 gb, resolución 4k, blanco",
       "criterio": "titulo",
       "titulo": "Gafas de realidad virtual - Meta Quest 3, 512 GB, Resolución 4K, Blanco",
@@ -54178,6 +54374,26 @@
       ]
     },
     {
+      "clave": "ps5 ball x pit",
+      "criterio": "titulo",
+      "titulo": "PS5 BALL x PIT",
+      "imagen_url": "https://i.ebayimg.com/images/g/D0EAAeSwiZ9rCbd~/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 21.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336919869650?itmmeta=01M95Q3DRSRTGD6XX2YMF8PCVJ&hash=item4e71fd38d2:g:D0EAAeSwiZ9rCbd~"
+        },
+        {
+          "tienda": "mediamarktmalagaplazamayor",
+          "precio": 22.49,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/318861820614?itmmeta=01M2RE86GW3KCYTBXQEM35B6Z3&hash=item4a3da542c6:g:DooAAeSw2lNqpYYS"
+        }
+      ]
+    },
+    {
       "clave": "correa - meta elite strap, para meta quest 3, blanco",
       "criterio": "titulo",
       "titulo": "Correa - Meta Elite Strap, Para Meta Quest 3, Blanco",
@@ -54334,6 +54550,26 @@
           "precio": 47.61,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/920017087444?itmmeta=01M4E20DGX1BYV52DF3BX8BBGW&hash=itemd6354aabd4:g:EZsAAeSws4FqxiFh"
+        }
+      ]
+    },
+    {
+      "clave": "ps4 gran turismo 7",
+      "criterio": "titulo",
+      "titulo": "PS4 Gran Turismo 7",
+      "imagen_url": "https://i.ebayimg.com/images/g/pmgAAeSwhNRqymas/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktcordoba",
+          "precio": 45.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/920017087619?itmmeta=01M4E20DGY1NHE00PKBN7D48V1&hash=itemd6354aac83:g:MT4AAeSwutRqxiFi"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 59.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336919861351?itmmeta=01M95Q3DRSAC676V2VHM9KQFYB&hash=item4e71fd1867:g:QzgAAeSw2NhrCbZl"
         }
       ]
     },
@@ -54558,26 +54794,6 @@
       ]
     },
     {
-      "clave": "mochila para portátil - targus citygear, pantallas entre 15.6\" y 17.3\", negro",
-      "criterio": "titulo",
-      "titulo": "Mochila para portátil - Targus Citygear, Pantallas entre 15.6\" y 17.3\", Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/SOwAAeSwkddrCZ3L/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalcala",
-          "precio": 49.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/137967785218?itmmeta=01M8FQ1BCMWA9YYJD0RR1W6ZR8&hash=item201f855502:g:SOwAAeSwkddrCZ3L"
-        },
-        {
-          "tienda": "mediamarktlorca",
-          "precio": 49.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318898714581?itmmeta=01M7Z0YSRP078XC1SA8R3Z0AEA&hash=item4a3fd837d5:g:5LYAAeSw6k5q5ISn"
-        }
-      ]
-    },
-    {
       "clave": "sartén - tefal excellence jordi cruz g3201943, wok, 28 cm, revestimiento antiadh",
       "criterio": "titulo",
       "titulo": "Sartén - Tefal Excellence Jordi Cruz G3201943, Wok, 28 cm, Revestimiento antiadh",
@@ -54658,26 +54874,6 @@
       ]
     },
     {
-      "clave": "apple cable usb-c a magsafe 3, 2 metros, plata",
-      "criterio": "titulo",
-      "titulo": "Apple Cable USB-C a MagSafe 3, 2 metros, Plata",
-      "imagen_url": "https://i.ebayimg.com/images/g/kTEAAeSwsUFq0KK5/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktvelezmalaga",
-          "precio": 39.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/920041432623?itmmeta=01M8S2EWM36MXES7JB8TE8WX8E&hash=itemd636be262f:g:kTEAAeSwsUFq0KK5"
-        },
-        {
-          "tienda": "mediamarktalcala",
-          "precio": 49.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/137968208571?itmmeta=01M8FQ1934H8EP3DDFTVMB44BY&hash=item201f8bcabb:g:BKgAAeSwARxrCch2"
-        }
-      ]
-    },
-    {
       "clave": "funda móvil - isy isc 2350, compatible con iphone 16 plus",
       "criterio": "titulo",
       "titulo": "Funda móvil - ISY ISC 2350, Compatible con iPhone 16 Plus",
@@ -54754,6 +54950,26 @@
           "precio": 55.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/158333090490?itmmeta=01M8KPNCGWG7DTJTX5XMCT9ENY&hash=item24dd633aba:g:R0QAAeSwZvtq9xFp"
+        }
+      ]
+    },
+    {
+      "clave": "ps5 ea sports fc™ 26",
+      "criterio": "titulo",
+      "titulo": "PS5 EA Sports FC™ 26",
+      "imagen_url": "https://i.ebayimg.com/images/g/6jgAAeSwFVVrCa2t/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 22.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336919832227?itmmeta=01M95Q3DRRT2BR6CHGJH1TG1S0&hash=item4e71fca6a3:g:6jgAAeSwFVVrCa2t"
+        },
+        {
+          "tienda": "mediamarkthuelva",
+          "precio": 26.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/377679554793?itmmeta=01M93J7NMCYW21PBDJ3J17DX4W&hash=item57ef74a8e9:g:sOgAAeSw2Q9rCI~5"
         }
       ]
     }
