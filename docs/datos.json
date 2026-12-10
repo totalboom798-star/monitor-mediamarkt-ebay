@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-10T02:42:13.549622+00:00",
+  "actualizado": "2026-12-10T19:25:52.753804+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3750,
+  "total_articulos": 3751,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -359,14 +359,14 @@
       "num_articulos": 12
     },
     {
-      "seller_id": "mediamarkttalavera",
+      "seller_id": "mediamarktalcala",
       "nombre_mostrado": null,
       "num_articulos": 11
     },
     {
-      "seller_id": "mediamarktalcala",
+      "seller_id": "mediamarkttalavera",
       "nombre_mostrado": null,
-      "num_articulos": 10
+      "num_articulos": 11
     },
     {
       "seller_id": "mediamarktsevillaairesur",
@@ -510,6 +510,19 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "Apple iMac(2024)24\"Retina 4.5K,Chip M4,CPU y GPU de 8 núcleos,16GB RAM,256GB SSD",
+      "precio": 1439.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/137998576623?itmmeta=01M9GPEJCVZR536FYN4RG0J5W3&hash=item20215b2bef:g:VXkAAeSwuPlrGt3B",
+      "imagen_url": "https://i.ebayimg.com/images/g/VXkAAeSwuPlrGt3B/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-imac-2024-24-retina-45k-chip-m4-cpu-de-8-nucleos-gpu-de-8-nucleos-16gb-de-ram-256-gb-de-ssd-gigabit-ethernet-plata-1596736.html",
+      "fecha_visto_primera_vez": "2026-12-10 19:22:01",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "FIRE TV STICK 4K MAX 2024",
       "precio": 99.0,
