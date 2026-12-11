@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-10T19:25:52.753804+00:00",
+  "actualizado": "2026-12-11T10:05:21.854706+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3751,
+  "total_articulos": 3753,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -139,6 +139,11 @@
       "num_articulos": 42
     },
     {
+      "seller_id": "mediamarktalmeria",
+      "nombre_mostrado": null,
+      "num_articulos": 40
+    },
+    {
       "seller_id": "mediamarktburgos",
       "nombre_mostrado": null,
       "num_articulos": 40
@@ -177,11 +182,6 @@
       "seller_id": "mediamarktparets",
       "nombre_mostrado": null,
       "num_articulos": 39
-    },
-    {
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null,
-      "num_articulos": 38
     },
     {
       "seller_id": "mediamarktcordoba",
@@ -510,6 +510,32 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "EXPOSICION LE FALTA LA TAPA DE LAS PILAS Báscula inteligente - Renpho Elis 1C,",
+      "precio": 19.98,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/880197235105?itmmeta=01M9J8WF9E8EG6RBC689P48VP3&hash=itemccefd7f1a1:g:iWoAAeSwCmNrG7v-",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_bascula-inteligente-renpho-r-a005-180-kg-negro-1667047.html",
+      "fecha_visto_primera_vez": "2026-12-11 10:03:15",
+      "seller_id": "mediamarktalmeria",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cafetera express - De'Longhi Dedica EC685.M, 1300 W, 15 bar, Thermoblock,",
+      "precio": 98.97,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/880197237409?itmmeta=01M9J8WF9D0Q53ZB779NTQTSBY&hash=itemccefd7faa1:g:x04AAeSwoydrG7xQ",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-express-de-longhi-ec-dedica-685-m-bomba-de-presión-thermoblock-1350-w-color-metal-1359168.html",
+      "fecha_visto_primera_vez": "2026-12-11 10:03:00",
+      "seller_id": "mediamarktalmeria",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Apple iMac(2024)24\"Retina 4.5K,Chip M4,CPU y GPU de 8 núcleos,16GB RAM,256GB SSD",
       "precio": 1439.0,
@@ -15465,7 +15491,7 @@
       "precio": 70.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880017244520?itmmeta=01M4Y08WW3P1DYPJRAPJZS4EWK&hash=itemcce51d8168:g:UmoAAeSwxbZqz64l",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/UmoAAeSwxbZqz64l/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_raton-gaming-logitech-g-pro-x-superlight-2-lightspeed-inalambrico-usb-320000-ppp-negro-1558281.html",
@@ -49255,7 +49281,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/ARoAAeSwgvRqdMx~/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_taza-pyramid-sonic-and-co-149886889.html",
       "fecha_visto_primera_vez": "2026-08-17 21:29:48",
       "seller_id": "mediamarktalcorcon",
       "nombre_mostrado": null
