@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-12T06:29:21.925536+00:00",
+  "actualizado": "2026-12-12T23:55:08.261506+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3890,
+  "total_articulos": 3895,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -289,6 +289,11 @@
       "num_articulos": 31
     },
     {
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null,
+      "num_articulos": 28
+    },
+    {
       "seller_id": "mediamarktjaen",
       "nombre_mostrado": null,
       "num_articulos": 28
@@ -317,11 +322,6 @@
       "seller_id": "mediamarktelche",
       "nombre_mostrado": null,
       "num_articulos": 24
-    },
-    {
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null,
-      "num_articulos": 23
     },
     {
       "seller_id": "mediamarktgrancasa",
@@ -510,6 +510,97 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "USADO Batidora de vaso - Cecotec Grand Katana 2700MAX Total Destroy B, 1800W",
+      "precio": 45.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801031860350?itmmeta=01M9PAR39BJH4QGAR7E0HX6FED&hash=itemba8138307e:g:YBIAAeSwnAhrHDf5",
+      "imagen_url": "https://i.ebayimg.com/images/g/YBIAAeSwnAhrHDf5/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-batidora-de-vaso-cecotec-grand-katana-2700max-total-destroy-b-1800w-18-l-8-cuchillas-5-veloc-1592184.html",
+      "fecha_visto_primera_vez": "2026-12-12 23:54:31",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Smartwatch - Xiaomi Watch 2 Pro, 4G, Wear OS Google, Bluetooth, Wifi",
+      "precio": 229.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801035182884?itmmeta=01M9PAR0TKSK2MNS43CQPNTPCQ&hash=itemba816ae324:g:N94AAeSwKl9rHWKt",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-excelente-smartwatch-xiaomi-watch-2-pro-4g-wear-os-google-bluetooth-wifi-bateria-hasta-55-horas-sensor-impedancia-1674135.html",
+      "fecha_visto_primera_vez": "2026-12-12 23:53:40",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Reloj deportivo - OPPO Watch X2 Mini, 335 mm, 130mm-210mm, Acero inoxidable",
+      "precio": 229.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801035188087?itmmeta=01M9PAR0TJHBVAXZWYV4GY5QEQ&hash=itemba816af777:g:pvIAAeSwc6drHWM5",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reloj-deportivo-oppo-watch-x2-mini-negro-130mm-210mm-132--157994181.html",
+      "fecha_visto_primera_vez": "2026-12-12 23:53:27",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "EXPOSICION Reproductor multimedia - Amazon Fire TV Stick 4K Select (2025), Alexa",
+      "precio": 26.9,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801035385959?itmmeta=01M9PAR0TJC9RAAEPDECZRCJXA&hash=itemba816dfc67:g:unAAAeSw-RZrHXfr",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reproductor-multimedia-amazon-fire-tv-stick-4k-select-2025-mando-por-voz-alexa-reproduce-contenido-4k-streaming-tv-gratuita-y-en-directo-negro-1608386.html",
+      "fecha_visto_primera_vez": "2026-12-12 23:53:12",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "USADA Cámara deportiva - SK8 Cam 4K, Vídeo Ultra HD, WiFi",
+      "precio": 26.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801035449627?itmmeta=01M9PAR0TJN0GH1XM7DW3WVW17&hash=itemba816ef51b:g:wykAAeSwWrNrHX4u",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cámara-deportiva-sk8-cam-4k-vídeo-ultra-hd-wifi-super-angular-pantalla-lcd-1392641.html",
+      "fecha_visto_primera_vez": "2026-12-12 23:52:59",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "USADA Olla eléctrica - Tefal CY505E All-in-one Multicooker, 1200W, 6 L",
+      "precio": 68.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801035492378?itmmeta=01M9PAR0TJKJ411SQGS0RDSZ9T&hash=itemba816f9c1a:g:BRsAAeSwIwxrHYGz",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_olla-a-presión-eléctrica-tefal-cy505e-all-in-one-multicooker-1200w-6-l-25-programas-temporizador-1448941.html",
+      "fecha_visto_primera_vez": "2026-12-12 23:52:45",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "USADA Cafetera de cápsulas - Cecotec FreeStyle Compact Dark, 4 en 1",
+      "precio": 60.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801035510941?itmmeta=01M9PAR0TJT0WKNN6VZY0ZWPZH&hash=itemba816fe49d:g:UhEAAeSwNAprHYQW",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-de-capsulas-cecotec-freestyle-compact-19-bar-06-l-1450-w-plateadonegro-1606433.html",
+      "fecha_visto_primera_vez": "2026-12-12 23:52:32",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Sistema WiFi Mesh - Mercusys Halo H50G, ‎1900 Mbps, MU-MIMO, Pack x2, Blanco",
       "precio": 61.9,
@@ -3284,7 +3375,7 @@
       "precio": 75.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801031768619?itmmeta=01M9MBPRC1HHBVA7D6XXYQSC8X&hash=itemba8136ca2b:g:1s0AAeSwryJrHFIj",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/1s0AAeSwryJrHFIj/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-robot-friegasuelos-cecotec-conga-m10-120-m-sin-enredos-doble-cepillo-lateral-plan-de-limpieza-personalizado-1611104.html",
@@ -3297,7 +3388,7 @@
       "precio": 295.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801031781665?itmmeta=01M9MBPRC1W2CKWH34ZS5V2QA5&hash=itemba8136fd21:g:QwcAAeSw-RZrHDHp",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/QwcAAeSw-RZrHDHp/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reloj-deportivo-garmin-venu-4-negro-45mm-pantalla-14-autonomia-12-dias-alineacion-del-sueno-correa-de-silicona-1607072.html",
@@ -3310,7 +3401,7 @@
       "precio": 199.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801031876154?itmmeta=01M9MBPRC1J3ZQ5N2QYCAYVWNT&hash=itemba81386e3a:g:TaAAAeSw5DVrHDnL",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/TaAAAeSw5DVrHDnL/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-excelente-smartwatch-samsung-galaxy-watch7-lte-40mm-4g-131-exynos-w1000-32gb-2gb-ram-300mah-android-verde-1675332.html",
@@ -3319,37 +3410,11 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Nothing Phone 4a Pro, Plata, 128GB, 8GB, 6.83\" AMOLED",
-      "precio": 449.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/801031927760?itmmeta=01M9MBPRC1QAASSPQ0H3EQXVQV&hash=itemba813937d0:g:hikAAeSwwORrHDyK",
-      "imagen_url": null,
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nothing-phone-4a-pro-plata-movil-android-12800-gb-8-gb-ram-683-amoled-qualcomm-snapdragon-7-gen-4-5080-mah-173973109.html",
-      "fecha_visto_primera_vez": "2026-12-12 05:31:22",
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "EXPOSICION Batidora de mano - Cecotec Power Neutron 1100MAX Cream&Crush, Titanio",
-      "precio": 20.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/801031929322?itmmeta=01M9MBPRC1CTEM70TRVVEE48ZT&hash=itemba81393dea:g:hWEAAeSweGNrHDyr",
-      "imagen_url": null,
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_batidora-de-mano-cecotec-03912-1100-w-totalmente-variable-velocidades-inox-144900219.html",
-      "fecha_visto_primera_vez": "2026-12-12 05:31:08",
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "USADO Cafetera express - Cecotec Cafelizzia 790Steel, 1350W,Calentamiento rápido",
       "precio": 55.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801032166085?itmmeta=01M9MBPRC13VXBS9M8VQB83YXV&hash=itemba813cdac5:g:BZUAAeSwDglrHFBy",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/BZUAAeSwDglrHFBy/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-excelente-cafetera-express-cecotec-cafelizzia-790-steel-1350w-calentamiento-rapido-20-bar-12-l-1-2-cafes-inox-1587121.html",
