@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-17T20:29:12.983844+00:00",
+  "actualizado": "2026-12-18T04:39:17.694064+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3873,
+  "total_articulos": 3862,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -209,11 +209,6 @@
       "num_articulos": 38
     },
     {
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null,
-      "num_articulos": 37
-    },
-    {
       "seller_id": "mediamarktgranada",
       "nombre_mostrado": null,
       "num_articulos": 37
@@ -282,6 +277,11 @@
       "seller_id": "mediamarktlugo",
       "nombre_mostrado": null,
       "num_articulos": 31
+    },
+    {
+      "seller_id": "mediamarktalmeria",
+      "nombre_mostrado": null,
+      "num_articulos": 29
     },
     {
       "seller_id": "mediamarktalcorcon",
@@ -384,11 +384,6 @@
       "num_articulos": 7
     },
     {
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null,
-      "num_articulos": 4
-    },
-    {
       "seller_id": "mediamarktsantander",
       "nombre_mostrado": null,
       "num_articulos": 4
@@ -402,6 +397,11 @@
       "seller_id": "mediamarktsplau",
       "nombre_mostrado": null,
       "num_articulos": 2
+    },
+    {
+      "seller_id": "mediamarktbadalona",
+      "nombre_mostrado": null,
+      "num_articulos": 1
     },
     {
       "seller_id": "mediamarktbarakaldo",
@@ -429,17 +429,17 @@
       "num_articulos": 0
     },
     {
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null,
+      "num_articulos": 0
+    },
+    {
       "seller_id": "mediamarktalcaladehenares",
       "nombre_mostrado": null,
       "num_articulos": 0
     },
     {
       "seller_id": "mediamarktasturias",
-      "nombre_mostrado": null,
-      "num_articulos": 0
-    },
-    {
-      "seller_id": "mediamarktbadalona",
       "nombre_mostrado": null,
       "num_articulos": 0
     },
@@ -510,6 +510,19 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "Irrigador - Oral-B Irrigador Dental, 4 accesorios, Tecnología Oxyjet, 5 Modos",
+      "precio": 62.48,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/880214723759?itmmeta=01MA3Q2GHKBV3H3C7230A3DM36&hash=itemccf0e2ccaf:g:8NUAAeSwgwRqis8m",
+      "imagen_url": "https://i.ebayimg.com/images/g/8NUAAeSwgwRqis8m/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_irrigador-oral-b-8006540841433-5-velocidades-blanco-142045345.html",
+      "fecha_visto_primera_vez": "2026-12-18 04:38:34",
+      "seller_id": "mediamarktbadalona",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Regleta inteligente - TP-Link Tapo P300 - WiFi, 3 Enchufes, USB-C , Carga rápida",
       "precio": 33.0,
@@ -1500,10 +1513,10 @@
     },
     {
       "titulo": "EXPOSICION FALTA TAPA FILTRO AIRE Secador -Rowenta Nano HY8530,Tecnología iónica",
-      "precio": 50.0,
+      "precio": 49.59,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801050646711?itmmeta=01MA0H91YX3WWWKJGZQFX1VD0K&hash=itemba8256d8b7:g:z8oAAeSw9bZrIujW",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/z8oAAeSw9bZrIujW/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_secador-de-pelo-ionico-valera-swiss-nano-9200-plus-rc-2100-w-3-niveles-temperatura-2-velocidades-negro-oro-155826676.html",
@@ -1513,10 +1526,10 @@
     },
     {
       "titulo": "EXPOSICION Reproductor multimedia - Amazon Fire TV StickHD (2026),Mando Alexa",
-      "precio": 20.0,
+      "precio": 19.83,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801050651355?itmmeta=01MA0H91YWP6FJ3SJ8F56YNHGS&hash=itemba8256eadb:g:0doAAeSwRSRrIumZ",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/0doAAeSwRSRrIumZ/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reproductor-multimedia-amazon-fire-tv-stick-hd-2026-mando-por-voz-alexa-reproduce-contenido-full-hd-streaming-tv-gratuita-y-en-directo-negro-1668396.html",
@@ -1526,7 +1539,7 @@
     },
     {
       "titulo": "Smartwatch - Xiaomi Watch 2 Pro, 4G, Wear OS Google, Bluetooth, Wifi",
-      "precio": 229.0,
+      "precio": 189.26,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801035182884?itmmeta=01M9PAR0TKSK2MNS43CQPNTPCQ&hash=itemba816ae324:g:N94AAeSwKl9rHWKt",
       "imagen_url": "https://i.ebayimg.com/images/g/N94AAeSwKl9rHWKt/s-l300.webp",
@@ -1539,7 +1552,7 @@
     },
     {
       "titulo": "Reloj deportivo - OPPO Watch X2 Mini, 335 mm, 130mm-210mm, Acero inoxidable",
-      "precio": 229.0,
+      "precio": 189.26,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801035188087?itmmeta=01M9PAR0TJHBVAXZWYV4GY5QEQ&hash=itemba816af777:g:pvIAAeSwc6drHWM5",
       "imagen_url": "https://i.ebayimg.com/images/g/pvIAAeSwc6drHWM5/s-l300.webp",
@@ -1552,7 +1565,7 @@
     },
     {
       "titulo": "EXPOSICION Reproductor multimedia - Amazon Fire TV Stick 4K Select (2025), Alexa",
-      "precio": 26.9,
+      "precio": 26.68,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801035385959?itmmeta=01M9PAR0TJC9RAAEPDECZRCJXA&hash=itemba816dfc67:g:unAAAeSw-RZrHXfr",
       "imagen_url": "https://i.ebayimg.com/images/g/unAAAeSw-RZrHXfr/s-l300.webp",
@@ -1565,7 +1578,7 @@
     },
     {
       "titulo": "USADA Cámara deportiva - SK8 Cam 4K, Vídeo Ultra HD, WiFi",
-      "precio": 26.0,
+      "precio": 25.79,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801035449627?itmmeta=01M9PAR0TJN0GH1XM7DW3WVW17&hash=itemba816ef51b:g:wykAAeSwWrNrHX4u",
       "imagen_url": "https://i.ebayimg.com/images/g/wykAAeSwWrNrHX4u/s-l300.webp",
@@ -1578,7 +1591,7 @@
     },
     {
       "titulo": "USADA Olla eléctrica - Tefal CY505E All-in-one Multicooker, 1200W, 6 L",
-      "precio": 68.0,
+      "precio": 67.44,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801035492378?itmmeta=01M9PAR0TJKJ411SQGS0RDSZ9T&hash=itemba816f9c1a:g:BRsAAeSwIwxrHYGz",
       "imagen_url": "https://i.ebayimg.com/images/g/BRsAAeSwIwxrHYGz/s-l300.webp",
@@ -1591,7 +1604,7 @@
     },
     {
       "titulo": "USADA Cafetera de cápsulas - Cecotec FreeStyle Compact Dark, 4 en 1",
-      "precio": 60.0,
+      "precio": 59.5,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801035510941?itmmeta=01M9PAR0TJT0WKNN6VZY0ZWPZH&hash=itemba816fe49d:g:UhEAAeSwNAprHYQW",
       "imagen_url": "https://i.ebayimg.com/images/g/UhEAAeSwNAprHYQW/s-l300.webp",
@@ -4373,7 +4386,7 @@
     },
     {
       "titulo": "USADO Robot friegasuelos - Cecotec Conga M10, 120 m², Sin enredos,",
-      "precio": 75.0,
+      "precio": 74.38,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801031768619?itmmeta=01M9MBPRC1HHBVA7D6XXYQSC8X&hash=itemba8136ca2b:g:1s0AAeSwryJrHFIj",
       "imagen_url": "https://i.ebayimg.com/images/g/1s0AAeSwryJrHFIj/s-l300.webp",
@@ -4386,7 +4399,7 @@
     },
     {
       "titulo": "Smartwatch - Samsung Galaxy Watch7 BT 40mm, 1.31\", Exynos W1000, 32GB, 2GB RAM",
-      "precio": 199.0,
+      "precio": 164.46,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801031876154?itmmeta=01M9MBPRC1J3ZQ5N2QYCAYVWNT&hash=itemba81386e3a:g:TaAAAeSw5DVrHDnL",
       "imagen_url": "https://i.ebayimg.com/images/g/TaAAAeSw5DVrHDnL/s-l300.webp",
@@ -4399,7 +4412,7 @@
     },
     {
       "titulo": "USADO Cafetera express - Cecotec Cafelizzia 790Steel, 1350W,Calentamiento rápido",
-      "precio": 55.0,
+      "precio": 54.55,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801032166085?itmmeta=01M9MBPRC13VXBS9M8VQB83YXV&hash=itemba813cdac5:g:BZUAAeSwDglrHFBy",
       "imagen_url": "https://i.ebayimg.com/images/g/BZUAAeSwDglrHFBy/s-l300.webp",
@@ -4412,7 +4425,7 @@
     },
     {
       "titulo": "EXPOSICION LE FALTA LA TAPA DE LAS PILAS Báscula inteligente - Renpho Elis 1C,",
-      "precio": 19.98,
+      "precio": 19.81,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880197235105?itmmeta=01M9J8WF9E8EG6RBC689P48VP3&hash=itemccefd7f1a1:g:iWoAAeSwCmNrG7v-",
       "imagen_url": "https://i.ebayimg.com/images/g/iWoAAeSwCmNrG7v-/s-l300.webp",
@@ -4425,7 +4438,7 @@
     },
     {
       "titulo": "Cafetera express - De'Longhi Dedica EC685.M, 1300 W, 15 bar, Thermoblock,",
-      "precio": 98.97,
+      "precio": 98.15,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880197237409?itmmeta=01M9J8WF9D0Q53ZB779NTQTSBY&hash=itemccefd7faa1:g:x04AAeSwoydrG7xQ",
       "imagen_url": "https://i.ebayimg.com/images/g/x04AAeSwoydrG7xQ/s-l300.webp",
@@ -5543,7 +5556,7 @@
     },
     {
       "titulo": "EXPOSICION Robot friegasuelos - Cecotec Conga X50, 50 W, 240 min autonomía",
-      "precio": 249.0,
+      "precio": 205.79,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801001378967?itmmeta=01M91C5HF8F8J93GR91N62RW7B&hash=itemba7f671497:g:cu0AAeSwAQ5rEpQ4",
       "imagen_url": "https://i.ebayimg.com/images/g/cu0AAeSwAQ5rEpQ4/s-l300.webp",
@@ -5556,7 +5569,7 @@
     },
     {
       "titulo": "USADO Aspirador escoba - Cecotec RX50 Pet Flex, 300 AW, 780 W, 90 min",
-      "precio": 90.0,
+      "precio": 89.26,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800993323404?itmmeta=01M908NA6VWXNE5JQ6V33TA720&hash=itemba7eec298c:g:DGcAAeSwvE9rEBUJ",
       "imagen_url": "https://i.ebayimg.com/images/g/DGcAAeSwvE9rEBUJ/s-l300.webp",
@@ -5569,7 +5582,7 @@
     },
     {
       "titulo": "USADO Plancha de vapor - Rowenta Focus Excel DW5326D1, 2700 W, 200 g/min, 0.3 L",
-      "precio": 31.0,
+      "precio": 30.74,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800997521779?itmmeta=01M908NA6VAJCP28VNVBT0NJAE&hash=itemba7f2c3973:g:DmkAAeSwnJ1rEWb8",
       "imagen_url": "https://i.ebayimg.com/images/g/DmkAAeSwnJ1rEWb8/s-l300.webp",
@@ -5582,7 +5595,7 @@
     },
     {
       "titulo": "EMBALAJE MAL Cartucho de tinta - Canon PG-540 L, 11 ml, 300 páginas, Negro",
-      "precio": 20.0,
+      "precio": 19.83,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880171363557?itmmeta=01M908KEMPDDJ0QJNHZJY713JR&hash=itemccee4d2ce5:g:miEAAeSw3v1rEBMQ",
       "imagen_url": "https://i.ebayimg.com/images/g/miEAAeSw3v1rEBMQ/s-l300.webp",
@@ -8922,45 +8935,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Mando Nintendo Switch 2 - Nintendo Joy-Con 2 (L) Izquierdo, Para Nintendo Switch",
-      "precio": 43.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137968387653?itmmeta=01M8FQ1936SDBFDA5R7DRWSS5J&hash=item201f8e8645:g:ricAAeSwSjVrCdp2",
-      "imagen_url": "https://i.ebayimg.com/images/g/ricAAeSwSjVrCdp2/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mando-nintendo-switch-2-nintendo-joy-con-2-l-izquierdo-para-nintendo-switch-2-vibracion-hd-2-sensor-de-raton-azul-1598263.html",
-      "fecha_visto_primera_vez": "2026-11-28 00:03:38",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Nintendo Switch 2 Metal Gear Solid: Master Collection Volume 2 (Game Key Card)",
-      "precio": 44.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137968378030?itmmeta=01M8FQ19325C1PMTYFBV13QD71&hash=item201f8e60ae:g:t9YAAeSwNvFrCdk8",
-      "imagen_url": "https://i.ebayimg.com/images/g/t9YAAeSwNvFrCdk8/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-metal-gear-solid-master-collection-volume-2-game-key-card-1621007.html",
-      "fecha_visto_primera_vez": "2026-11-28 00:00:19",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Nintendo Switch 2 Mario Tennis Fever",
-      "precio": 63.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137968378015?itmmeta=01M8FQ1931PK73VA72NDNNJNFF&hash=item201f8e609f:g:vGIAAeSw44trCdk4",
-      "imagen_url": "https://i.ebayimg.com/images/g/vGIAAeSw44trCdk4/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-mario-tennis-fever-1606693.html",
-      "fecha_visto_primera_vez": "2026-11-27 23:58:27",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Apple Batería MagSafe, Para iPhone Air, Carga rápida, Blanco",
       "precio": 89.0,
       "moneda": "EUR",
@@ -9105,7 +9079,7 @@
     },
     {
       "titulo": "Beats Studio Buds +, Auriculares True Wireless, Cancelación de Ruido, Apple,Andr",
-      "precio": 79.0,
+      "precio": 78.35,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800969318737?itmmeta=01M8D6F5DGN2RHPSK6E9A7QJBT&hash=itemba7d7de151:g:xA4AAeSwVJJrCCo2",
       "imagen_url": "https://i.ebayimg.com/images/g/xA4AAeSwVJJrCCo2/s-l300.webp",
@@ -9118,7 +9092,7 @@
     },
     {
       "titulo": "Mando PS5 - FR TEC Wireless Gamepad Shadow, Compatible con PC, NO TIENE CAJA",
-      "precio": 30.0,
+      "precio": 29.75,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880154248768?itmmeta=01M8D6D9KHVHDWDY48V53MY7HM&hash=itemcced480640:g:EzwAAeSwcodrCBcz",
       "imagen_url": "https://i.ebayimg.com/images/g/EzwAAeSwcodrCBcz/s-l300.webp",
@@ -13278,7 +13252,7 @@
     },
     {
       "titulo": "Secador - Dyson Supersonic™ HD07, Accesorios, Tecnología Avanzada,",
-      "precio": 269.0,
+      "precio": 222.31,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800943892933?itmmeta=01M7XTP0E1A69VN2MJKG7CAYGX&hash=itemba7bf9e9c5:g:9bQAAeSwkWJrAKQm",
       "imagen_url": "https://i.ebayimg.com/images/g/9bQAAeSwkWJrAKQm/s-l300.webp",
@@ -15020,7 +14994,7 @@
     },
     {
       "titulo": "Cámara deportiva - Insta360 X4 Air Starter Kit, 8K 360,",
-      "precio": 399.0,
+      "precio": 329.75,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800916851864?itmmeta=01M7E7A976G5K3SKZFF2D8BRHD&hash=itemba7a5d4c98:g:iy8AAeSwVGNq-KDF",
       "imagen_url": "https://i.ebayimg.com/images/g/iy8AAeSwVGNq-KDF/s-l300.webp",
@@ -15033,7 +15007,7 @@
     },
     {
       "titulo": "exposicion sin caja Ventilador de pie - Rowenta Turbo Silence VU5450F0, 32 W,",
-      "precio": 49.99,
+      "precio": 49.58,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800917105376?itmmeta=01M7E7A975Z9KNE99V56YBWGRS&hash=itemba7a612ae0:g:UX8AAeSw43tq-Lcg",
       "imagen_url": "https://i.ebayimg.com/images/g/UX8AAeSw43tq-Lcg/s-l300.webp",
@@ -15397,7 +15371,7 @@
     },
     {
       "titulo": "Monitor - Xiaomi A27Ui, 27\" UHD 4K, 60 Hz, 6 ms, IPS, USB-C, HDR10",
-      "precio": 199.0,
+      "precio": 164.46,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800908605342?itmmeta=01M78AB1T25JHD5983BKFRX343&hash=itemba79df779e:g:FpgAAeSwBiNq9ewF",
       "imagen_url": "https://i.ebayimg.com/images/g/FpgAAeSwBiNq9ewF/s-l300.webp",
@@ -15474,21 +15448,8 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Apple iMac (2024) 24\" Retina 4.5K, Chip M4, CPU de 8 núcleos, GPU de 8 núcleos,",
-      "precio": 1439.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/137921165245?itmmeta=01M76C1ENM8PVH6WH8ACAA76M7&hash=item201cbdf7bd:g:Hk0AAeSweBFq9Cy2",
-      "imagen_url": "https://i.ebayimg.com/images/g/Hk0AAeSweBFq9Cy2/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-imac-2024-24-retina-45k-chip-m4-cpu-de-8-nucleos-gpu-de-8-nucleos-16gb-de-ram-256-gb-de-ssd-gigabit-ethernet-plata-1596736.html",
-      "fecha_visto_primera_vez": "2026-11-11 22:36:14",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "EXPOSICION Freidora de aire – Philips Airfryer NA231/00, Con ventana, 6.2 L",
-      "precio": 79.0,
+      "precio": 78.35,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800900997267?itmmeta=01M73PR93X9G46W5K85JM2EQ09&hash=itemba796b6093:g:7wgAAeSwMHtq83E5",
       "imagen_url": "https://i.ebayimg.com/images/g/7wgAAeSwMHtq83E5/s-l300.webp",
@@ -15501,7 +15462,7 @@
     },
     {
       "titulo": "Secador -  Rowenta x Karl Lagerfeld CV887LF0 K/Pro Stylist, 2200 W, Motor",
-      "precio": 69.0,
+      "precio": 68.43,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880098613741?itmmeta=01M72PDRE129Z24HD10S5VQMPR&hash=itemcce9f719ed:g:DDgAAeSwhItq8auE",
       "imagen_url": "https://i.ebayimg.com/images/g/DDgAAeSwhItq8auE/s-l300.webp",
@@ -17373,7 +17334,7 @@
     },
     {
       "titulo": "HP CL PACK 1587275 ENVY 6530E",
-      "precio": 39.0,
+      "precio": 38.68,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800851318880?itmmeta=01M6432Z50X9P5N31XSRJCBZG7&hash=itemba76755860:g:cioAAeSwFUlq4xbp",
       "imagen_url": "https://i.ebayimg.com/images/g/cioAAeSwFUlq4xbp/s-l300.webp",
@@ -18556,7 +18517,7 @@
     },
     {
       "titulo": "Funda móvil - ISY ISC 3145, Compatible con iPhone 16 Pro, Resistente a golpes",
-      "precio": 5.99,
+      "precio": 5.94,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880022594362?itmmeta=01M53E3V3YWXRF11SBAEWYY03V&hash=itemcce56f233a:g:AIUAAeSwsnJq0mXs",
       "imagen_url": "https://i.ebayimg.com/images/g/AIUAAeSwsnJq0mXs/s-l300.webp",
@@ -18699,7 +18660,7 @@
     },
     {
       "titulo": "Ratón gaming - Logitech G Pro X Superlight 2, Lightspeed, LE FALTA USB RECEPTOR",
-      "precio": 70.0,
+      "precio": 69.42,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/880017244520?itmmeta=01M4Y08WW3P1DYPJRAPJZS4EWK&hash=itemcce51d8168:g:UmoAAeSwxbZqz64l",
       "imagen_url": "https://i.ebayimg.com/images/g/UmoAAeSwxbZqz64l/s-l300.webp",
@@ -19076,7 +19037,7 @@
     },
     {
       "titulo": "EXPOSICION Impresora multifunción tinta - HP ENVY 6530E, HP +, Wi-Fi, Fax móvil",
-      "precio": 70.0,
+      "precio": 69.42,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178564048697?itmmeta=01M4BFAFDDJARS2A5T45RGQ7GR&hash=item29933f2739:g:H0sAAeSwtFZqxhu3",
       "imagen_url": "https://i.ebayimg.com/images/g/H0sAAeSwtFZqxhu3/s-l300.webp",
@@ -19141,7 +19102,7 @@
     },
     {
       "titulo": "Funda - ISY ISC 2335, Para Apple iPhone 15 Pro Max, Silicona, Antisalpicaduras,.",
-      "precio": 3.0,
+      "precio": 2.98,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545469971?itmmeta=01M3WM09B9KEDH8Y3KAZ2EXKK2&hash=item299223aa13:g:ogoAAeSwkNpqvn6y",
       "imagen_url": "https://i.ebayimg.com/images/g/ogoAAeSwkNpqvn6y/s-l300.webp",
@@ -19153,34 +19114,8 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Funda móvil - ISY ISC 5112, Samsung, Galaxy A25 5G, Negro",
-      "precio": 1.81,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545470714?itmmeta=01M3WM09B8T9JJB0PSBEM0R02J&hash=item299223acfa:g:GCMAAeSwdhJqvn7T",
-      "imagen_url": "https://i.ebayimg.com/images/g/GCMAAeSwdhJqvn7T/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-isy-isc-5112-samsung-galaxy-a25-5g-negro-1567327.html",
-      "fecha_visto_primera_vez": "2026-10-01 21:26:17",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cápsulas de café - L'OR Espresso Onyx 20, 20 cápsulas, Compatibles con Nespresso",
-      "precio": 8.19,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545464380?itmmeta=01M3WM09B8HBACZ4QXJ1ZJBP64&hash=item299223943c:g:ODAAAeSwsQBqvn2T",
-      "imagen_url": "https://i.ebayimg.com/images/g/ODAAAeSwsQBqvn2T/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cápsulas-de-café-l-or-espresso-onyx-20-20-cápsulas-compatibles-con-nespresso-1363082.html",
-      "fecha_visto_primera_vez": "2026-10-01 21:25:29",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Bombilla inteligente-Philips SmartLighting Led E27, RGB, 8,5W (Eq.60W), 806lm,",
-      "precio": 9.7,
+      "precio": 9.62,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545470760?itmmeta=01M3WM09B7G303CHR8WX20CR63&hash=item299223ad28:g:a58AAeSw9D9qvn7V",
       "imagen_url": "https://i.ebayimg.com/images/g/a58AAeSw9D9qvn7V/s-l300.webp",
@@ -19193,7 +19128,7 @@
     },
     {
       "titulo": "Descalcificante para cafeteras - De Longhi SET DLSC200, 2 x 100ML, Ecológicas.",
-      "precio": 8.99,
+      "precio": 8.92,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545462715?itmmeta=01M3WM09B6MB447E3SANR9D0NR&hash=item2992238dbb:g:Ud4AAeSwWyBqvn1J",
       "imagen_url": "https://i.ebayimg.com/images/g/Ud4AAeSwWyBqvn1J/s-l300.webp",
@@ -19206,7 +19141,7 @@
     },
     {
       "titulo": "Soporte TV - Vogels TVM 1249, 19\"-43\", Doble brazo, Giratorio 180º, VESA",
-      "precio": 79.99,
+      "precio": 79.33,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545463865?itmmeta=01M3WM09B52QCHPWK5DMV55RY4&hash=item2992239239:g:jFYAAeSw8wtqvn2G",
       "imagen_url": "https://i.ebayimg.com/images/g/jFYAAeSw8wtqvn2G/s-l300.webp",
@@ -19219,7 +19154,7 @@
     },
     {
       "titulo": "Smartwatch infantil - Xplora XGO2, 4G, Llamadas, Modo Escuela, Cámara, 700",
-      "precio": 59.0,
+      "precio": 58.51,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545463289?itmmeta=01M3WM09B4V1MVVYXRENP9FYXN&hash=item2992238ff9:g:4wAAAeSwkddqvn1s",
       "imagen_url": "https://i.ebayimg.com/images/g/4wAAAeSwkddqvn1s/s-l300.webp",
@@ -19232,7 +19167,7 @@
     },
     {
       "titulo": "Altavoz inalámbrico - Vieta Goody 4, 30 W, Bluetooth, 13 h Autonomía, Co",
-      "precio": 69.99,
+      "precio": 69.41,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545463257?itmmeta=01M3WM09B4WR4AEQYP3X36V6D3&hash=item2992238fd9:g:WCUAAeSw9D9qvn1n",
       "imagen_url": "https://i.ebayimg.com/images/g/WCUAAeSw9D9qvn1n/s-l300.webp",
@@ -19245,7 +19180,7 @@
     },
     {
       "titulo": "Set de cuchillos - Tefal Colorfood K2733S04, 3 piezas, Acero Inoxidable, Negro",
-      "precio": 5.0,
+      "precio": 4.96,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545464703?itmmeta=01M3WM041730Z6X2G4DSVWNXCW&hash=item299223957f:g:8IsAAeSwwqpqvn2m",
       "imagen_url": "https://i.ebayimg.com/images/g/8IsAAeSwwqpqvn2m/s-l300.webp",
@@ -19258,7 +19193,7 @@
     },
     {
       "titulo": "Funda móvil - ISY ISC 1044, Compatible con Samsung, Galaxy A35 5G, A",
-      "precio": 5.0,
+      "precio": 4.96,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545464957?itmmeta=01M3WM0417JFRDQRZPWQQ0R33F&hash=item299223967d:g:dEoAAeSwFtBqvn15",
       "imagen_url": "https://i.ebayimg.com/images/g/dEoAAeSwFtBqvn15/s-l300.webp",
@@ -19271,7 +19206,7 @@
     },
     {
       "titulo": "Exprimidor - KOENIC KCP 13021 M, 0.5 l, 100 W, 2 velocidades, Transparente,",
-      "precio": 29.99,
+      "precio": 29.74,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545463443?itmmeta=01M3WM0417NXT69Q70Y227VEN5&hash=item2992239093:g:ph0AAeSwgRpqvn10",
       "imagen_url": "https://i.ebayimg.com/images/g/ph0AAeSwgRpqvn10/s-l300.webp",
@@ -19284,7 +19219,7 @@
     },
     {
       "titulo": "CAJA ABIERTA Cápsulas monodosis - L'OR Barista Doble Ristretto 11,",
-      "precio": 4.0,
+      "precio": 3.97,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545469218?itmmeta=01M3WM0416AGTKHN4GWEWS19N5&hash=item299223a722:g:8DIAAeSwcHFqvn6L",
       "imagen_url": "https://i.ebayimg.com/images/g/8DIAAeSwcHFqvn6L/s-l300.webp",
@@ -19310,7 +19245,7 @@
     },
     {
       "titulo": "Exprimidor - Taurus Easy Press 600, 600W, 0.65 L, Cuerpo, Filtro y",
-      "precio": 40.0,
+      "precio": 39.67,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545468563?itmmeta=01M3WM0416E40E26RC1TNDHMYS&hash=item299223a493:g:NJMAAeSwrdxqvn5b",
       "imagen_url": "https://i.ebayimg.com/images/g/NJMAAeSwrdxqvn5b/s-l300.webp",
@@ -19323,7 +19258,7 @@
     },
     {
       "titulo": "Cepillo de vapor y plancha - Cecotec IronHero V- 1500 W, EXPOSICION",
-      "precio": 20.0,
+      "precio": 19.83,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545467377?itmmeta=01M3WM0415QJFNCSJPQBETGZ9B&hash=item2992239ff1:g:ojoAAeSwJYJqvn4O",
       "imagen_url": "https://i.ebayimg.com/images/g/ojoAAeSwJYJqvn4O/s-l300.webp",
@@ -19336,7 +19271,7 @@
     },
     {
       "titulo": "Grill - Cecotec Rock'nGrill, 2000W, Antiadherente, Apertura 180º,",
-      "precio": 35.0,
+      "precio": 34.71,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545469888?itmmeta=01M3WM0414VSCWWZ33H3T2PQV6&hash=item299223a9c0:g:BFEAAeSwm~Fqvn6x",
       "imagen_url": "https://i.ebayimg.com/images/g/BFEAAeSwm~Fqvn6x/s-l300.webp",
@@ -19349,7 +19284,7 @@
     },
     {
       "titulo": "Aire acondicionado Split 1 x 1 - Fujitsu ASY50UI-KL, 4472 fg/h, Inverter, Bom",
-      "precio": 1100.0,
+      "precio": 909.09,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545463172?itmmeta=01M3WM0414Z4D65A11H2G0CAVR&hash=item2992238f84:g:qoAAAeSwZ2Zqvn1g",
       "imagen_url": "https://i.ebayimg.com/images/g/qoAAAeSwZ2Zqvn1g/s-l300.webp",
@@ -19362,7 +19297,7 @@
     },
     {
       "titulo": "Cepillo eléctrico - Philips Sonicare 3100  HX3673/13, Tecnología sónica,",
-      "precio": 45.0,
+      "precio": 44.63,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545468981?itmmeta=01M3WM0414CHNGQTXFYG682M50&hash=item299223a635:g:5w0AAeSwgRBqvn58",
       "imagen_url": "https://i.ebayimg.com/images/g/5w0AAeSwgRBqvn58/s-l300.webp",
@@ -19375,7 +19310,7 @@
     },
     {
       "titulo": "Tostadora - Moulinex Subito LT3408, 850 W, 2 ranuras, 7 niveles de tostado,",
-      "precio": 25.0,
+      "precio": 24.79,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545468585?itmmeta=01M3WM01DQ7CE55BY367DDR8E7&hash=item299223a4a9:g:-YoAAeSwrsxqvn5k",
       "imagen_url": "https://i.ebayimg.com/images/g/-YoAAeSwrsxqvn5k/s-l300.webp",
@@ -19387,34 +19322,8 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Mochila para portátil - ISY IBP-1000, PET reciclado, Portátiles h",
-      "precio": 26.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545463629?itmmeta=01M3WM01DQFP7R39KZX9PXX158&hash=item299223914d:g:SDkAAeSwATFqvn1~",
-      "imagen_url": "https://i.ebayimg.com/images/g/SDkAAeSwATFqvn1~/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mochila-para-portatil-isy-ibp-1000-pet-reciclado-portatiles-hasta-156-negro-1578435.html",
-      "fecha_visto_primera_vez": "2026-10-01 21:05:15",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Soporte TV - Vogels MA2040C1 2, 19\" - 43\", 200 x 200 mm, 2 Br",
-      "precio": 44.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545464534?itmmeta=01M3WM01DQK9FDZP2K6CQGWJ8B&hash=item29922394d6:g:uCMAAeSwQ6Vqvn2g",
-      "imagen_url": "https://i.ebayimg.com/images/g/uCMAAeSwQ6Vqvn2g/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_soporte-tv-fijo-8712285324260vogels-32--55-95694397.html",
-      "fecha_visto_primera_vez": "2026-10-01 21:04:42",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Auriculares True Wireless - Vieta Pro Zen, 34 h Autonomía, Bluetooth, IPX4,",
-      "precio": 40.0,
+      "precio": 39.67,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545468782?itmmeta=01M3WM01DQVCG56786PR4QG5X0&hash=item299223a56e:g:~jgAAeSwwqpqvn5w",
       "imagen_url": "https://i.ebayimg.com/images/g/~jgAAeSwwqpqvn5w/s-l300.webp",
@@ -19427,7 +19336,7 @@
     },
     {
       "titulo": "Papel fotográfico - Polaroid Cartucho de papel Hi-Print 3x3, 30 hojas",
-      "precio": 15.0,
+      "precio": 14.88,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545467958?itmmeta=01M3WM01DPKXM7GEDR6Y9CXGDG&hash=item299223a236:g:W~cAAeSw9x1qvn4w",
       "imagen_url": "https://i.ebayimg.com/images/g/W~cAAeSw9x1qvn4w/s-l300.webp",
@@ -19439,47 +19348,8 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Llavero - Mario Kart: Mario haciendo un derrape",
-      "precio": 2.59,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545463126?itmmeta=01M3WM01DPDR8Y6P01W4X2YQ4F&hash=item2992238f56:g:zN4AAeSwG3Jqvn1i",
-      "imagen_url": "https://i.ebayimg.com/images/g/zN4AAeSwG3Jqvn1i/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_llavero-mario-kart-mario-haciendo-un-derrape-1604841.html",
-      "fecha_visto_primera_vez": "2026-10-01 21:01:28",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "REACONDICIONADO Seminuevo Muy bueno Gimbal - DJI Osmo Mobile SE,",
-      "precio": 69.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545467782?itmmeta=01M3WM01DNSMGEF28R8T52RSER&hash=item299223a186:g:6-MAAeSwgsNqvn4j",
-      "imagen_url": "https://i.ebayimg.com/images/g/6-MAAeSwgsNqvn4j/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_gimbal-dji-rs-5-combo-14h-autonomia-seguimiento-inteligente-bluetooth-pantalla-tactil-oled-color-18-bloqueos-ejes-automaticos-2a-gen-negro-1619246.html",
-      "fecha_visto_primera_vez": "2026-10-01 20:57:49",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Apple Magic Keyboard, Funda con teclado para el iPad Pro, M4, 11\", Español, B.",
-      "precio": 299.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545463080?itmmeta=01M3WM01DNQAW3BDNVPC49K5CF&hash=item2992238f28:g:P~cAAeSwCcBqvn1h",
-      "imagen_url": "https://i.ebayimg.com/images/g/P~cAAeSwCcBqvn1h/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-magic-keyboard-funda-con-teclado-para-el-ipad-pro-m4-11-espanol-negro-1575328.html",
-      "fecha_visto_primera_vez": "2026-10-01 20:57:17",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Aire acondicionado Split 1 x 1 - LG WIFIECO09.SET, 2150 fg/h, Wi-Fi, ThinQ,",
-      "precio": 499.0,
+      "precio": 412.4,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545473035?itmmeta=01M3WM04151ZEHNA7XSNBX0JYS&hash=item299223b60b:g:~dkAAeSw1oBqvn8u",
       "imagen_url": "https://i.ebayimg.com/images/g/~dkAAeSw1oBqvn8u/s-l300.webp",
@@ -19492,7 +19362,7 @@
     },
     {
       "titulo": "Aire acondicionado Split 1 x 1 - LG PLUSWF12Z.SET, 3010 fg/h, Wi-Fi, kW M",
-      "precio": 598.97,
+      "precio": 495.02,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/178545473106?itmmeta=01M3WM0414FWTKCE0B2RF7PZAY&hash=item299223b652:g:GJcAAeSwgwVqvn8y",
       "imagen_url": "https://i.ebayimg.com/images/g/GJcAAeSwgwVqvn8y/s-l300.webp",
@@ -19500,19 +19370,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-excelente-aire-acondicionado-split-1-x-1-lg-magna12sxset-3010-fgh-freeze-cleaning-wi-fi-blanco-1675846.html",
       "fecha_visto_primera_vez": "2026-10-01 20:55:41",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Aire acondicionado Split 1 x 1 - KOENIC, KAC 9026 ES IDP, split, 2600 W frío,",
-      "precio": 329.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545473231?itmmeta=01M3WM041517PZ5NRRTFZH7CXC&hash=item299223b6cf:g:9X8AAeSwjn9qvn83",
-      "imagen_url": "https://i.ebayimg.com/images/g/9X8AAeSwjn9qvn83/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-excelente-aire-acondicionado-split-1-x-1-koenic-kac-9026-es-idp-split-2600-w-frio-2610-w-calor-420-mh-r32-1672505.html",
-      "fecha_visto_primera_vez": "2026-10-01 20:55:26",
       "seller_id": "mediamarktalmeria",
       "nombre_mostrado": null
     },
@@ -50989,7 +50846,7 @@
       "ofertas": [
         {
           "tienda": "mediamarktalmeria",
-          "precio": 5.0,
+          "precio": 4.96,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/178545464703?itmmeta=01M3WM041730Z6X2G4DSVWNXCW&hash=item299223957f:g:8IsAAeSwwqpqvn2m"
         },
@@ -51575,7 +51432,7 @@
         },
         {
           "tienda": "mediamarktalmeria",
-          "precio": 29.99,
+          "precio": 29.74,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/178545463443?itmmeta=01M3WM0417NXT69Q70Y227VEN5&hash=item2992239093:g:ph0AAeSwgRpqvn10"
         }
@@ -51875,7 +51732,7 @@
       "ofertas": [
         {
           "tienda": "mediamarktalmeria",
-          "precio": 40.0,
+          "precio": 39.67,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/178545468782?itmmeta=01M3WM01DQVCG56786PR4QG5X0&hash=item299223a56e:g:~jgAAeSwwqpqvn5w"
         },
@@ -52540,32 +52397,6 @@
           "precio": 39.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/198516419251?itmmeta=01M1EXH5JFDYFV25YF1MP9D1D0&hash=item2e38802ab3:g:uHkAAeSw8OVqYOl8"
-        }
-      ]
-    },
-    {
-      "clave": "mando nintendo switch 2 - nintendo joy-con 2 (l) izquierdo, para nintendo switch",
-      "criterio": "titulo",
-      "titulo": "Mando Nintendo Switch 2 - Nintendo Joy-Con 2 (L) Izquierdo, Para Nintendo Switch",
-      "imagen_url": "https://i.ebayimg.com/images/g/MvsAAeSwOXJq9I90/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktpalmademallorca",
-          "precio": 39.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/800250687600?itmmeta=01M7WYNC8PWKEX3985N66K69C1&hash=itemba52a87070:g:MvsAAeSwOXJq9I90"
-        },
-        {
-          "tienda": "mediamarktmalagaplazamayor",
-          "precio": 41.39,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318091362738?itmmeta=01M8AJW9GH1BERP9QX0KHRDA3R&hash=item4a0fb901b2:g:GnEAAeSwZe9q267U"
-        },
-        {
-          "tienda": "mediamarktalcala",
-          "precio": 43.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/137968387653?itmmeta=01M8FQ1936SDBFDA5R7DRWSS5J&hash=item201f8e8645:g:ricAAeSwSjVrCdp2"
         }
       ]
     },
@@ -55110,26 +54941,6 @@
       ]
     },
     {
-      "clave": "funda móvil - isy isc 5112, samsung, galaxy a25 5g, negro",
-      "criterio": "titulo",
-      "titulo": "Funda móvil - ISY ISC 5112, Samsung, Galaxy A25 5G, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/J9YAAeSwPSxpwrx6/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktsantiagodecompostela",
-          "precio": 1.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318053520272?itmmeta=01M174JP96DVN1SK0J7TWGYSD8&hash=item4a0d779390:g:J9YAAeSwPSxpwrx6"
-        },
-        {
-          "tienda": "mediamarktalmeria",
-          "precio": 1.81,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/178545470714?itmmeta=01M3WM09B8T9JJB0PSBEM0R02J&hash=item299223acfa:g:GCMAAeSwdhJqvn7T"
-        }
-      ]
-    },
-    {
       "clave": "nintendo switch tee time golf (con palos de golf) (código de descarga)",
       "criterio": "titulo",
       "titulo": "Nintendo Switch Tee Time Golf (con palos de golf) (Código de descarga)",
@@ -55326,26 +55137,6 @@
           "precio": 17.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/920018076857?itmmeta=01M7VT1GHCQ4GJN07Y3T78XZNN&hash=itemd63559c4b9:g:VFgAAeSwfppqymcy"
-        }
-      ]
-    },
-    {
-      "clave": "llavero - mario kart: mario haciendo un derrape",
-      "criterio": "titulo",
-      "titulo": "Llavero - Mario Kart: Mario haciendo un derrape",
-      "imagen_url": "https://i.ebayimg.com/images/g/saQAAeSwAD5q5fee/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktlloret",
-          "precio": 1.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/358000294581?itmmeta=01M1MWRHC2XE9G7NG24FN527RT&hash=item535a7afab5:g:H-MAAeSwszZqJ84d"
-        },
-        {
-          "tienda": "mediamarktalmeria",
-          "precio": 2.59,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/178545463126?itmmeta=01M3WM01DPDR8Y6P01W4X2YQ4F&hash=item2992238f56:g:zN4AAeSwG3Jqvn1i"
         }
       ]
     },
@@ -55906,6 +55697,26 @@
           "precio": 16.9,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/860037059885?itmmeta=01M8JDYA20ZRCZR95Y4ZY59YEC&hash=itemc83e34152d:g:nf8AAeSwDNFqzQIh"
+        }
+      ]
+    },
+    {
+      "clave": "mando nintendo switch 2 - nintendo joy-con 2 (l) izquierdo, para nintendo switch",
+      "criterio": "titulo",
+      "titulo": "Mando Nintendo Switch 2 - Nintendo Joy-Con 2 (L) Izquierdo, Para Nintendo Switch",
+      "imagen_url": "https://i.ebayimg.com/images/g/MvsAAeSwOXJq9I90/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktpalmademallorca",
+          "precio": 39.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/800250687600?itmmeta=01M7WYNC8PWKEX3985N66K69C1&hash=itemba52a87070:g:MvsAAeSwOXJq9I90"
+        },
+        {
+          "tienda": "mediamarktmalagaplazamayor",
+          "precio": 41.39,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/318091362738?itmmeta=01M8AJW9GH1BERP9QX0KHRDA3R&hash=item4a0fb901b2:g:GnEAAeSwZe9q267U"
         }
       ]
     },
