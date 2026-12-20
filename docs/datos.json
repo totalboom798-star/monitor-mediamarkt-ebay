@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-20T14:13:55.161619+00:00",
+  "actualizado": "2026-12-20T19:57:00.096751+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3859,
+  "total_articulos": 3863,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -284,6 +284,11 @@
       "num_articulos": 31
     },
     {
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null,
+      "num_articulos": 29
+    },
+    {
       "seller_id": "mediamarktalcorcon",
       "nombre_mostrado": null,
       "num_articulos": 28
@@ -312,11 +317,6 @@
       "seller_id": "mediamarktvigomeixoeiro",
       "nombre_mostrado": null,
       "num_articulos": 27
-    },
-    {
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null,
-      "num_articulos": 25
     },
     {
       "seller_id": "mediamarktelche",
@@ -511,15 +511,80 @@
   ],
   "articulos_recientes": [
     {
-      "titulo": "USADO Centro de planchado - Rowenta Easy Steam VR7361F0, 2400W, 5.9 bar,",
-      "precio": 59.99,
+      "titulo": "Reloj deportivo - Garmin FĒNIX® 8 PRO, 51mm, AMOLED, Cristal de Zafiro",
+      "precio": 799.0,
       "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/801061042249?itmmeta=01MA7X17PTXM2F2T7J35ES0DDE&hash=itemba82f57849:g:D8wAAeSwwbJrJpzT",
+      "url": "https://www.ebay.es/itm/801065006796?itmmeta=01MAAG889AJS8XHK7QKEA8M4NP&hash=itemba8331f6cc:g:9RAAAeSwBGprKBNP",
       "imagen_url": null,
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-centro-de-planchado-rowenta-vr7444-2400-w-350-gmin-65-bar-suela-de-durilium-airglide-azul-1675347.html",
-      "fecha_visto_primera_vez": "2026-12-19 19:40:03",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reloj-deportivo-garmin-fenixr-8-pro-51mm-amoled-correa-de-silicona-cristal-de-zafiro-buceo-certificado-negro-1605746.html",
+      "fecha_visto_primera_vez": "2026-12-20 19:54:55",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Interruptor inalámbrico - TP-Link Tapo S210, Wi-Fi Inteligente, Control por voz",
+      "precio": 14.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801065013153?itmmeta=01MAAG889AGCWCFNV6HJ8CM6J8&hash=itemba83320fa1:g:~jIAAeSweIhrKBS3",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_interruptor-inalambrico-tp-link-tapo-s210-600-w-868-mhz-wi-fi-inteligente-control-por-voz-blanco-1546503.html",
+      "fecha_visto_primera_vez": "2026-12-20 19:54:40",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Figura Funko Pop! - BTS: Suga, 9.5 cm, Multicolor",
+      "precio": 7.49,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801065175789?itmmeta=01MAAG889AMMRD35DRQS48JQ6X&hash=itemba83348aed:g:FsIAAeSw9aZrKB~v",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_figura-funko-286143-99066015.html",
+      "fecha_visto_primera_vez": "2026-12-20 19:54:25",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Monitor - LG 34U640B-B, 34\" UWQHD, 144 Hz, 5 ms, VA, Curvo, HDR10",
+      "precio": 249.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801065211660?itmmeta=01MAAG889AV15RCS29RBY3GHWJ&hash=itemba8335170c:g:SbQAAeSw0gZrKCU~",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_monitor-lg-monitor-profesional-ultrapanoramico-lg-ultrawide-34u640b-b-34-wqhd-regulable-en-altura-negro-6096-uwqhd-5-ms-144-hz-negro-179671636.html",
+      "fecha_visto_primera_vez": "2026-12-20 19:54:11",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth",
+      "precio": 54.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801065283869?itmmeta=01MAAG8899F97GMB29W8KTSQMA&hash=itemba8336311d:g:7u4AAeSwblVrKCl-",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mando-sony-dualsense-v3-para-playstation-5-bluetooth-retroalimentacion-haptica-blanco-1609990.html",
+      "fecha_visto_primera_vez": "2026-12-20 19:53:56",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Monitor gaming - AOC 27G4ZR, 27\" Full-HD, 260 Hz, 1 ms GtG, 0.3 ms MPRT",
+      "precio": 99.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801065305623?itmmeta=01MAAG88999W7X79GB3Q5P3X78&hash=itemba83368617:g:DAkAAeSwa6JrKCw6",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_monitor-gaming-aoc-27g4zr-27-full-hd-260-hz-1-ms-gtg-03-ms-mprt-fast-ips-adaptive-sync-compatible-hdcp-negro-1618271.html",
+      "fecha_visto_primera_vez": "2026-12-20 19:53:40",
       "seller_id": "mediamarktbadajoz",
       "nombre_mostrado": null
     },
@@ -528,7 +593,7 @@
       "precio": 99.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801061051944?itmmeta=01MA7X17PTRM7YBR18P37ZSHQF&hash=itemba82f59e28:g:JeIAAeSwjoRrJp2e",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/JeIAAeSwjoRrJp2e/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-bueno-robot-friegasuelos-xiaomi-vacuum-s40-pro-160-w-ventilador-de-succion-15000-pa-180-min-autonomia-hogar-de-180-m-1675059.html",
@@ -541,7 +606,7 @@
       "precio": 35.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801061064882?itmmeta=01MA7X17PTTB08TCW3EZV3XJYE&hash=itemba82f5d0b2:g:ZDcAAeSwFVRrJp9u",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/ZDcAAeSwFVRrJp9u/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_aspirador-escoba-cecotececotec-conga-rockstar-p50-265-w-50-min-autonomia-filtro-hepa-succion-de-80-aw-negroazul-1605439.html",
@@ -554,7 +619,7 @@
       "precio": 199.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801061583267?itmmeta=01MA7X17PSBYY2700BAKRWNK70&hash=itemba82fdb9a3:g:PTQAAeSwdwxrJtOv",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/PTQAAeSwdwxrJtOv/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_impresora-laser-4ra88f-hp-laser-600-x-600-ppp-azul-blanco-121728311.html",
@@ -2228,10 +2293,10 @@
     },
     {
       "titulo": "EXPOSICION Reproductor multimedia - Amazon Fire TV Stick 4K Select (2025), Alexa",
-      "precio": 26.9,
+      "precio": 24.99,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801035385959?itmmeta=01M9PAR0TJC9RAAEPDECZRCJXA&hash=itemba816dfc67:g:unAAAeSw-RZrHXfr",
-      "imagen_url": "https://i.ebayimg.com/images/g/unAAAeSw-RZrHXfr/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/ZhgAAeSwn19rKCqO/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reproductor-multimedia-amazon-fire-tv-stick-4k-select-2025-mando-por-voz-alexa-reproduce-contenido-4k-streaming-tv-gratuita-y-en-directo-negro-1608386.html",
@@ -2249,19 +2314,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cámara-deportiva-sk8-cam-4k-vídeo-ultra-hd-wifi-super-angular-pantalla-lcd-1392641.html",
       "fecha_visto_primera_vez": "2026-12-12 23:52:59",
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "USADA Olla eléctrica - Tefal CY505E All-in-one Multicooker, 1200W, 6 L",
-      "precio": 68.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/801035492378?itmmeta=01M9PAR0TJKJ411SQGS0RDSZ9T&hash=itemba816f9c1a:g:BRsAAeSwIwxrHYGz",
-      "imagen_url": "https://i.ebayimg.com/images/g/BRsAAeSwIwxrHYGz/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_olla-a-presión-eléctrica-tefal-cy505e-all-in-one-multicooker-1200w-6-l-25-programas-temporizador-1448941.html",
-      "fecha_visto_primera_vez": "2026-12-12 23:52:45",
       "seller_id": "mediamarktbadajoz",
       "nombre_mostrado": null
     },
@@ -15218,7 +15270,7 @@
       "precio": 49.99,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800917105376?itmmeta=01M7E7A975Z9KNE99V56YBWGRS&hash=itemba7a612ae0:g:UX8AAeSw43tq-Lcg",
-      "imagen_url": "https://i.ebayimg.com/images/g/UX8AAeSw43tq-Lcg/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/OVQAAeSwG6VrKCGC/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-ventilador-de-pie-rowenta-turbo-silence-extreme-vu5690f0-34-w-14-m-70-mmin-14-velocidades-control-remoto-1579202.html",
@@ -15540,10 +15592,10 @@
     },
     {
       "titulo": "Monitor - Xiaomi A27Ui, 27\" UHD 4K, 60 Hz, 6 ms, IPS, USB-C, HDR10",
-      "precio": 199.0,
+      "precio": 189.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/800908605342?itmmeta=01M78AB1T25JHD5983BKFRX343&hash=itemba79df779e:g:FpgAAeSwBiNq9ewF",
-      "imagen_url": "https://i.ebayimg.com/images/g/FpgAAeSwBiNq9ewF/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/zIIAAeSwYkdrKCCU/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_monitor-xiaomi-a27ui-27-uhd-4k-60hz-6ms-ips-usb-c-altura-ajustable-hdr10-1597646.html",
@@ -55274,6 +55326,26 @@
       ]
     },
     {
+      "clave": "figura funko pop! - bts: suga, 9.5 cm, multicolor",
+      "criterio": "titulo",
+      "titulo": "Figura Funko Pop! - BTS: Suga, 9.5 cm, Multicolor",
+      "imagen_url": "https://i.ebayimg.com/images/g/8FUAAeSwC9xq~bLn/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktbadajoz",
+          "precio": 7.49,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/801065175789?itmmeta=01MAAG889AMMRD35DRQS48JQ6X&hash=itemba83348aed:g:FsIAAeSw9aZrKB~v"
+        },
+        {
+          "tienda": "mediamarktparets",
+          "precio": 14.24,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/317370317992?itmmeta=01M2TMKB3KJ6HQYNYBTP5GAT9X&hash=item49e4bebca8:g:HCwAAeSw7ydqqQo-"
+        }
+      ]
+    },
+    {
       "clave": "correa - meta elite strap, para meta quest 3, blanco",
       "criterio": "titulo",
       "titulo": "Correa - Meta Elite Strap, Para Meta Quest 3, Blanco",
@@ -55850,6 +55922,26 @@
           "precio": 35.06,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/960241498881?itmmeta=01M89GBAE7JAZRHH2ZAEP9GGJ1&hash=itemdf92da7b01:g:y7YAAeSwOGlrBumc"
+        }
+      ]
+    },
+    {
+      "clave": "mando ps5 - sony dualsense v2, para playstation 5, bluetooth",
+      "criterio": "titulo",
+      "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth",
+      "imagen_url": null,
+      "ofertas": [
+        {
+          "tienda": "mediamarktbadajoz",
+          "precio": 54.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/801065283869?itmmeta=01MAAG8899F97GMB29W8KTSQMA&hash=itemba8336311d:g:7u4AAeSwblVrKCl-"
+        },
+        {
+          "tienda": "mediamarktleon",
+          "precio": 59.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/407374143411?itmmeta=01M8203C32JEZ22EQREJ30YHAG&hash=item5ed9641fb3:g:-kMAAeSwJitq~sQ6"
         }
       ]
     },
