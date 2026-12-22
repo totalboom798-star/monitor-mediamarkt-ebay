@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-21T17:43:06.335852+00:00",
+  "actualizado": "2026-12-22T02:02:01.387858+00:00",
   "total_tiendas": 101,
-  "total_articulos": 3861,
+  "total_articulos": 3863,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -394,6 +394,11 @@
       "num_articulos": 3
     },
     {
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null,
+      "num_articulos": 2
+    },
+    {
       "seller_id": "mediamarktsplau",
       "nombre_mostrado": null,
       "num_articulos": 2
@@ -420,11 +425,6 @@
     },
     {
       "seller_id": "mediamarktacoruna",
-      "nombre_mostrado": null,
-      "num_articulos": 0
-    },
-    {
-      "seller_id": "mediamarktalcala",
       "nombre_mostrado": null,
       "num_articulos": 0
     },
@@ -510,6 +510,32 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "APPLE Magic Keyboard iPad Pro 11\"(4ªgen)/ iPad Air (5ªgen),teclado Español,Negro",
+      "precio": 149.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138022676332?itmmeta=01MADQN0T0FB31JVH280DNNDEW&hash=item2022cae76c:g:MjAAAeSwI9BrKXVM",
+      "imagen_url": "https://i.ebayimg.com/images/g/MjAAAeSwI9BrKXVM/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-magic-keyboard-funda-con-teclado-para-el-ipad-air-de-13-pulgadas-m3-espanol-blanco-1595946.html",
+      "fecha_visto_primera_vez": "2026-12-22 02:00:47",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Licuadora Smeg SJF01RDEU, Retro, 0.5 litros, Con palanca, 150 W, Inducción, Rojo",
+      "precio": 249.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138022665514?itmmeta=01MADQN0T0Y0FTR6CDK3HJS7AA&hash=item2022cabd2a:g:AdIAAeSw5dVrKXJu",
+      "imagen_url": "https://i.ebayimg.com/images/g/AdIAAeSw5dVrKXJu/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_exprimidor-smeg-cjf11pkeu-7000-w-rosa-147301187.html",
+      "fecha_visto_primera_vez": "2026-12-22 02:00:31",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Reloj deportivo - Garmin FĒNIX® 8 PRO, 51mm, AMOLED, Cristal de Zafiro",
       "precio": 799.0,
