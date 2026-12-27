@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-27T15:23:07.553540+00:00",
+  "actualizado": "2026-12-27T20:48:12.232985+00:00",
   "total_tiendas": 101,
-  "total_articulos": 4094,
+  "total_articulos": 4130,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -11,7 +11,7 @@
     {
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null,
-      "num_articulos": 310
+      "num_articulos": 307
     },
     {
       "seller_id": "mediamarktalicante",
@@ -39,9 +39,14 @@
       "num_articulos": 91
     },
     {
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null,
+      "num_articulos": 63
+    },
+    {
       "seller_id": "mediamarktbahiadecadiz",
       "nombre_mostrado": null,
-      "num_articulos": 64
+      "num_articulos": 63
     },
     {
       "seller_id": "mediamarktvelezmalaga",
@@ -249,14 +254,14 @@
       "num_articulos": 35
     },
     {
-      "seller_id": "mediamarktbadajoz",
+      "seller_id": "mediamarktmajadahonda",
       "nombre_mostrado": null,
       "num_articulos": 34
     },
     {
-      "seller_id": "mediamarktmajadahonda",
+      "seller_id": "mediamarktbadajoz",
       "nombre_mostrado": null,
-      "num_articulos": 34
+      "num_articulos": 33
     },
     {
       "seller_id": "mediamarktjaen",
@@ -327,11 +332,6 @@
       "seller_id": "mediamarktgrancasa",
       "nombre_mostrado": null,
       "num_articulos": 23
-    },
-    {
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null,
-      "num_articulos": 22
     },
     {
       "seller_id": "mediamarktfrancescmacia",
@@ -510,6 +510,565 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "Microondas con grill Hisense H23MOBSD1HG,800W,10niv,Control digital táctil,23l",
+      "precio": 99.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034781303?itmmeta=01MAWK0NMG35QNMA45KDMBRKHM&hash=item2023839c77:g:9ZoAAeSwaRVrMWFv",
+      "imagen_url": "https://i.ebayimg.com/images/g/9ZoAAeSwaRVrMWFv/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_microondas-con-grill-hisense-h23mobsd1hg-potencia-grill-1000-w-10-niveles-de-potencia-23-l-negro-1565885.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:42:22",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Plancha de vapor - Philips DST7031/70, 2800 W, SteamGlide Plus, Quick Calc Relea",
+      "precio": 68.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745471?itmmeta=01MAWK0NMFX278DFZN5EHDHAMG&hash=item202383107f:g:my4AAeSwjtRrMVmu",
+      "imagen_url": "https://i.ebayimg.com/images/g/my4AAeSwjtRrMVmu/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_plancha-de-vapor-philips-dst703170-250-g-apagado-automatico-300-ml-verde-opalomenta-1549180.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:41:59",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Microondas con grill Candy CMW520GDB 011, 700 W, 5 niveles,Wi-Fi hOn, 20 l,Negro",
+      "precio": 65.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034779044?itmmeta=01MAWK0NMEC29RW5CKKFQ8PQ1Q&hash=item20238393a4:g:5~AAAeSww65rMWDL",
+      "imagen_url": "https://i.ebayimg.com/images/g/5~AAAeSww65rMWDL/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_microondas-con-grill-candy-cmw520gdb-011-700-w-5-niveles-wi-fi-hon-20-l-negro-1670692.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:41:38",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Freidora - Tefal FR8040, 2300 W, 3.5 l de aceite, 1.2 Kg de comida, Filtrado aut",
+      "precio": 150.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745432?itmmeta=01MAWK0NMDMAZDWKV7N85BZJP5&hash=item2023831058:g:yxAAAeSwPYZrMVmo",
+      "imagen_url": "https://i.ebayimg.com/images/g/yxAAAeSwPYZrMVmo/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_freidora-tefal-fr8040-2300-w-35-l-de-aceite-12-kg-de-comida-filtrado-automatico-temporizador-digital-negro-acero-inoxidable-1623887.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:41:20",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cargador móvil inalámbrico - Google Pixelsnap con soporte, Hasta 25 W, Para Goog",
+      "precio": 69.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034723323?itmmeta=01MAWK0NMDRHG9QE0TWW0SZ3JW&hash=item202382b9fb:g:vZkAAeSw4iZrMVeb",
+      "imagen_url": "https://i.ebayimg.com/images/g/vZkAAeSw4iZrMVeb/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cargador-movil-inalambrico-google-pixelsnap-con-soporte-hasta-25-w-para-google-pixel-10-pixel-10-pro-y-pixel-10-pro-xl-gris-niebla-nieve-1604517.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:41:01",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Aspirador tapicerías Bissell SpotClean PetPlus,330W,Depósito agua limpia y sucia",
+      "precio": 115.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034769970?itmmeta=01MAWK0NMC4K8G3P9GX7A2ZHY8&hash=item2023837032:g:0LkAAeSw6eprMV70",
+      "imagen_url": "https://i.ebayimg.com/images/g/0LkAAeSw6eprMV70/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_aspirador-de-tapicerias-bissell-spotclean-c5-select-400-w-2-depositos-de-agua-limpia-y-sucia-69-db-negro-1624401.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:40:47",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Adaptador PLC - TP-Link TL-WPA4226 KIT, 2 Adaptadores Powerline, PLC AV600, WiFi",
+      "precio": 62.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034683364?itmmeta=01MAWK0NMC1661H5PSYHNS0X9C&hash=item2023821de4:g:MEMAAeSw0KZrMVHQ",
+      "imagen_url": "https://i.ebayimg.com/images/g/MEMAAeSw0KZrMVHQ/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_kit-extensor-powerline-av600-wi-fi-tp-link-velocidad-powerline-500mbps-wi-fi-n300-2-puertos-1230173.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:40:31",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Auriculares inalámbricos - Logitech Zone 300, Bluetooth, Micrófonos (volteable)",
+      "precio": 55.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034687024?itmmeta=01MAWK0NM8G6S6WD0WCJW68YDC&hash=item2023822c30:g:p6YAAeSwPM9rMVL7",
+      "imagen_url": "https://i.ebayimg.com/images/g/p6YAAeSwPM9rMVL7/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_auriculares-inalambricos-logitech-zone-300-bluetooth-microfonos-volteable-con-cancelacion-de-ruido-hasta-20h-bateria-multidispositivo-negro-1577105.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:40:16",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Samsung Galaxy A18 LTE, Azul Claro, 128 GB, 4 GB RAM, 6.7\", FHD+ Super AMOLED, E",
+      "precio": 249.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034691427?itmmeta=01MAWK0NM85BX97D1X8JDQM6QW&hash=item2023823d63:g:MjMAAeSweYBrMVR-",
+      "imagen_url": "https://i.ebayimg.com/images/g/MjMAAeSweYBrMVR-/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_samsung-galaxy-a18-lte-azul-claro-128-gb-4-gb-ram-67-fhd-super-amoled-exynos-1610-5000-mah-android-17-1673265.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:39:58",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Samsung Galaxy A18 LTE, Negro, 128 GB, 4 GB RAM, 6.7\", FHD+ Super AMOLED, Exynos",
+      "precio": 249.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034691034?itmmeta=01MAWK0NM7XZK57GEM12PPVEK6&hash=item2023823bda:g:G2oAAeSwKzFrMVRl",
+      "imagen_url": "https://i.ebayimg.com/images/g/G2oAAeSwKzFrMVRl/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_samsung-galaxy-a18-lte-negro-128-gb-4-gb-ram-67-fhd-super-amoled-exynos-1610-5000-mah-android-17-1673264.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:39:41",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Tabla de planchar - Leifheit Air Board M Solid, 120 x 38 cm, Regulable en altura",
+      "precio": 98.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745547?itmmeta=01MAWK0K1AZD3ND7SFPDC1AHWK&hash=item20238310cb:g:pzcAAeSwAZBrMVm7",
+      "imagen_url": "https://i.ebayimg.com/images/g/pzcAAeSwAZBrMVm7/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tabla-de-planchar-leifheit-air-board-express-m-solid-120-x-38-cm-regulable-en-altura-76-100-cm-bandeja-fija-azul-1669720.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:39:23",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Barbacoa - Ufesa Sintra, 2300 W, Eléctrica, 2 niveles de cocción, Negro",
+      "precio": 52.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745323?itmmeta=01MAWK0K18D40NRJHX0KHKSMXK&hash=item2023830feb:g:0BAAAeSw4L1rMVmf",
+      "imagen_url": "https://i.ebayimg.com/images/g/0BAAAeSw4L1rMVmf/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_barbacoa-ufesa-sintra-2300-w-electrica-2-niveles-de-coccion-negro-1600666.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:39:05",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Teléfono - Panasonic KX-TGB613SPB, Inalámbrico, 1.4\", 3 unidades incluidas, Hast",
+      "precio": 62.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034692775?itmmeta=01MAWK0K1713G0SS9TA02BQ3H5&hash=item20238242a7:g:rboAAeSw-C5rMVTu",
+      "imagen_url": "https://i.ebayimg.com/images/g/rboAAeSw-C5rMVTu/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_teléfono-panasonic-kx-tgb613spb-inalámbrico-1-4-3-unidades-incluidas-hasta-18h-50-entradas-negro-1478748.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:38:45",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Batidora de vaso - nutribullet Turbo 1000 NBT1006MB, Motor 1000 W, Batidora pers",
+      "precio": 62.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034746250?itmmeta=01MAWK0K16ZJAPTVJRHZCCVT8Y&hash=item202383138a:g:TMYAAeSwLWprMVn6",
+      "imagen_url": "https://i.ebayimg.com/images/g/TMYAAeSwLWprMVn6/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_batidora-de-vaso-nutribullet-turbo-1000-motor-1000-w-batidora-personal-09-l-05-l-cuchilla-acero-inoxidable-sin-bpa-negro-mate-1622167.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:38:24",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Freidora - Tefal FILTRA PRO 3L DIGITAL FR5111, 2400W, Zona fría, Acero inoxidabl",
+      "precio": 72.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034744949?itmmeta=01MAWK0K16AXX9A33RWTZGRKK9&hash=item2023830e75:g:oQwAAeSwTQ1rMVmP",
+      "imagen_url": "https://i.ebayimg.com/images/g/oQwAAeSwTQ1rMVmP/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_freidora-tefal-filtra-pro-3l-digital-fr5111-2400w-zona-fría-acero-inoxidable-1373186.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:38:01",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cartucho de tinta - HP 301 XL, color negro, alto rendimiento",
+      "precio": 50.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034682837?itmmeta=01MAWK0K16MPQ62K6CHV25287J&hash=item2023821bd5:g:nEQAAeSwaSJrMVHH",
+      "imagen_url": "https://i.ebayimg.com/images/g/nEQAAeSwaSJrMVHH/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cartucho-de-impresion-hewlett-packard-301-xl-color-negro-alto-rendimiento-1234802.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:37:39",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Olla a presión Taurus Great Moments Superrapid, 6l,Sistema apertura fácil,Acero",
+      "precio": 69.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034737509?itmmeta=01MAWK0K16XW3EENYK82D2ZH96&hash=item202382f165:g:xncAAeSwRmRrMViD",
+      "imagen_url": "https://i.ebayimg.com/images/g/xncAAeSwRmRrMViD/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_olla-a-presion-taurus-great-moments-superrapid-6-l-valvula-de-salida-de-vapor-regulable-sistema-de-apertura-facil-acero-inoxidable-1668049.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:37:17",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "SAI - Woxter 650 VA, microprocesador, display LED, alarma acústica, autonomía 8-",
+      "precio": 47.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034683019?itmmeta=01MAWK0K143BH8G3YTC5HC1XBT&hash=item2023821c8b:g:hO8AAeSwO6NrMVHL",
+      "imagen_url": "https://i.ebayimg.com/images/g/hO8AAeSwO6NrMVHL/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_sai-woxter-650-va-microprocesador-display-led-alarma-acústica-autonomía-8-15-minutos-color-1156286.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:37:00",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Campana telescópica ok. OHO 6131 M, 2 velocidades, 387m³/h, 60cm, 2 motores, led",
+      "precio": 53.96,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034799164?itmmeta=01MAWK0K1378ZTAR6JVHBXHT8P&hash=item202383e23c:g:5cMAAeSwnbNrMWRY",
+      "imagen_url": "https://i.ebayimg.com/images/g/5cMAAeSwnbNrMWRY/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_campana-extraible-ok-oho-6131-m-2-niveles-3876-mh-2-motores-60-cm-acero-inox-1563821.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:36:45",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Samsung Galaxy S26 FE, Grafito, 128GB, 8GB RAM, 6.7\" Dynamic AMOLED 2X FHD+, Exy",
+      "precio": 699.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034693169?itmmeta=01MAWK0K13AP2K4C1PHPZ07T65&hash=item2023824431:g:nUsAAeSwaUdrMVUG",
+      "imagen_url": "https://i.ebayimg.com/images/g/nUsAAeSwaUdrMVUG/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_movil-samsung-galaxy-s26-fe-grafito-128gb-8gb-ram-67-dynamic-amoled-2x-fhd-exynos-2500-4900-mah-1672523.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:36:31",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Samsung Galaxy A57, Violeta, 256 GB, 8 GB RAM, 6.7\" FHD+, Exynos 1680, 5000 mAh,",
+      "precio": 449.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034693475?itmmeta=01MAWK0K11FGVTP5XNA7EW4YPN&hash=item2023824563:g:iVAAAeSwMBRrMVUe",
+      "imagen_url": "https://i.ebayimg.com/images/g/iVAAAeSwMBRrMVUe/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_movil-samsung-galaxy-a57-violeta-256-gb-8-gb-ram-67-fhd-exynos-1680-5000-mah-android-16-1622506.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:36:16",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Arrocera - Ufesa AR4080 Basmati, 700 W, 1.8 l, Cubeta anti adherente extraíble,",
+      "precio": 49.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745284?itmmeta=01MAWK0K11XNDK4K882DC47E3S&hash=item2023830fc4:g:tXcAAeSwMsBrMVmd",
+      "imagen_url": "https://i.ebayimg.com/images/g/tXcAAeSwMsBrMVmd/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-bueno-arrocera-ufesa-ar4080-basmati-700-w-18-l-cubeta-anti-adherente-extraible-funcion-mantener-caliente-negro-1681100.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:36:01",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cargador móvil - Google Pixel Flex Doble puerto USB-C 67W, Carga rápida, 2 USB-C",
+      "precio": 55.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034721700?itmmeta=01MAWK0K10VQZZ6VCETZCFFTCP&hash=item202382b3a4:g:yqwAAeSwHJNrMVdM",
+      "imagen_url": "https://i.ebayimg.com/images/g/yqwAAeSwHJNrMVdM/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cargador-movil-google-pixel-flex-doble-puerto-usb-c-67w-carga-rapida-2-usb-c-nieve-1604511.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:35:46",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Apple Watch SE 3 (2026), GPS+CEL, 40 mm, Caja de aluminio Blanco estrella, Corre",
+      "precio": 269.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034805480?itmmeta=01MAWK0K10ACN68CVV25HA1RSB&hash=item202383fae8:g:sj8AAeSwPNtrMWXs",
+      "imagen_url": "https://i.ebayimg.com/images/g/sj8AAeSwPNtrMWXs/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-watch-se-3-2026-gpscel-40-mm-caja-de-aluminio-blanco-estrella-correa-deportiva-arena-talla-sm-siri-ai-1674570.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:35:32",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Barbero - Braun Series 5 BT5560, 8 accesorios para barba, 40 ajustes de longitud",
+      "precio": 67.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745523?itmmeta=01MAWK0GM26Z6SBHEYTA2MQ0XS&hash=item20238310b3:g:RaUAAeSwqIJrMVm3",
+      "imagen_url": "https://i.ebayimg.com/images/g/RaUAAeSwqIJrMVm3/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_barbero-braun-series-5-bt5560-8-accesorios-para-barba-40-ajustes-de-longitud-bloqueo-de-precision-wetanddry-negro-1595283.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:35:16",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Samsung Galaxy A37, Verde Oscuro, 256 GB, 8 GB RAM, 6.7\" FHD+, Exynos 1480, 5000",
+      "precio": 399.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034691640?itmmeta=01MAWK0GM2BTVH23G8896N5QQ2&hash=item2023823e38:g:dPcAAeSw2eZrMVSX",
+      "imagen_url": "https://i.ebayimg.com/images/g/dPcAAeSw2eZrMVSX/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_movil-samsung-galaxy-a37-verde-oscuro-256-gb-8-gb-ram-67-fhd-exynos-1480-5000-mah-android-16-1622495.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:35:01",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Apple Watch Series 12 (2026), GPS, 46mm, Caja de aluminio Gris espacial, Correa",
+      "precio": 399.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034819188?itmmeta=01MAWK0GM1PFC5FXVC2GQZ1XDK&hash=item2023843074:g:oFQAAeSwFpprMWfP",
+      "imagen_url": "https://i.ebayimg.com/images/g/oFQAAeSwFpprMWfP/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-watch-series-12-2026-gps-46mm-caja-de-aluminio-gris-espacial-correa-deportiva-azul-marino-talla-ml-siri-ai-1674493.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:34:48",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Disco duro externo 5TB - ‎Seagate STKN5000400 Expansion, Portátil, HDD, 5 TB, US",
+      "precio": 189.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034682384?itmmeta=01MAWK0GM1E2Q9HHQXJXYH1GJ8&hash=item2023821a10:g:qvUAAeSwAqdrMVHA",
+      "imagen_url": "https://i.ebayimg.com/images/g/qvUAAeSwAqdrMVHA/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_disco-duro-externo-5tb-seagate-stkn5000400-expansion-portatil-hdd-5000-gb-usb-32-gen-1-negro-1519476.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:34:30",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Ratón inalámbrico - Logitech MX Master 4 + Funda, Bluetooth, Botones personaliza",
+      "precio": 89.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034684470?itmmeta=01MAWK0GM118GXG4GQ4WJZ3RKQ&hash=item2023822236:g:l84AAeSwsQ5rMVJP",
+      "imagen_url": "https://i.ebayimg.com/images/g/l84AAeSwsQ5rMVJP/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_raton-inalambrico-logitech-mx-master-4-funda-bluetooth-botones-personalizables-8000ppp-pc-mac-multidispositivo-carga-rapida-negro-1669454.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:34:11",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Centro de planchado - Rowenta VR7444, 2400 W, 350 g/min, 6.5 bar, Suela de Duril",
+      "precio": 89.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745408?itmmeta=01MAWK0GM1XHVEEZRZB8GH58W9&hash=item2023831040:g:QWgAAeSwVEVrMVml",
+      "imagen_url": "https://i.ebayimg.com/images/g/QWgAAeSwVEVrMVml/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_centro-de-planchado-rowenta-vr7444-2400-w-350-gmin-65-bar-suela-de-durilium-airglide-azul-1624235.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:33:32",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Tostadora - Smeg TSF01CREU, 950 W, 2 rebanadas cortas, 2 ranuras, 50's Style, Ac",
+      "precio": 150.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745491?itmmeta=01MAWK0GM0DKZ5G4N0TC58MMVX&hash=item2023831093:g:vrAAAeSw57BrMVmy",
+      "imagen_url": "https://i.ebayimg.com/images/g/vrAAAeSw57BrMVmy/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tostadora-smeg-tsf01creu-950-w-2-rebanadas-2-ranuras-50-s-style-acabado-brillante-crema-1453017.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:33:10",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Centro de planchado - Philips PerfectCare Serie 6000 PSG6066/20, 2400 W, 8 Bar,",
+      "precio": 185.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745600?itmmeta=01MAWK0GM03BGDP00YAZ7MH2SH&hash=item2023831100:g:tY0AAeSwJ1drMVnB",
+      "imagen_url": "https://i.ebayimg.com/images/g/tY0AAeSwJ1drMVnB/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_plancha-de-vapor-philips-perfectcare-serie-psg606620-2400w-130-gmin-12l-optimaltemp-hierro-gris-1530517.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:32:18",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Depiladora - Braun Silk·épil 7 7-081 SkinSpa, Tecnología MicroGrip, Luz SmartLig",
+      "precio": 138.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034746582?itmmeta=01MAWK0GKZ4JNJMAC8RNXXVDF7&hash=item20238314d6:g:VScAAeSwRR1rMVoT",
+      "imagen_url": "https://i.ebayimg.com/images/g/VScAAeSwRR1rMVoT/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_depiladora-braun-silkepil-7-7-081-skinspa-tecnologia-microgrip-luz-smartlight-wetanddry-piel-suave-duradera-todo-en-uno-plata-1622633.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:32:04",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Smartwatch - Huawei Watch GT 7, 41mm, Hasta 21 días de Autonomía, Pantalla AMOLE",
+      "precio": 220.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034817933?itmmeta=01MAWK0GKZCDFW5QCDXT3P1V9H&hash=item2023842b8d:g:1SwAAeSwO4JrMWex",
+      "imagen_url": "https://i.ebayimg.com/images/g/1SwAAeSwO4JrMWex/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_smartwatch-huawei-watch-gt-7-41mm-hasta-21-dias-de-autonomia-pantalla-amoled-132-resistente-al-agua-rosa-1669966.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:31:49",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Apple Watch Series 12 (2026), GPS, 46mm, Caja de aluminio Negra, Correa deportiv",
+      "precio": 399.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034820588?itmmeta=01MAWK0GKYDAC070C261MXYDCS&hash=item20238435ec:g:EjAAAeSwxsprMWgO",
+      "imagen_url": "https://i.ebayimg.com/images/g/EjAAAeSwxsprMWgO/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-watch-series-12-2026-gps-46mm-caja-de-aluminio-negra-correa-deportiva-negra-talla-ml-siri-ai-1674495.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:31:34",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Apple Watch SE 3 (2026), GPS, 44 mm, Caja de aluminio Medianoche, Correa deporti",
+      "precio": 229.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034820819?itmmeta=01MAWK0GKYFQMPWBTFGEBYWT2C&hash=item20238436d3:g:FLIAAeSwEWtrMWgr",
+      "imagen_url": "https://i.ebayimg.com/images/g/FLIAAeSwEWtrMWgr/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-watch-se-3-2026-gps-44-mm-caja-de-aluminio-medianoche-correa-deportiva-azul-marino-talla-ml-siri-ai-1674479.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:31:18",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Smartwatch - Huawei Watch GT 7, 46mm, Hasta 21 días de Autonomía, Pantalla AMOLE",
+      "precio": 210.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034820253?itmmeta=01MAWK0GKY8C69S10A9HRKEKCR&hash=item202384349d:g:XR0AAeSwZNNrMWfr",
+      "imagen_url": "https://i.ebayimg.com/images/g/XR0AAeSwZNNrMWfr/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_smartwatch-huawei-watch-gt-7-46mm-hasta-21-dias-de-autonomia-pantalla-amoled-147-resistente-al-agua-negro-1669970.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:31:03",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Secador - BaByliss Air Wand, Alisador y Styler, De cabello mojado a peinado perf",
+      "precio": 71.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745570?itmmeta=01MAWK0GKYPY364M7F6XBFFK4M&hash=item20238310e2:g:tJsAAeSw3h9rMVm9",
+      "imagen_url": "https://i.ebayimg.com/images/g/tJsAAeSw3h9rMVm9/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_secador-babyliss-air-wand-4-niveles-temperatura-3-velocidades-alisador-y-styler-azul-1572581.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:30:50",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cepillo eléctrico - Philips Sonicare 6500 HX7410/02, App, Tecnología sónica, Sen",
+      "precio": 84.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745350?itmmeta=01MAWK0GKXKSC9M31NNHY2XCQ1&hash=item2023831006:g:uP8AAeSwfAJrMVmi",
+      "imagen_url": "https://i.ebayimg.com/images/g/uP8AAeSwfAJrMVmi/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cepillo-electrico-philips-sonicare-6500-hx741002-tecnologia-sonica-sensor-de-presion-3-modos-3-intensidades-blanco-1581935.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:30:35",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Aspirador sin bolsa Dyson Big Ball™con cabezal Motorbar™antienredos,135AW,1.6 l",
+      "precio": 269.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034764908?itmmeta=01MAWK0GKXPP44SWCTV1F2HYFR&hash=item2023835c6c:g:pq4AAeSwO4JrMV27",
+      "imagen_url": "https://i.ebayimg.com/images/g/pq4AAeSwO4JrMV27/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_aspirador-sin-bolsa-dyson-big-balltm-con-cabezal-motorbartm-antienredos-135-aw-cubo-16-l-accesorios-niquel-1669284.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:30:19",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Afeitadora - Braun Afeitadora eléctrica Series 9 Sport  9110s, Wet&Dry, Autonomí",
+      "precio": 179.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034745450?itmmeta=01MAWK0GKX13E3Q3ZYRF3MED01&hash=item202383106a:g:5MoAAeSwN~1rMVmr",
+      "imagen_url": "https://i.ebayimg.com/images/g/5MoAAeSwN~1rMVmr/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_afeitadora-braun-afeitadora-electrica-series-9-sport-9110s-wetanddry-autonomia-60-min-negro-1670789.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:30:01",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Apple AirTag (2.ª generación), Localizador, Paquete de 4 unidades, Bluetooth, Ch",
+      "precio": 79.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034722221?itmmeta=01MAWK0GKWWK71TQ6WV541MFEC&hash=item202382b5ad:g:q34AAeSwHq1rMVdo",
+      "imagen_url": "https://i.ebayimg.com/images/g/q34AAeSwHq1rMVdo/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-airtag-2a-generacion-localizador-paquete-de-4-unidades-bluetooth-chip-u1-nfc-privaciad-de-serie-plata-1619406.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:28:55",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Apple funda transparente con MagSafe para el iPhone 18 Pro",
+      "precio": 49.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034720131?itmmeta=01MAWK0GKW2BDZCMECYR3FE4M2&hash=item202382ad83:g:k1sAAeSwwPhrMVcQ",
+      "imagen_url": "https://i.ebayimg.com/images/g/k1sAAeSwwPhrMVcQ/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-funda-transparente-con-magsafe-para-el-iphone-18-pro-1674418.html",
+      "fecha_visto_primera_vez": "2026-12-27 20:28:34",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Cafetera express - De'Longhi Dedica EC685.M, 1300 W, 15 bar, Thermoblock,",
       "precio": 149.0,
@@ -745,32 +1304,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Impresora multifunción tinta - Epson EcoTank ET-2956, ET-2950 series, Inyección",
-      "precio": 229.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/138034188129?itmmeta=01MAW0TZH0B3VSKZG81ME8K15N&hash=item20237a8f61:g:K70AAeSwYldrMQYk",
-      "imagen_url": "https://i.ebayimg.com/images/g/K70AAeSwYldrMQYk/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_impresora-epson-ecotank-et-2956-inyeccion-de-tinta-wifi-escaner-y-copia-a4-blanco-1607427.html",
-      "fecha_visto_primera_vez": "2026-12-27 15:12:08",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Impresora multifunción láser - HP LaserJet Pro 3302sdw, Wi-Fi, Impresión a doble",
-      "precio": 279.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/138034188148?itmmeta=01MAW0TZGZNCNVG9VW5RFM5R2R&hash=item20237a8f74:g:3FIAAeSwzClrMQYm",
-      "imagen_url": "https://i.ebayimg.com/images/g/3FIAAeSwzClrMQYm/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_impresora-multifuncion-hp-laserjet-pro-3302sdw-laser-wi-fi-impresion-a-doble-cara-pantalla-tactil-cgd-wolf-pro-security-gris-1574431.html",
-      "fecha_visto_primera_vez": "2026-12-27 15:11:51",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "PS4 God of War Ragnarök",
       "precio": 26.0,
       "moneda": "EUR",
@@ -962,32 +1495,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafe-en-grano-cafe-de-finca-colombia-cooperativa-ally-colombia-caturra-y-castillo-cacao-y-frutos-secos-tostados-250g-1578878.html",
       "fecha_visto_primera_vez": "2026-12-26 15:31:18",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Bombilla inteligente - Muvit iO MIOPAK006, Pack de 3, 5.5 W, 400 lm, RGB + CCT,",
-      "precio": 11.04,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952099856?itmmeta=01MASDBWNPKNVQYAX9NFHRC8SE&hash=item4e73e90410:g:0fgAAeSwhp9rKAeE",
-      "imagen_url": "https://i.ebayimg.com/images/g/0fgAAeSwhp9rKAeE/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_bombilla-inteligente-muvit-io-miopak006-pack-de-3-5-5-w-400-lm-rgb-cct-2700k-–-6500k-multicolor-1501734.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:31:04",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Apple Watch Series 12 (2026), GPS, 46mm, Caja de aluminio Negra, Correa deportiv",
-      "precio": 418.5,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336957728224?itmmeta=01MASDBWNPWNYWZK8V1C1R3JK2&hash=item4e743ee5e0:g:2XkAAeSw8TFrLAa0",
-      "imagen_url": "https://i.ebayimg.com/images/g/2XkAAeSw8TFrLAa0/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-watch-series-12-2026-gps-46mm-caja-de-aluminio-negra-correa-deportiva-negra-talla-ml-siri-ai-1674495.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:30:50",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -4797,19 +5304,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cargador-de-pared-samsung-ep-t6010nbegww-60-w-super-fast-charging-sin-cable-negro-1618877.html",
       "fecha_visto_primera_vez": "2026-12-26 05:16:47",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Disco duro externo 12TB - Western Digital WD Easystore Desktop, Sobremesa, HDD",
-      "precio": 299.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336951958015?itmmeta=01MARCC84NBD5HJBRCVFJ1J3PX&hash=item4e73e6d9ff:g:OugAAeSw48VrJ-wb",
-      "imagen_url": "https://i.ebayimg.com/images/g/OugAAeSw48VrJ-wb/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_disco-duro-12-tb-western-digital-wdbama0120hbk-eese-usb-3-0-hdd-externo-negro-1505730.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:16:33",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -18542,19 +19036,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "exposicion sin caja Ventilador de pie - Rowenta Turbo Silence VU5450F0, 32 W,",
-      "precio": 49.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/800917105376?itmmeta=01M7E7A975Z9KNE99V56YBWGRS&hash=itemba7a612ae0:g:UX8AAeSw43tq-Lcg",
-      "imagen_url": "https://i.ebayimg.com/images/g/OVQAAeSwG6VrKCGC/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-ventilador-de-pie-rowenta-turbo-silence-extreme-vu5690f0-34-w-14-m-70-mmin-14-velocidades-control-remoto-1579202.html",
-      "fecha_visto_primera_vez": "2026-11-14 23:47:14",
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Vieta Pro Dual 3, Autonomía 28 h, Cancelación de ruido, IPX4, Negro",
       "precio": 29.99,
       "moneda": "EUR",
@@ -27911,19 +28392,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_memoria-usb-256gb-sandisk-ultra-luxe-type-c-usb-32-hasta-400-mbs-compatible-smartphones-metalico-plata-1572569.html",
       "fecha_visto_primera_vez": "2026-09-12 18:19:23",
-      "seller_id": "mediamarktbahiadecadiz",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Micrófono - Vieta Party Mic 2, 20 - 20000 Hz, 12h Autonomía, USB-C, Jack 6.5 mm,",
-      "precio": 35.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/318843078656?itmmeta=01M2BDD3VA1K3Z0AVS29VHB473&hash=item4a3c874800:g:lCEAAeSwmfdqn~Ho",
-      "imagen_url": "https://i.ebayimg.com/images/g/lCEAAeSwmfdqn~Ho/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_microfono-vieta-party-mic-duo-2-20-20000-hz-12h-autonomia-usb-c-jack-65-mm-negro-1605259.html",
-      "fecha_visto_primera_vez": "2026-09-12 18:17:34",
       "seller_id": "mediamarktbahiadecadiz",
       "nombre_mostrado": null
     },
@@ -55591,6 +56059,32 @@
       ]
     },
     {
+      "clave": "barbero - braun series 5 bt5560, 8 accesorios para barba, 40 ajustes de longitud",
+      "criterio": "titulo",
+      "titulo": "Barbero - Braun Series 5 BT5560, 8 accesorios para barba, 40 ajustes de longitud",
+      "imagen_url": "https://i.ebayimg.com/images/g/tnsAAeSwrsFqV3gr/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktvillaverde",
+          "precio": 64.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406998280136?itmmeta=01M7WZ4SQ11M7W7XC8XQT7G3AB&hash=item5ec2fce7c8:g:tnsAAeSwrsFqV3gr"
+        },
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 67.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034745523?itmmeta=01MAWK0GM26Z6SBHEYTA2MQ0XS&hash=item20238310b3:g:RaUAAeSwqIJrMVm3"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 67.49,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336952133080?itmmeta=01MASDBJWRWGGSPR2NHS2QVARA&hash=item4e73e985d8:g:0tAAAeSwIBZrKAyr"
+        }
+      ]
+    },
+    {
       "clave": "kit apilable - scanpart 150120105, kit unión lavadora y secadora, bastidor inter",
       "criterio": "titulo",
       "titulo": "Kit apilable - Scanpart 150120105, Kit unión Lavadora y secadora, Bastidor inter",
@@ -57359,6 +57853,26 @@
           "precio": 88.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/188695483207?itmmeta=01M0A7HMM9HYV3W1V316WS90NG&hash=item2bef209347:g:dX0AAeSwxLNqZN~s"
+        }
+      ]
+    },
+    {
+      "clave": "cepillo eléctrico - philips sonicare 6500 hx7410/02, app, tecnología sónica, sen",
+      "criterio": "titulo",
+      "titulo": "Cepillo eléctrico - Philips Sonicare 6500 HX7410/02, App, Tecnología sónica, Sen",
+      "imagen_url": "https://i.ebayimg.com/images/g/uP8AAeSwfAJrMVmi/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 84.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034745350?itmmeta=01MAWK0GKXKSC9M31NNHY2XCQ1&hash=item2023831006:g:uP8AAeSwfAJrMVmi"
+        },
+        {
+          "tienda": "mediamarktcastellon",
+          "precio": 95.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/188727595880?itmmeta=01M0A7HQ3BQGFK0X9B6VZ7BJVJ&hash=item2bf10a9368:g:kBUAAeSwS~JqbhPe"
         }
       ]
     },
@@ -59163,26 +59677,6 @@
       ]
     },
     {
-      "clave": "barbero - braun series 5 bt5560, 8 accesorios para barba, 40 ajustes de longitud",
-      "criterio": "titulo",
-      "titulo": "Barbero - Braun Series 5 BT5560, 8 accesorios para barba, 40 ajustes de longitud",
-      "imagen_url": "https://i.ebayimg.com/images/g/tnsAAeSwrsFqV3gr/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktvillaverde",
-          "precio": 64.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/406998280136?itmmeta=01M7WZ4SQ11M7W7XC8XQT7G3AB&hash=item5ec2fce7c8:g:tnsAAeSwrsFqV3gr"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 67.49,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952133080?itmmeta=01MASDBJWRWGGSPR2NHS2QVARA&hash=item4e73e985d8:g:0tAAAeSwIBZrKAyr"
-        }
-      ]
-    },
-    {
       "clave": "cámara instantánea - polaroid now+ generación 3, bluetooth, batería recargable",
       "criterio": "titulo",
       "titulo": "Cámara instantánea - Polaroid Now+ Generación 3, Bluetooth, Batería recargable",
@@ -59519,6 +60013,26 @@
           "precio": 2.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/396873457519?itmmeta=01M89H4SY8YGAX5NHGQVE6E3N4&hash=item5c67805f6f:g:V~wAAeSwhKtqtQfX"
+        }
+      ]
+    },
+    {
+      "clave": "depiladora - braun silk·épil 7 7-081 skinspa, tecnología microgrip, luz smartlig",
+      "criterio": "titulo",
+      "titulo": "Depiladora - Braun Silk·épil 7 7-081 SkinSpa, Tecnología MicroGrip, Luz SmartLig",
+      "imagen_url": "https://i.ebayimg.com/images/g/IcoAAeSwlYdrBum6/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktfanmallorca",
+          "precio": 85.49,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/960241500795?itmmeta=01M89GBAE6E02MJJPJ9V7QPFBP&hash=itemdf92da827b:g:IcoAAeSwlYdrBum6"
+        },
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 138.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034746582?itmmeta=01MAWK0GKZ4JNJMAC8RNXXVDF7&hash=item20238314d6:g:VScAAeSwRR1rMVoT"
         }
       ]
     },
@@ -59939,6 +60453,126 @@
           "precio": 9.9,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/860224629620?itmmeta=01MA5DD3YCYCQBY9KAYPRJHAAM&hash=itemc849622b74:g:DQMAAeSwxOBrHAVq"
+        }
+      ]
+    },
+    {
+      "clave": "centro de planchado - philips perfectcare serie 6000 psg6066/20, 2400 w, 8 bar,",
+      "criterio": "titulo",
+      "titulo": "Centro de planchado - Philips PerfectCare Serie 6000 PSG6066/20, 2400 W, 8 Bar,",
+      "imagen_url": "https://i.ebayimg.com/images/g/tY0AAeSwJ1drMVnB/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 185.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034745600?itmmeta=01MAWK0GM03BGDP00YAZ7MH2SH&hash=item2023831100:g:tY0AAeSwJ1drMVnB"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 224.1,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336952106948?itmmeta=01MARCCADTTJSR3VJ49FRTVGH8&hash=item4e73e91fc4:g:1OcAAeSwLJ1rKAi4"
+        }
+      ]
+    },
+    {
+      "clave": "cartucho de tinta - hp 301 xl, color negro, alto rendimiento",
+      "criterio": "titulo",
+      "titulo": "Cartucho de tinta - HP 301 XL, color negro, alto rendimiento",
+      "imagen_url": "https://i.ebayimg.com/images/g/nEQAAeSwaSJrMVHH/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 50.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034682837?itmmeta=01MAWK0K16MPQ62K6CHV25287J&hash=item2023821bd5:g:nEQAAeSwaSJrMVHH"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 55.79,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336952108650?itmmeta=01MARCCADYQ387XQ9MJD2JPPN4&hash=item4e73e9266a:g:LSAAAeSwoa1rKAkW"
+        }
+      ]
+    },
+    {
+      "clave": "afeitadora - braun afeitadora eléctrica series 9 sport  9110s, wet&dry, autonomí",
+      "criterio": "titulo",
+      "titulo": "Afeitadora - Braun Afeitadora eléctrica Series 9 Sport  9110s, Wet&Dry, Autonomí",
+      "imagen_url": "https://i.ebayimg.com/images/g/5MoAAeSwN~1rMVmr/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 179.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034745450?itmmeta=01MAWK0GKX13E3Q3ZYRF3MED01&hash=item202383106a:g:5MoAAeSwN~1rMVmr"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 179.1,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336952127542?itmmeta=01MARCCCRKWSS6CEZJPMKH16P5&hash=item4e73e97036:g:wUoAAeSwiRBrKAvL"
+        }
+      ]
+    },
+    {
+      "clave": "secador - babyliss air wand, alisador y styler, de cabello mojado a peinado perf",
+      "criterio": "titulo",
+      "titulo": "Secador - BaByliss Air Wand, Alisador y Styler, De cabello mojado a peinado perf",
+      "imagen_url": "https://i.ebayimg.com/images/g/tJsAAeSw3h9rMVm9/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 71.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034745570?itmmeta=01MAWK0GKYPY364M7F6XBFFK4M&hash=item20238310e2:g:tJsAAeSw3h9rMVm9"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 71.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336952107113?itmmeta=01MASDBJWQDP5EJ955DSFBWW5Q&hash=item4e73e92069:g:VE0AAeSwckprKAjH"
+        }
+      ]
+    },
+    {
+      "clave": "smartwatch - huawei watch gt 7, 41mm, hasta 21 días de autonomía, pantalla amole",
+      "criterio": "titulo",
+      "titulo": "Smartwatch - Huawei Watch GT 7, 41mm, Hasta 21 días de Autonomía, Pantalla AMOLE",
+      "imagen_url": "https://i.ebayimg.com/images/g/1SwAAeSwO4JrMWex/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 220.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034817933?itmmeta=01MAWK0GKZCDFW5QCDXT3P1V9H&hash=item2023842b8d:g:1SwAAeSwO4JrMWex"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 224.1,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336953975127?itmmeta=01MASDBQM176M5801ZBTH3PEE9&hash=item4e7405a157:g:8UsAAeSw3ohrKXWC"
+        }
+      ]
+    },
+    {
+      "clave": "plancha de vapor - philips dst7031/70, 2800 w, steamglide plus, quick calc relea",
+      "criterio": "titulo",
+      "titulo": "Plancha de vapor - Philips DST7031/70, 2800 W, SteamGlide Plus, Quick Calc Relea",
+      "imagen_url": "https://i.ebayimg.com/images/g/my4AAeSwjtRrMVmu/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 68.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034745471?itmmeta=01MAWK0NMFX278DFZN5EHDHAMG&hash=item202383107f:g:my4AAeSwjtRrMVmu"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 68.4,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336954018038?itmmeta=01MASDBQM49BCJZDYD7HFSMNXW&hash=item4e740648f6:g:XXwAAeSw3oprKX2f"
         }
       ]
     }
