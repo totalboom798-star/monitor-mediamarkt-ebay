@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-27T04:59:36.748232+00:00",
+  "actualizado": "2026-12-27T15:23:07.553540+00:00",
   "total_tiendas": 101,
-  "total_articulos": 4077,
+  "total_articulos": 4094,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -154,11 +154,6 @@
       "num_articulos": 40
     },
     {
-      "seller_id": "mediamarktcampanar",
-      "nombre_mostrado": null,
-      "num_articulos": 39
-    },
-    {
       "seller_id": "mediamarktdonosti",
       "nombre_mostrado": null,
       "num_articulos": 39
@@ -229,6 +224,11 @@
       "num_articulos": 36
     },
     {
+      "seller_id": "mediamarktcampanar",
+      "nombre_mostrado": null,
+      "num_articulos": 35
+    },
+    {
       "seller_id": "mediamarktciudadreal",
       "nombre_mostrado": null,
       "num_articulos": 35
@@ -249,6 +249,11 @@
       "num_articulos": 35
     },
     {
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null,
+      "num_articulos": 34
+    },
+    {
       "seller_id": "mediamarktmajadahonda",
       "nombre_mostrado": null,
       "num_articulos": 34
@@ -262,11 +267,6 @@
       "seller_id": "mediamarkttorrejon",
       "nombre_mostrado": null,
       "num_articulos": 33
-    },
-    {
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null,
-      "num_articulos": 32
     },
     {
       "seller_id": "mediamarktburgos",
@@ -327,6 +327,11 @@
       "seller_id": "mediamarktgrancasa",
       "nombre_mostrado": null,
       "num_articulos": 23
+    },
+    {
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null,
+      "num_articulos": 22
     },
     {
       "seller_id": "mediamarktfrancescmacia",
@@ -392,11 +397,6 @@
       "seller_id": "mediamarktsantander",
       "nombre_mostrado": null,
       "num_articulos": 4
-    },
-    {
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null,
-      "num_articulos": 3
     },
     {
       "seller_id": "mediamarktgava",
@@ -510,6 +510,292 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "Cafetera express - De'Longhi Dedica EC685.M, 1300 W, 15 bar, Thermoblock,",
+      "precio": 149.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/198887338885?itmmeta=01MAW1G3D56VTDY1G3PSTDDBPA&hash=item2e4e9bf385:g:QkEAAeSwQVBrK7y6",
+      "imagen_url": "https://i.ebayimg.com/images/g/QkEAAeSwQVBrK7y6/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-express-de-longhi-ec-dedica-685-m-bomba-de-presión-thermoblock-1350-w-color-metal-1359168.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:22:32",
+      "seller_id": "mediamarktcampanar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "USADA Cafetera express - Cecotec Power Espresso 20, 850W, Presión 20 bares",
+      "precio": 35.95,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801088145669?itmmeta=01MAW17BN7XBKZM1BKKN8XBMSG&hash=itemba84930905:g:NjoAAeSw-zBrMNuq",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-express-cafetera-espresso-power-espresso-cecotec-presion-20-bar-brazo-doble-salida-black-1588939.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:17:36",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "USADA Robot friegasuelos - Cecotec Conga X50, 50 W, 240 min autonomía",
+      "precio": 195.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/801088154923?itmmeta=01MAW17BN6R6YCPXHHFQG91Q04&hash=itemba84932d2b:g:LD0AAeSwdfFrMN1t",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_robot-friegasuelos-cecotec-conga-x50-50-w-240-min-autonomia-navegacion-laser-fregado-spin-15000-pa-negro-1605446.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:17:22",
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Impresora multifunción tinta - HP Envy 6122e, Serie 6020, HP+, Wi-Fi, Fax móvil,",
+      "precio": 85.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034190792?itmmeta=01MAW0V20DPYBZ8APPA9MDVWGM&hash=item20237a99c8:g:eGwAAeSwahFrMQdT",
+      "imagen_url": "https://i.ebayimg.com/images/g/eGwAAeSwahFrMQdT/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_impresora-multifuncion-hp-envy-6122e-hp-wi-fi-fax-movil-impresion-fotografica-a-doble-cara-automatica-blanco-1587274.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:16:02",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Auriculares True Wireless Samsung Galaxy Buds4,(ANC),Bluetooth 6.1,Autonomía 5 h",
+      "precio": 134.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034177036?itmmeta=01MAW0V20AFG0YQJETWZMAHBXZ&hash=item20237a640c:g:R~8AAeSwei1rMQNi",
+      "imagen_url": "https://i.ebayimg.com/images/g/R~8AAeSwei1rMQNi/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_auriculares-true-wireless-samsung-galaxy-buds4-cancelacion-activa-de-ruido-anc-bluetooth-61-autonomia-hasta-5-horas-con-anc-negro-1620431.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:15:46",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "TV QLED 55\" - Philips 55PQS8501/12, Ambilight, UHD 4K, Smart TV, Dolby Atmos, Ti",
+      "precio": 375.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034173550?itmmeta=01MAW0V2099ABDXGDG5M5705YP&hash=item20237a566e:g:o50AAeSwwPBrMQI6",
+      "imagen_url": "https://i.ebayimg.com/images/g/o50AAeSwwPBrMQI6/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-qled-55-philips-55pqs850112-uhd-4k-pixel-precise-ultra-hd-smart-tv-dvb-t2-ambilight-dolby-atmos-hdr10-negro-1668301.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:15:29",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "All in one - Lenovo IdeaCentre AIO 27ILL11, 27\" Full-HD, Intel® Core™ Ultra 7 25",
+      "precio": 849.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034190041?itmmeta=01MAW0TZH4F9VQT0APC03WXB0F&hash=item20237a96d9:g:Q0YAAeSwgXxrMQcj",
+      "imagen_url": "https://i.ebayimg.com/images/g/Q0YAAeSwgXxrMQcj/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_all-in-one-lenovo-ideacentre-aio-27ill11-27-full-hd-intelr-coretm-ultra-7-256v-16gb-ram-512gb-ssd-arctm-140v-w11h-incl-teclado-y-raton-1667326.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:15:13",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Portátil - Lenovo Yoga Slim 7 14AGP11 Copilot+ PC, 14\" OLED, AMD Ryzen™ AI 7 445",
+      "precio": 1079.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034189153?itmmeta=01MAW0TZH4RFS5C9P7ZXQRG7FJ&hash=item20237a9361:g:Ib8AAeSwPKxrMQbW",
+      "imagen_url": "https://i.ebayimg.com/images/g/Ib8AAeSwPKxrMQbW/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-lenovo-yoga-slim-7-14agp11-14-oled-amd-ryzentm-ai-7-445-50-tops-16gb-ram-1tb-ssd-radeontm-840m-w11h-sin-cargador-1667318.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:14:56",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Portátil - Lenovo IdeaPad Slim 3 15IPH11 Copilot+ PC, 15.3\" WUXGA, Intel® Core™",
+      "precio": 899.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034188705?itmmeta=01MAW0TZH394XCKCX2WSPRA3Y6&hash=item20237a91a1:g:1sEAAeSwg8BrMQZ9",
+      "imagen_url": "https://i.ebayimg.com/images/g/1sEAAeSwg8BrMQZ9/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-lenovo-ideapad-slim-3-15iph11-copilot-pc-153-wuxga-intelr-coretm-ultra-5-322-46-tops-16gb-ram-512gb-ssd-w11h-no-incluye-cargador-1670569.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:14:40",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "TV LED 50\" - Philips 50PUS7001/12, UHD 4K, Smart TV, DVB-T2, Dolby Audio, Titan",
+      "precio": 299.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034172982?itmmeta=01MAW0TZH3DB3404PHFN5B9ED6&hash=item20237a5436:g:SlgAAeSwNTRrMQIM",
+      "imagen_url": "https://i.ebayimg.com/images/g/SlgAAeSwNTRrMQIM/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-led-50-philips-50pus700112-uhd-4k-philips-pixel-precise-ultra-hd-smart-tv-dvb-t2-dolby-atmos-y-dtsx-hdr10-negro-1668291.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:14:25",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "FUJIFILM CL PACK 1668146 CAMARA INSTANTANEA INSTAX MINI 13",
+      "precio": 79.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034181519?itmmeta=01MAW0TZH2FG4K7ZGT1M69N0H9&hash=item20237a758f:g:LEsAAeSwJ1drMQSK",
+      "imagen_url": "https://i.ebayimg.com/images/g/LEsAAeSwJ1drMQSK/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_camara-instantanea-fujifilm-instax-mini-13-86-mm-x-54-mm-flash-automatico-espejo-para-selfie-blanco-arcilla-1668146.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:14:10",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "TV QLED 43\" - Philips 43PQS8501/12, UHD 4K, Pixel Precise Ultra HD, Smart TV, DV",
+      "precio": 299.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034170864?itmmeta=01MAW0TZH20R2XHABB2SC09V9J&hash=item20237a4bf0:g:IYsAAeSw2tBrMQFR",
+      "imagen_url": "https://i.ebayimg.com/images/g/IYsAAeSw2tBrMQFR/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-qled-43-philips-43pqs850112-uhd-4k-pixel-precise-ultra-hd-smart-tv-dvb-t2-ambilight-dolby-atmos-hdr10-negro-1668299.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:13:54",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PC gaming - Lenovo LOQ Tower 26ADR10, AMD Ryzen™ 7 8745HX, 16GB RAM, 512GB SSD,",
+      "precio": 1149.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034188102?itmmeta=01MAW0TZH2VYX0CJE0YGVQTZ89&hash=item20237a8f46:g:NyYAAeSwCRJrMQYh",
+      "imagen_url": "https://i.ebayimg.com/images/g/NyYAAeSwCRJrMQYh/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pc-gaming-lenovo-loq-tower-26adr10-amd-ryzentm-7-8745hx-16gb-ram-512gb-ssd-geforce-rtxtm-5060-ti-windows-11-home-negro-1667328.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:13:39",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Cartucho de tinta HP 963,Negro,Cian,Magenta,Amarillo, 1000 pág negro y 700 color",
+      "precio": 99.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034150111?itmmeta=01MAW0TZH1WYVDDTRJK1KXTXAY&hash=item202379fadf:g:L-gAAeSwjaxrMP-m",
+      "imagen_url": "https://i.ebayimg.com/images/g/L-gAAeSwjaxrMP-m/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_hp-cc643ee301-100399561.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:13:23",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Portátil - HP OmniBook 3 Next Gen AI 14-hs0001nsx Copilot+PC, 14\" 2K, Intel® Cor",
+      "precio": 799.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034188896?itmmeta=01MAW0TZH17K5ZETTK0KXK0WQ5&hash=item20237a9260:g:K4gAAeSwO6NrMQap",
+      "imagen_url": "https://i.ebayimg.com/images/g/K4gAAeSwO6NrMQap/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-hp-omnibook-3-next-gen-ai-14-hs0001nsx-copilotpc-14-2k-intelr-coretm-ultra-7-355-49-tops-16-gb-ram-512-gb-ssd-w11h-sin-cargador-1668338.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:13:08",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Altavoz de gran potencia LG POWER 7000, 340W,AI karaokemaster,Bluetooth,Auracast",
+      "precio": 319.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034175448?itmmeta=01MAW0TZH0MR50VFHWQ2X8WWJS&hash=item20237a5dd8:g:Zu8AAeSw9IdrMQLH",
+      "imagen_url": "https://i.ebayimg.com/images/g/Zu8AAeSw9IdrMQLH/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_altavoz-de-gran-potencia-lg-power-7000-340-w-ai-karaoke-master-bluetooth-negro-1673589.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:12:53",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Portátil - Lenovo Chromebook 14M8911, 14\" WUXGA, MediaTek Kompanio 540, 4GB RAM,",
+      "precio": 279.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034188006?itmmeta=01MAW0TZH0JVMG5718F0JH04D2&hash=item20237a8ee6:g:NW4AAeSwyz9rMQYU",
+      "imagen_url": "https://i.ebayimg.com/images/g/NW4AAeSwyz9rMQYU/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-lenovo-chromebook-14m8911-14-wuxga-mediatek-kompanio-540-4gb-ram-128gb-ufs-mali-g57-google-chromeos-no-incluye-cargador-1667311.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:12:39",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PC gaming - Acer Nitro N30-100_B85, AMD Ryzen™ 7 8700F, 16GB RAM, 512GB SSD, GeF",
+      "precio": 1149.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034188041?itmmeta=01MAW0TZH0TV0S79BKX63JYQB7&hash=item20237a8f09:g:ecYAAeSwCUFrMQYb",
+      "imagen_url": "https://i.ebayimg.com/images/g/ecYAAeSwCUFrMQYb/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pc-gaming-acer-nitro-n30-100b85-amd-ryzentm-7-8700f-16gb-ram-512gb-ssd-geforce-rtxtm-5060-windows-11-home-negro-1624391.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:12:23",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Impresora multifunción tinta - Epson EcoTank ET-2956, ET-2950 series, Inyección",
+      "precio": 229.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034188129?itmmeta=01MAW0TZH0B3VSKZG81ME8K15N&hash=item20237a8f61:g:K70AAeSwYldrMQYk",
+      "imagen_url": "https://i.ebayimg.com/images/g/K70AAeSwYldrMQYk/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_impresora-epson-ecotank-et-2956-inyeccion-de-tinta-wifi-escaner-y-copia-a4-blanco-1607427.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:12:08",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Impresora multifunción láser - HP LaserJet Pro 3302sdw, Wi-Fi, Impresión a doble",
+      "precio": 279.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034188148?itmmeta=01MAW0TZGZNCNVG9VW5RFM5R2R&hash=item20237a8f74:g:3FIAAeSwzClrMQYm",
+      "imagen_url": "https://i.ebayimg.com/images/g/3FIAAeSwzClrMQYm/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_impresora-multifuncion-hp-laserjet-pro-3302sdw-laser-wi-fi-impresion-a-doble-cara-pantalla-tactil-cgd-wolf-pro-security-gris-1574431.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:11:51",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS4 God of War Ragnarök",
+      "precio": 26.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034152904?itmmeta=01MAW0TZGX9JFGE1AVFT0S2GE7&hash=item20237a05c8:g:GToAAeSwHq1rMP-Q",
+      "imagen_url": "https://i.ebayimg.com/images/g/GToAAeSwHq1rMP-Q/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps4-god-of-war-ragnarok-1536838.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:11:36",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Nintendo Switch 2 Sociable Soccer Champions Kit for Switch (Código en la caja)",
+      "precio": 17.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138034163099?itmmeta=01MAW0TZGXHTK1EASM8KW0G5H5&hash=item20237a2d9b:g:IAkAAeSwkNprMQBO",
+      "imagen_url": "https://i.ebayimg.com/images/g/IAkAAeSwkNprMQBO/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-sociable-soccer-champions-kit-for-switch-codigo-en-la-caja-1627103.html",
+      "fecha_visto_primera_vez": "2026-12-27 15:10:44",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Portátil - ASUS VivoBook Pro 15 OLED N6506MV-MA055W, 15.6\" 3K, Intel® Core™",
       "precio": 999.0,
@@ -2838,19 +3124,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Espumador de leche - KOENIC KMF 5212, 650W, 400 ml, Negro",
-      "precio": 22.4,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/198887326105?itmmeta=01MARE4JWJ9GEYQXX63VFF3KBF&hash=item2e4e9bc199:g:YPUAAeSwXBxrK7ko",
-      "imagen_url": "https://i.ebayimg.com/images/g/YPUAAeSwXBxrK7ko/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_espumador-de-leche-koenic-kmf-5212-650w-1424384.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:51:57",
-      "seller_id": "mediamarktcampanar",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cepillo de vapor y plancha | Philips STH3020/70, Plancha Vapor Serie 300",
       "precio": 36.6,
       "moneda": "EUR",
@@ -2912,19 +3185,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_batidora-de-vaso-philips-hr276400-800-w-07-l-cuchillas-problend-plus-negro-acero-inoxidable-1571964.html",
       "fecha_visto_primera_vez": "2026-12-26 05:50:42",
-      "seller_id": "mediamarktcampanar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Secador - Rowenta Air Motion CF8C20, Accesorio alisador, Efecto Coanda,",
-      "precio": 69.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/198887334837?itmmeta=01MARE4JWFB6ZD97EH5RHEYDC9&hash=item2e4e9be3b5:g:4jMAAeSwDf9rK7uc",
-      "imagen_url": "https://i.ebayimg.com/images/g/4jMAAeSwDf9rK7uc/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_secador-de-pelo-ionico-rowenta-ultimate-experience-air-motion-cf8c20e0-1300-w-3-niveles-temperatura-3-velocidades-negro-cobre-156425091.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:50:28",
       "seller_id": "mediamarktcampanar",
       "nombre_mostrado": null
     },
@@ -3068,19 +3328,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-superautomatica-rivelia-exam44035b-de-longhi-19-barbar-1450-w-2-tazas-blanco-134731905.html",
       "fecha_visto_primera_vez": "2026-12-26 05:46:36",
-      "seller_id": "mediamarktcampanar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cafetera superautomática - De'Longhi Rivelia EXAM440.55.B, 1450W, 19bar,",
-      "precio": 438.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/198887369785?itmmeta=01MARE4JSZS6MT69P1GVN313BT&hash=item2e4e9c6c39:g:-xkAAeSw6OdrK8HG",
-      "imagen_url": null,
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-superautomatica-de-longhi-rivelia-exam42055bxl-1450-w-15-bar-molinillo-integrado-lattecremahot-deposito-leche-tactil-onyx-black-1671760.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:46:21",
       "seller_id": "mediamarktcampanar",
       "nombre_mostrado": null
     },
@@ -4623,7 +4870,7 @@
       "precio": 50.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801071279585?itmmeta=01MARC1X6PXF8NNC5CH76KF6N5&hash=itemba8391ade1:g:0tsAAeSwQQBrKlRc",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/0tsAAeSwQQBrKlRc/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_robot-aspirador-xiaomi-41722-144-v-450-ml-120-min-blanco-106698630.html?promotional_offer",
@@ -4636,7 +4883,7 @@
       "precio": 55.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/801078296123?itmmeta=01MARC1X6PCTM9A5QH7E725947&hash=itemba83fcbe3b:g:YvoAAeSwt6trLPPO",
-      "imagen_url": null,
+      "imagen_url": "https://i.ebayimg.com/images/g/YvoAAeSwt6trLPPO/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-superautomatica-cecotec-power-espresso-20-steel-pro-latte-1000-w-silver-139566961.html",
@@ -4750,13 +4997,13 @@
     },
     {
       "titulo": "Licuadora Smeg SJF01RDEU, Retro, 0.5 litros, Con palanca, 150 W, Inducción, Rojo",
-      "precio": 199.0,
+      "precio": 149.0,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/138022665514?itmmeta=01MADQN0T0Y0FTR6CDK3HJS7AA&hash=item2022cabd2a:g:AdIAAeSw5dVrKXJu",
-      "imagen_url": "https://i.ebayimg.com/images/g/isAAAeSwMNtrK~ca/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/sSUAAeSwhcFrMOGd/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_exprimidor-smeg-cjf11pkeu-7000-w-rosa-147301187.html",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_licuadora-smeg-sjf01bleu-negro-94588817.html",
       "fecha_visto_primera_vez": "2026-12-22 02:00:31",
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
@@ -7778,19 +8025,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Figura Funko Pop! - Dumbledore Granate, Harry Potter",
-      "precio": 7.92,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/198856230296?itmmeta=01M9MCQMJFP9V9SGWTDVSRKX1C&hash=item2e4cc14598:g:o~oAAeSwDnlrGTyq",
-      "imagen_url": "https://i.ebayimg.com/images/g/o~oAAeSwDnlrGTyq/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_figura-funko-pop-funko-90268-169352526.html",
-      "fecha_visto_primera_vez": "2026-12-12 05:55:17",
-      "seller_id": "mediamarktcampanar",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Estufa de gas - ok. OPH 148121 ES, De exterior, Gas: propano, butano o mixto,",
       "precio": 139.0,
       "moneda": "EUR",
@@ -7839,19 +8073,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_botella-sherwood-astro-bot-450-ml-metal-1607996.html",
       "fecha_visto_primera_vez": "2026-12-12 05:54:06",
-      "seller_id": "mediamarktcampanar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Figura Funko Pop! - Solo Leveling: Yoo Jinho, Vinilo, 10 cm",
-      "precio": 5.69,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/198856238622?itmmeta=01M9MCQMJEV0ATTZ90938KBWQ3&hash=item2e4cc1661e:g:xDcAAeSwVxhrGT6B",
-      "imagen_url": "https://i.ebayimg.com/images/g/xDcAAeSwVxhrGT6B/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_figura-funko-pop-solo-leveling-yoo-jinho-vinilo-10-cm-1604398.html",
-      "fecha_visto_primera_vez": "2026-12-12 05:53:39",
       "seller_id": "mediamarktcampanar",
       "nombre_mostrado": null
     },
@@ -29157,7 +29378,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/2HUAAeSwE51phOXn/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_manos-libres-hama-00184184-155184076.html",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_manos-libres-hama-00184185-155183934.html",
       "fecha_visto_primera_vez": "2026-09-02 04:16:59",
       "seller_id": "mediamarktburgos",
       "nombre_mostrado": null
@@ -53514,56 +53735,6 @@
   ],
   "grupos": [
     {
-      "clave": "espumador de leche - koenic kmf 5212, 650w, 400 ml, negro",
-      "criterio": "titulo",
-      "titulo": "Espumador de leche - KOENIC KMF 5212, 650W, 400 ml, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/H64AAeSwnXpouftF/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktplazadelcarmen",
-          "precio": 20.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/406187583510?itmmeta=01M1694WKY5YHT2WV7ZPDWEPQ5&hash=item5e92aaa816:g:H64AAeSwnXpouftF"
-        },
-        {
-          "tienda": "mediamarktvallecas",
-          "precio": 20.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/397322748766?itmmeta=01M1996HQPDXXE0GN73X094Q49&hash=item5c8248035e:g:FLoAAeSwTclqhyH2"
-        },
-        {
-          "tienda": "mediamarktcampanar",
-          "precio": 22.4,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/198887326105?itmmeta=01MARE4JWJ9GEYQXX63VFF3KBF&hash=item2e4e9bc199:g:YPUAAeSwXBxrK7ko"
-        },
-        {
-          "tienda": "mediamarktvigomeixoeiro",
-          "precio": 23.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/146600668453?itmmeta=01M0AXFA0DBEVV4CMCHD7DBJVE&hash=item222214ad25:g:tOAAAeSwfRBqWQUw"
-        },
-        {
-          "tienda": "mediamarktvigomeixoeiro",
-          "precio": 23.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/147081257777?itmmeta=01M0AXFA0EJ6SGSMD2AX9RA1DY&hash=item223eb9e331:g:IVUAAeSw2AdqWQRc"
-        },
-        {
-          "tienda": "mediamarktdonosti",
-          "precio": 26.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/198516373187?itmmeta=01M1EXH5JGZ9FGDH0GQNNCX88Y&hash=item2e387f76c3:g:TnUAAeSwfwRqYOH6"
-        },
-        {
-          "tienda": "mediamarktvalladolid",
-          "precio": 29.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/206277965886?itmmeta=01M0WNE3DD1F61A093554T44NQ&hash=item30071ff83e:g:g8MAAeSwimlqV2qo"
-        }
-      ]
-    },
-    {
       "clave": "set de cuchillos - tefal colorfood k2733s04, 3 piezas, acero inoxidable, negro",
       "criterio": "titulo",
       "titulo": "Set de cuchillos - Tefal Colorfood K2733S04, 3 piezas, Acero Inoxidable, Negro",
@@ -53604,6 +53775,50 @@
           "precio": 12.74,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/336952104056?itmmeta=01MASDBE012EYTS1TB2ENK8416&hash=item4e73e91478:g:ykkAAeSwVd1rKAgQ"
+        }
+      ]
+    },
+    {
+      "clave": "espumador de leche - koenic kmf 5212, 650w, 400 ml, negro",
+      "criterio": "titulo",
+      "titulo": "Espumador de leche - KOENIC KMF 5212, 650W, 400 ml, Negro",
+      "imagen_url": "https://i.ebayimg.com/images/g/H64AAeSwnXpouftF/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktplazadelcarmen",
+          "precio": 20.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406187583510?itmmeta=01M1694WKY5YHT2WV7ZPDWEPQ5&hash=item5e92aaa816:g:H64AAeSwnXpouftF"
+        },
+        {
+          "tienda": "mediamarktvallecas",
+          "precio": 20.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/397322748766?itmmeta=01M1996HQPDXXE0GN73X094Q49&hash=item5c8248035e:g:FLoAAeSwTclqhyH2"
+        },
+        {
+          "tienda": "mediamarktvigomeixoeiro",
+          "precio": 23.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/146600668453?itmmeta=01M0AXFA0DBEVV4CMCHD7DBJVE&hash=item222214ad25:g:tOAAAeSwfRBqWQUw"
+        },
+        {
+          "tienda": "mediamarktvigomeixoeiro",
+          "precio": 23.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/147081257777?itmmeta=01M0AXFA0EJ6SGSMD2AX9RA1DY&hash=item223eb9e331:g:IVUAAeSw2AdqWQRc"
+        },
+        {
+          "tienda": "mediamarktdonosti",
+          "precio": 26.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/198516373187?itmmeta=01M1EXH5JGZ9FGDH0GQNNCX88Y&hash=item2e387f76c3:g:TnUAAeSwfwRqYOH6"
+        },
+        {
+          "tienda": "mediamarktvalladolid",
+          "precio": 29.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206277965886?itmmeta=01M0WNE3DD1F61A093554T44NQ&hash=item30071ff83e:g:g8MAAeSwimlqV2qo"
         }
       ]
     },
@@ -55320,6 +55535,32 @@
           "precio": 14.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/318890871577?itmmeta=01M3A5FYXGVVSGVDNK80HHP4KK&hash=item4a3f608b19:g:3KUAAeSw5hJqrovM"
+        }
+      ]
+    },
+    {
+      "clave": "ps4 god of war ragnarök",
+      "criterio": "titulo",
+      "titulo": "PS4 God of War Ragnarök",
+      "imagen_url": "https://i.ebayimg.com/images/g/GToAAeSwHq1rMP-Q/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 26.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138034152904?itmmeta=01MAW0TZGX9JFGE1AVFT0S2GE7&hash=item20237a05c8:g:GToAAeSwHq1rMP-Q"
+        },
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 52.69,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336952103507?itmmeta=01MARCCADR9V8XM8TFMXAD4TRX&hash=item4e73e91253:g:XpMAAeSwVuZrKAgG"
+        },
+        {
+          "tienda": "mediamarktcordoba",
+          "precio": 53.91,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/920017089762?itmmeta=01M4E20DH0TG16A6QKB58DNK4M&hash=itemd6354ab4e2:g:ADwAAeSwXvtqxiFq"
         }
       ]
     },
@@ -58702,22 +58943,22 @@
       ]
     },
     {
-      "clave": "ps4 god of war ragnarök",
+      "clave": "nintendo switch 2 sociable soccer champions kit for switch (código en la caja)",
       "criterio": "titulo",
-      "titulo": "PS4 God of War Ragnarök",
-      "imagen_url": "https://i.ebayimg.com/images/g/XpMAAeSwVuZrKAgG/s-l300.webp",
+      "titulo": "Nintendo Switch 2 Sociable Soccer Champions Kit for Switch (Código en la caja)",
+      "imagen_url": "https://i.ebayimg.com/images/g/IAkAAeSwkNprMQBO/s-l300.webp",
       "ofertas": [
         {
-          "tienda": "mediamarktcalafell",
-          "precio": 52.69,
+          "tienda": "mediamarktalcala",
+          "precio": 17.99,
           "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952103507?itmmeta=01MARCCADR9V8XM8TFMXAD4TRX&hash=item4e73e91253:g:XpMAAeSwVuZrKAgG"
+          "url": "https://www.ebay.es/itm/138034163099?itmmeta=01MAW0TZGXHTK1EASM8KW0G5H5&hash=item20237a2d9b:g:IAkAAeSwkNprMQBO"
         },
         {
           "tienda": "mediamarktcordoba",
-          "precio": 53.91,
+          "precio": 19.71,
           "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/920017089762?itmmeta=01M4E20DH0TG16A6QKB58DNK4M&hash=itemd6354ab4e2:g:ADwAAeSwXvtqxiFq"
+          "url": "https://www.ebay.es/itm/920017089846?itmmeta=01M4E20DH0PMC2071EPM0DXD6A&hash=itemd6354ab536:g:CNwAAeSw-CpqxiGp"
         }
       ]
     },
@@ -59538,6 +59779,26 @@
           "precio": 35.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/377679500996?itmmeta=01M93J7NMFEJ000DJNY6BK382N&hash=item57ef73d6c4:g:XtcAAeSwDyNrCIhN"
+        }
+      ]
+    },
+    {
+      "clave": "cafetera express - de'longhi dedica ec685.m, 1300 w, 15 bar, thermoblock,",
+      "criterio": "titulo",
+      "titulo": "Cafetera express - De'Longhi Dedica EC685.M, 1300 W, 15 bar, Thermoblock,",
+      "imagen_url": "https://i.ebayimg.com/images/g/x04AAeSwoydrG7xQ/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalmeria",
+          "precio": 98.97,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/880197237409?itmmeta=01M9J8WF9D0Q53ZB779NTQTSBY&hash=itemccefd7faa1:g:x04AAeSwoydrG7xQ"
+        },
+        {
+          "tienda": "mediamarktcampanar",
+          "precio": 149.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/198887338885?itmmeta=01MAW1G3D56VTDY1G3PSTDDBPA&hash=item2e4e9bf385:g:QkEAAeSwQVBrK7y6"
         }
       ]
     },
