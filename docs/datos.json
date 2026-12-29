@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-29T12:13:19.991641+00:00",
+  "actualizado": "2026-12-29T22:22:59.423482+00:00",
   "total_tiendas": 101,
-  "total_articulos": 4152,
+  "total_articulos": 4160,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
@@ -41,7 +41,7 @@
     {
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null,
-      "num_articulos": 80
+      "num_articulos": 84
     },
     {
       "seller_id": "mediamarktbahiadecadiz",
@@ -104,11 +104,6 @@
       "num_articulos": 46
     },
     {
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null,
-      "num_articulos": 45
-    },
-    {
       "seller_id": "mediamarktrivas",
       "nombre_mostrado": null,
       "num_articulos": 45
@@ -142,6 +137,11 @@
       "seller_id": "mediamarktsabadell",
       "nombre_mostrado": null,
       "num_articulos": 42
+    },
+    {
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null,
+      "num_articulos": 41
     },
     {
       "seller_id": "mediamarktgranadanevada",
@@ -224,6 +224,11 @@
       "num_articulos": 37
     },
     {
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null,
+      "num_articulos": 36
+    },
+    {
       "seller_id": "mediamarktgirona",
       "nombre_mostrado": null,
       "num_articulos": 36
@@ -254,11 +259,6 @@
       "num_articulos": 34
     },
     {
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null,
-      "num_articulos": 33
-    },
-    {
       "seller_id": "mediamarktjaen",
       "nombre_mostrado": null,
       "num_articulos": 33
@@ -267,6 +267,11 @@
       "seller_id": "mediamarkttorrejon",
       "nombre_mostrado": null,
       "num_articulos": 33
+    },
+    {
+      "seller_id": "mediamarktbadajoz",
+      "nombre_mostrado": null,
+      "num_articulos": 32
     },
     {
       "seller_id": "mediamarktparets",
@@ -302,11 +307,6 @@
       "seller_id": "mediamarktlosbarrios",
       "nombre_mostrado": null,
       "num_articulos": 28
-    },
-    {
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null,
-      "num_articulos": 27
     },
     {
       "seller_id": "mediamarkttarragona",
@@ -510,6 +510,565 @@
     }
   ],
   "articulos_recientes": [
+    {
+      "titulo": "iPhone Air, Azul cielo, 256 GB, 5G, 6.5 \" OLED Super Retina XDR, Chip A19 Pro",
+      "precio": 919.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/158334068625?itmmeta=01MB1Y375DY2ABWHXMDG0A334S&hash=item24dd722791:g:Ot8AAeSwJ5VqtVy8",
+      "imagen_url": "https://i.ebayimg.com/images/g/Ot8AAeSwJ5VqtVy8/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-iphone-18-pro-azul-glaciar-256-gb-63-oled-super-retina-xdr-5g-chip-a20-pro-siri-ai-ios-1674336.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:22:31",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Altavoz inalámbrico - Vieta Upper 4, 45 W, Bluetooth, 13h Autonomía",
+      "precio": 63.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/158343434355?itmmeta=01MB1Y375DNSDSFHR6ZP8R082F&hash=item24de011073:g:mS4AAeSw14Nq9w9Y",
+      "imagen_url": "https://i.ebayimg.com/images/g/mS4AAeSw14Nq9w9Y/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_altavoz-inalambrico-vieta-upper-4-45-w-bluetooth-13h-autonomia-ipx7-led-rgb-conexion-dual-verde-1581201.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:22:17",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Sennheiser Momentum 4 Wireless, Autonomía 60 h, Diadema,",
+      "precio": 199.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960312384785?itmmeta=01MB1Y375B9F03XZBXFZSJ4ME5&hash=itemdf97141d11:g:sv4AAeSwV7drIDpb",
+      "imagen_url": "https://i.ebayimg.com/images/g/sv4AAeSwV7drIDpb/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_auriculares-inalambricos-sennheiser-momentum-4-cancelacion-ruido-adaptativa-autonomia-60h-bluetooth-gris-1568006.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:22:02",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Luces LED - Muvit iO MIOLST002, RGB + Wi-Fi, Google Home, Amazon Alexa, Blanco",
+      "precio": 25.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/158333087894?itmmeta=01MB1Y375B882W08R63M1FX652&hash=item24dd633096:g:stQAAeSwiftq9xH~",
+      "imagen_url": "https://i.ebayimg.com/images/g/stQAAeSwiftq9xH~/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_muvit-io-tira-led-wifi-rgbcct-5m-1507394.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:21:47",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Mini ventilador - HTW HTW-VMI-05TP, 5 W, 1 Velocidad, Caudal de aire",
+      "precio": 9.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/158334211895?itmmeta=01MB1Y37591QXRAPHJ28PW4K77&hash=item24dd745737:g:R98AAeSwjtRqtWg4",
+      "imagen_url": "https://i.ebayimg.com/images/g/R98AAeSwjtRqtWg4/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mini-ventilador-htw-htw-vmi-05tp-5-w-1-velocidad-caudal-de-aire-de-19-mmin-portatil-blanco-1669851.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:21:33",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Philips Smart LED, Bombilla LED E27, 13W, 1521 Lúmenes, Blanco Regulable, Wi-Fi+",
+      "precio": 8.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960326535616?itmmeta=01MB1Y37597WG4TMDFGWRP5J6F&hash=itemdf97ec09c0:g:XUUAAeSwAZ9rJSh9",
+      "imagen_url": "https://i.ebayimg.com/images/g/XUUAAeSwAZ9rJSh9/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_bombilla-led-philips-100w-2700k-e27-e27-100-w-230-v-2700-k-eficiencia-energetica-e-blanco-176212853.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:20:45",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Funda móvil - Google Pixel 8 Case, Para Google Pixel 8, Silicona, Menta",
+      "precio": 34.9,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960330899023?itmmeta=01MB1Y37586XDYQHNQSKF8T42D&hash=itemdf982e9e4f:g:Fc0AAeSwX-ZrJsp~",
+      "imagen_url": "https://i.ebayimg.com/images/g/Fc0AAeSwX-ZrJsp~/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-pixel-8-case-google-google-pixel-8-mint-124176899.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:20:31",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "TP-Link L530E, LED, RGB, 8.7W, WiFi, 806Lm, Control por voz, Brillo regulable",
+      "precio": 5.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960326408207?itmmeta=01MB1Y37584D01TQ7G8JJYXN6D&hash=itemdf97ea180f:g:~JIAAeSwvrFrJSJC",
+      "imagen_url": "https://i.ebayimg.com/images/g/~JIAAeSwvrFrJSJC/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_powerline-wifi-tp-link-powerline-av600-homeplug-av-hpav-ieee-1901-802-11b-g-n-1453713.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:20:00",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Ezviz EP7, 2K, Pantalla táctil 7\", Audio bidireccional, WiFi, Carga solar, Negro",
+      "precio": 199.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960326489572?itmmeta=01MB1Y3758011HW4Z5SDWX2HR7&hash=itemdf97eb55e4:g:MHoAAeSwiTdrJSYu",
+      "imagen_url": "https://i.ebayimg.com/images/g/MHoAAeSwiTdrJSYu/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_camara-de-seguridad-ip-ezviz-cs-eb5-r100-2f8wfl-3840x2160-funcion-de-vision-nocturna-negro-147002185.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:19:46",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "TP-Link Tapo L530E, Pack 2, LED 806 Lm, 8.7W, RGB, Control por voz, WiFi, E27",
+      "precio": 12.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960326476297?itmmeta=01MB1Y3758R8B4QXKRTMEJTE23&hash=itemdf97eb2209:g:LuUAAeSwTuNrJSTN",
+      "imagen_url": "https://i.ebayimg.com/images/g/LuUAAeSwTuNrJSTN/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_bombilla-inteligente-tp-link-tl13e-e27-rgb-wi-fi-compatibilidad-alexagoogle-2-unidad-blanco-1612298.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:19:31",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Reloj deportivo - Polar Pacer, Negro, 21 cm, 1.2\"",
+      "precio": 75.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960310663240?itmmeta=01MB1Y3758N44QHMNJ4VB6SGK2&hash=itemdf96f9d848:g:WQYAAeSwGEVq9w1B",
+      "imagen_url": "https://i.ebayimg.com/images/g/WQYAAeSwGEVq9w1B/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reloj-deportivo-polar-pacer-pro-negro-21-cm-12-gps-glonass-frecuencia-cardiaca-wr50m-1531516.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:19:17",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "TP-Link Tapo C320WS, 2K QHD, - SIN CAJA",
+      "precio": 35.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960326567510?itmmeta=01MB1Y375869V0AREKZJ95WG8Z&hash=itemdf97ec8656:g:q74AAeSwObFrJS0N",
+      "imagen_url": "https://i.ebayimg.com/images/g/q74AAeSwObFrJS0N/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_camara-de-vigilancia-ip-tp-link-tapo-c425-kit-camara-seguridad-wifi-con-bateria-y-panel-solar-deteccion-ia-gratuita-2k-qhd-vision-nocturna-color-1599901.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:18:50",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "DJI Neo 2 Fly More Combo, Sensor CMOS 1/2” 12 MP",
+      "precio": 398.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960359815425?itmmeta=01MB1Y3757A7AWX0BRD4XJW95C&hash=itemdf99e7d901:g:dTEAAeSwiIZrMkxB",
+      "imagen_url": "https://i.ebayimg.com/images/g/dTEAAeSwiIZrMkxB/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_drone-dji-neo-12-megapixel-18-min-blanco-144266116.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:18:28",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Dron - DJI Neo Fly More Combo, 3 baterías, Control remoto DJI RC-N3,",
+      "precio": 236.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/960359896318?itmmeta=01MB1Y375727XJM63QMBSQEAVS&hash=itemdf99e914fe:g:mnkAAeSwCNxrMlGI",
+      "imagen_url": "https://i.ebayimg.com/images/g/mnkAAeSwCNxrMlGI/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_drone-dji-avata-2-fly-smart-combo-con-3-baterias-gafas-n3-control-remoto-motion-3-12-min-black-171729171.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:17:54",
+      "seller_id": "mediamarktfinestrat",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Volante - Ardistel Blackfire Joy-Con 2 Wheels Twin Pack, Para Nintendo Switch 2",
+      "precio": 5.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206737191884?itmmeta=01MB1XQF978JT2JMJTHV68D7CZ&hash=item30227f33cc:g:cM0AAeSwkeRrDZQ5",
+      "imagen_url": "https://i.ebayimg.com/images/g/cM0AAeSwkeRrDZQ5/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_volante-ardistel-blackfire-joy-con-2-wheels-twin-pack-para-nintendo-switch-2-azul-y-rojo-1598714.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:17:37",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Libreta - Sherwood Hello Kitty, 240 hojas, Cierre con candado, Tapa dura",
+      "precio": 5.49,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777041729?itmmeta=01MB1XQF966F9TKHGH009385HY&hash=item3024df4341:g:2csAAeSwjsNrJRJe",
+      "imagen_url": "https://i.ebayimg.com/images/g/2csAAeSwjsNrJRJe/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_libreta-sherwood-hello-kitty-240-hojas-cierre-con-candado-tapas-duras-con-acabado-en-tela-1599641.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:17:23",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Pack Merchandising - Sherwood Diseño plataforma 9 3/4, Cuaderno, 4 Lápices, Goma",
+      "precio": 4.29,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777024281?itmmeta=01MB1XQF95JTKJ3BKZCP2W4FDX&hash=item3024deff19:g:yvkAAeSwEG5rJRBf",
+      "imagen_url": "https://i.ebayimg.com/images/g/yvkAAeSwEG5rJRBf/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pack-papeleria-sherwood-one-piece-pack-de-dos-lapices-con-goma-1599639.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:17:09",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Figura - MagicBox Piratix: Wild Kingdom One Pack",
+      "precio": 1.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777046126?itmmeta=01MB1XQF954SEK5NPFTW9YN46A&hash=item3024df546e:g:3WIAAeSwa6ZrJROe",
+      "imagen_url": "https://i.ebayimg.com/images/g/3WIAAeSwa6ZrJROe/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_figura-magicbox-piratix-wild-kingdom-one-pack-piratix-1612691.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:16:55",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Estuche - Sherwood Lilo & Stitch Laugh out Loud, Cremallera",
+      "precio": 4.29,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777023432?itmmeta=01MB1XQF943MV99ZBB6EKTDNCG&hash=item3024defbc8:g:l80AAeSw6UhrJRAW",
+      "imagen_url": "https://i.ebayimg.com/images/g/l80AAeSw6UhrJRAW/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_estuche-sherwood-lilo-and-stitch-laugh-out-loud-cremallera-1599613.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:16:41",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Volante - FR-TEC Hurricane MK II, Con Pedales [CAJA MUY ROTA. LEER]",
+      "precio": 39.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206737220098?itmmeta=01MB1XQF941DKTA2V4EFQ57FG1&hash=item30227fa202:g:evEAAeSw~-1rDZb8",
+      "imagen_url": "https://i.ebayimg.com/images/g/evEAAeSw~-1rDZb8/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_volante-blaq-fr-force-racing-wheel-force-feedback-negro-1558596.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:16:27",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Consola retro - My Arcade Micro Player Atari 100 Games, 100 Video Games",
+      "precio": 25.9,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206737113866?itmmeta=01MB1XQF94741FN65B603DFMH7&hash=item30227e030a:g:-o8AAeSw0~5rDYpG",
+      "imagen_url": "https://i.ebayimg.com/images/g/-o8AAeSw0~5rDYpG/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_consola-retro-my-arcade-micro-player-atari-100-games-400-gb-multicolor-155258820.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:16:13",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Taza - \"I love you\" Lilo & Stitch, Termosensible, Cerámica, 325 ml",
+      "precio": 3.89,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777044872?itmmeta=01MB1XQF93F2M7B39E6HN5J6DS&hash=item3024df4f88:g:1Y8AAeSw5JdrJRM4",
+      "imagen_url": "https://i.ebayimg.com/images/g/1Y8AAeSw5JdrJRM4/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_taza-atletico-de-madrid-80141-153261724.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:15:58",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Figura - MagicBox Piratix: Wild Kingdom Two Pack",
+      "precio": 1.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777046594?itmmeta=01MB1XQF93XFQZR2DBZPDDFCM8&hash=item3024df5642:g:40UAAeSwfA5rJRPN",
+      "imagen_url": "https://i.ebayimg.com/images/g/40UAAeSwfA5rJRPN/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_figura-magicbox-piratix-wild-kingdom-two-pack-1612692.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:15:42",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Reloj - Sherwood DC Superman Logo, 25 cm, Multicolor",
+      "precio": 5.39,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777047087?itmmeta=01MB1XQF93ERQSA6H1RE3XS7S0&hash=item3024df582f:g:4WoAAeSwsd9rJRQg",
+      "imagen_url": "https://i.ebayimg.com/images/g/4WoAAeSwsd9rJRQg/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reloj-sherwood-dc-superman-logo-25-cm-multicolor-1600507.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:15:27",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Freidora de aire - Cecotec Cecofry&Grill Smokin'Prime 8500, 8,5L, Plancha, Grill",
+      "precio": 64.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206775690968?itmmeta=01MB1XQF933XHEPAEMBANQM9BC&hash=item3024caa6d8:g:KIsAAeSwjMZrJCIR",
+      "imagen_url": "https://i.ebayimg.com/images/g/KIsAAeSwjMZrJCIR/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_freidora-de-aire-cecotec-cecofryandgrill-duoheat-8000-doble-resistencia-8-l-2200-w-8-menus-coccion-3d-parrilla-ventana-display-tactil-black-1582873.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:15:14",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 MotoGP 25",
+      "precio": 19.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206760542150?itmmeta=01MB1XQF93MF914PZ6NEKG2Q7Y&hash=item3023e37fc6:g:pD0AAeSwNpxrGorp",
+      "imagen_url": "https://i.ebayimg.com/images/g/pD0AAeSwNpxrGorp/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-motogp-25-1608848.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:14:59",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Lámpara - Funko Pesadilla Antes de Navidad - Ataúd 3D, 4 niveles brillo",
+      "precio": 12.9,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777022727?itmmeta=01MB1XQF93DDNBBN4EG800DHR5&hash=item3024def907:g:lcsAAeSw9F1rJQ~F",
+      "imagen_url": "https://i.ebayimg.com/images/g/lcsAAeSw9F1rJQ~F/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_lampara-funko-pesadilla-antes-de-navidad-ataud-3d-166757934.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:14:43",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 Tom Clancy's Rainbow Six Siege X (Ed. Elite)",
+      "precio": 6.29,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206760538659?itmmeta=01MB1XQF92SD7X045Z3JTV51QN&hash=item3023e37223:g:cZcAAeSwCSNrGoos",
+      "imagen_url": "https://i.ebayimg.com/images/g/cZcAAeSwCSNrGoos/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-tom-clancys-rainbow-six-siege-x-ed-elite-1604111.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:14:29",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Hucha - Bloque Interrogación Super Mario, Plástico, 12cm",
+      "precio": 9.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777044201?itmmeta=01MB1XQF9205SNGWDHNX0STVVG&hash=item3024df4ce9:g:134AAeSwL4ZrJRLb",
+      "imagen_url": "https://i.ebayimg.com/images/g/134AAeSwL4ZrJRLb/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_hucha-barril-donkey-kong-ceramica-15cm-1602184.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:14:15",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Estuche - Sherwood Lilo & Stitch Rectangle Pencil case, Cremallera",
+      "precio": 1.89,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777027068?itmmeta=01MB1XQF91BEPCC9TNYA5BTBJE&hash=item3024df09fc:g:0ZkAAeSw80FrJRFp",
+      "imagen_url": "https://i.ebayimg.com/images/g/0ZkAAeSw80FrJRFp/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_estuche-sherwood-lilo-and-stitch-laugh-out-loud-cremallera-1599613.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:14:01",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Llavero - Sherwood Mario Kart: Mario haciendo un derrape",
+      "precio": 1.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777038525?itmmeta=01MB1XQF91Z4VRDPV72REP20D9&hash=item3024df36bd:g:onEAAeSw3GJrJRIa",
+      "imagen_url": "https://i.ebayimg.com/images/g/onEAAeSw3GJrJRIa/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_llavero-mario-kart-mario-haciendo-un-derrape-1604841.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:13:47",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Hucha - Trifuerza de \"The Legend Of Zelda\", Cerámica, 15 cm",
+      "precio": 9.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777026010?itmmeta=01MB1XQF903KBEG36022WME143&hash=item3024df05da:i:206777026010",
+      "imagen_url": null,
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_figura-nintendo-pikachu-super-smash-bros-138244883.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:13:06",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Taza - Sherwood Donkey Kong - Barril con relieve, 300 ml, Cerámica",
+      "precio": 8.79,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777105043?itmmeta=01MB1XQF90KCHAWBFP0FPHJ44A&hash=item3024e03a93:g:FPQAAeSwD7drJSCs",
+      "imagen_url": "https://i.ebayimg.com/images/g/FPQAAeSwD7drJSCs/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_taza-sherwood-desayuno-pikachu-400-ml-ceramica-licencia-oficial-1604460.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:12:40",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Botella - Sherwood The Legend of Zelda, 850 ml, Plástico",
+      "precio": 2.69,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777032025?itmmeta=01MB1XQF90GJJKDP9W7A4GEPTQ&hash=item3024df1d59:g:1MwAAeSwVxNrJRHP",
+      "imagen_url": "https://i.ebayimg.com/images/g/1MwAAeSwVxNrJRHP/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_botella-sherwood-the-legend-of-zelda-850-ml-plastico-1599864.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:12:26",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Termo - Sherwood Super Mario, 940 ml, Acero inoxidable, Con pajita y asa",
+      "precio": 7.49,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206777022256?itmmeta=01MB1XQF90FZ90CM5WSE4W0QN4&hash=item3024def730:g:rKkAAeSwSMlrJQ9u",
+      "imagen_url": "https://i.ebayimg.com/images/g/rKkAAeSwSMlrJQ9u/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_termo-sherwood-super-mario-940-ml-acero-inoxidable-con-pajita-y-asa-ergonomica-1601497.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:12:12",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Nintendo Switch STARBITES (Ed. Deluxe)",
+      "precio": 29.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206760542846?itmmeta=01MB1XQF8ZFF7AT0Q2MXY0BJ8Z&hash=item3023e3827e:g:eeMAAeSwHkNrJ~rp",
+      "imagen_url": "https://i.ebayimg.com/images/g/eeMAAeSwHkNrJ~rp/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-starbites-ed-deluxe-1605586.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:11:58",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Heladera - Moulinex Freezi MJ803, Heladera 16 en 1, Helados y bebidas heladas",
+      "precio": 189.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206775689527?itmmeta=01MB1XQF8ZC9Z9SDR2FKJD1XH2&hash=item3024caa137:g:6lkAAeSwZIBrJCF4",
+      "imagen_url": "https://i.ebayimg.com/images/g/6lkAAeSwZIBrJCF4/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_heladera-moulinex-freezi-mj803-heladera-16-en-1-helados-y-bebidas-heladas-al-momento-5-programas-automaticos-silenciosa-8-raciones-blanca-1623890.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:11:44",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "PS5 Tides of Tomorrow",
+      "precio": 15.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/206760539293?itmmeta=01MB1XQF8ZM8YT3KFCV5HR7PJA&hash=item3023e3749d:g:bSIAAeSwosBrGopb",
+      "imagen_url": "https://i.ebayimg.com/images/g/bSIAAeSwosBrGopb/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-tides-of-tomorrow-1618385.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:11:30",
+      "seller_id": "mediamarktdiagonalmar",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Máquina de coser Singer M1005, Hasta 4 mm, Ancho de Zig-Zag, Luz LED Stay Bright",
+      "precio": 79.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138039072362?itmmeta=01MB1X91DT51QEC5XH6PDQ88XK&hash=item2023c5166a:g:0BQAAeSwv6RrM~iX",
+      "imagen_url": "https://i.ebayimg.com/images/g/0BQAAeSwv6RrM~iX/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_maquina-de-coser-singer-m1005-hasta-4-mm-ancho-de-zig-zag-luz-led-stay-brighttm-blanco-1530709.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:05:58",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Papel fotográfico Fujifilm INSTAX Wide ISO 800, borde blanco,Pack 20 fotografías",
+      "precio": 14.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138039081442?itmmeta=01MB1X91DRY605EKRE2P2E9CXE&hash=item2023c539e2:g:UgMAAeSw~wVrM~pW",
+      "imagen_url": "https://i.ebayimg.com/images/g/UgMAAeSw~wVrM~pW/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_papel-fotografico-fujifilm-instax-wide-iso-800-con-borde-blanco-pack-de-20-fotografias-1595368.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:05:37",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Correa - Meta Elite Strap, Para Meta Quest 3, Blanco",
+      "precio": 49.99,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138038936209?itmmeta=01MB1X91DQ1SVTV74QXJYCFF4M&hash=item2023c30291:g:oJ4AAeSwVWtrM-aM",
+      "imagen_url": "https://i.ebayimg.com/images/g/oJ4AAeSwVWtrM-aM/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_correa-meta-elite-para-meta-quest-3-blanco-1562554.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:05:17",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Exprimidor - Smeg CJF11CREU, 0.2 l, 70 W, Crema",
+      "precio": 119.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138038549570?itmmeta=01MB1X8YYXF14K97H4TQD7CX9D&hash=item2023bd1c42:g:BUYAAeSwL8prM7Hx",
+      "imagen_url": "https://i.ebayimg.com/images/g/BUYAAeSwL8prM7Hx/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_exprimidor-smeg-cjf11creu-02-l-70-w-crema-1572626.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:04:55",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
+    {
+      "titulo": "Samsung Galaxy A37, Violeta, 256GB, 8 GB RAM, 6.7\" FHD+, 5000mAh, Android 16",
+      "precio": 399.0,
+      "moneda": "EUR",
+      "url": "https://www.ebay.es/itm/138038548344?itmmeta=01MB1X8YYRNRS5BJWQN6JXF134&hash=item2023bd1778:g:eawAAeSwyz9rM7Fb",
+      "imagen_url": "https://i.ebayimg.com/images/g/eawAAeSwyz9rM7Fb/s-l300.webp",
+      "ean": null,
+      "precio_mediamarkt": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_movil-samsung-galaxy-a37-violeta-256-gb-8-gb-ram-67-fhd-exynos-1480-5000-mah-android-16-1622497.html",
+      "fecha_visto_primera_vez": "2026-12-29 22:04:34",
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null
+    },
     {
       "titulo": "Figura Funko Pop! Funko Countdown Calendar: Harry Potter T6, 2.5 cm, 24 piezas,",
       "precio": 59.99,
@@ -1560,19 +2119,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tostadora-smeg-tsf01creu-950-w-2-rebanadas-2-ranuras-50-s-style-acabado-brillante-crema-1453017.html",
       "fecha_visto_primera_vez": "2026-12-27 20:33:10",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Centro de planchado - Philips PerfectCare Serie 6000 PSG6066/20, 2400 W, 8 Bar,",
-      "precio": 185.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/138034745600?itmmeta=01MAWK0GM03BGDP00YAZ7MH2SH&hash=item2023831100:g:tY0AAeSwJ1drMVnB",
-      "imagen_url": "https://i.ebayimg.com/images/g/tY0AAeSwJ1drMVnB/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_plancha-de-vapor-philips-perfectcare-serie-psg606620-2400w-130-gmin-12l-optimaltemp-hierro-gris-1530517.html",
-      "fecha_visto_primera_vez": "2026-12-27 20:32:18",
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
     },
@@ -5876,19 +6422,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-bueno-aspirador-de-mano-cecotec-conga-4000-carpetandspot-clean-xl-advance-potencia-600-w-14-kpa-pulverizador-de-agua-1680295.html",
       "fecha_visto_primera_vez": "2026-12-26 05:11:32",
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "USADO Aspirador escoba - Xiaomi Vacuum Cleaner G20 Lite, Autonomía 45 min",
-      "precio": 50.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/801071279585?itmmeta=01MARC1X6PXF8NNC5CH76KF6N5&hash=itemba8391ade1:g:0tsAAeSwQQBrKlRc",
-      "imagen_url": "https://i.ebayimg.com/images/g/0tsAAeSwQQBrKlRc/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_robot-aspirador-xiaomi-41722-144-v-450-ml-120-min-blanco-106698630.html?promotional_offer",
-      "fecha_visto_primera_vez": "2026-12-26 05:10:52",
       "seller_id": "mediamarktbadajoz",
       "nombre_mostrado": null
     },
@@ -11808,32 +12341,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Samsung Galaxy Buds3 Pro, ANC, Bluetooth 5.4, Audio 24bits,",
-      "precio": 178.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/960161928522?itmmeta=01M8KPNCGXKPJYCAD0B16QPSAB&hash=itemdf8e1c554a:g:-KYAAeSwgs9q9wEt",
-      "imagen_url": "https://i.ebayimg.com/images/g/-KYAAeSwgs9q9wEt/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Samsung+Galaxy+Buds3+Pro,+ANC,+Bluetooth+5.4,+Audio+24bits,",
-      "fecha_visto_primera_vez": "2026-11-29 13:20:03",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Google Pixel 10 Pro XL, Obsidiana, 256 GB, 16 GB RAM, 6.8\" Super Actua OLED",
-      "precio": 999.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158334168669?itmmeta=01M8KPNCGXGFV8H9WGB36HSKQD&hash=item24dd73ae5d:g:GRcAAeSwFkVqtWTk",
-      "imagen_url": "https://i.ebayimg.com/images/g/GRcAAeSwFkVqtWTk/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Google+Pixel+10+Pro+XL,+Obsidiana,+256+GB,+16+GB+RAM,+6.8\"+Super+Actua+OLED",
-      "fecha_visto_primera_vez": "2026-11-29 13:19:38",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Altavoz inalámbrico - Vieta Easy 4, 25 W, Bluetooth, 13 h Autonomía, Verde Agua",
       "precio": 34.0,
       "moneda": "EUR",
@@ -11856,32 +12363,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Samsung+Galaxy+S25,+Silver,+256+GB,+12+GB+RAM,+6.2\"+FHD++con+IA",
       "fecha_visto_primera_vez": "2026-11-29 13:18:45",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Xiaomi Redmi A5, Negro, 64GB, 3GB RAM, 6.88\" HD+, Octa Core",
-      "precio": 99.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158334167587?itmmeta=01M8KPNCGX0CZYTWBCCWJG22JC&hash=item24dd73aa23:g:i98AAeSwtExqtWS7",
-      "imagen_url": "https://i.ebayimg.com/images/g/i98AAeSwtExqtWS7/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Xiaomi+Redmi+A5,+Negro,+64GB,+3GB+RAM,+6.88\"+HD+,+Octa+Core",
-      "fecha_visto_primera_vez": "2026-11-29 13:18:20",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Ultimate Ears Everboom, Bluetooth, NFC, Sonido 360°, 20h de batería, Negro",
-      "precio": 143.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158320350147?itmmeta=01M8KPNCGXWCCXKW963KGBF6G8&hash=item24dca0d3c3:g:R9cAAeSwyydqslqz",
-      "imagen_url": "https://i.ebayimg.com/images/g/R9cAAeSwyydqslqz/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Ultimate+Ears+Everboom,+Bluetooth,+NFC,+Sonido+360°,+20h+de+batería,+Negro",
-      "fecha_visto_primera_vez": "2026-11-29 13:17:54",
       "seller_id": "mediamarktfinestrat",
       "nombre_mostrado": null
     },
@@ -11984,7 +12465,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/p~gAAeSwKCNqtUjq/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=motorola+edge+60+fusion,+Grey,+256+GB,+8+GB+RAM,+6.7\"+pOLED+5200+mAh",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_motorola-edge-60-fusion-amazonite-256-gb-8-gb-ram-67-poled-mediatek-dimensity-7300-5200-mah-incluye-watch-fit-1680730.html",
       "fecha_visto_primera_vez": "2026-11-29 13:14:07",
       "seller_id": "mediamarktfinestrat",
       "nombre_mostrado": null
@@ -12016,19 +12497,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Samsung Galaxy A17 LTE, Azul, 128 GB, 4 GB RAM, 6.7\", FHD+ Super AMOLED,",
-      "precio": 143.65,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158343596887?itmmeta=01M8KPNCGVX5ZVXYH2A8VAXD5E&hash=item24de038b57:g:YV8AAeSw3alqt9V3",
-      "imagen_url": "https://i.ebayimg.com/images/g/YV8AAeSw3alqt9V3/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Samsung+Galaxy+A17+LTE,+Azul,+128+GB,+4+GB+RAM,+6.7\",+FHD++Super+AMOLED,",
-      "fecha_visto_primera_vez": "2026-11-29 13:12:27",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Beats Solo Buds, Auriculares inalámbricos, 18 horas de autonomía, Gris tormenta",
       "precio": 55.0,
       "moneda": "EUR",
@@ -12055,58 +12523,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "GPS - Tom Tom GO Expert 7 Plus, 7 \", Mapas del mundo, Camiones,  Negro",
-      "precio": 294.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/960190364489?itmmeta=01M8KPNCGTFXY35XM44N8N747J&hash=itemdf8fce3b49:g:Yn0AAeSwXV9q9v~T",
-      "imagen_url": "https://i.ebayimg.com/images/g/Yn0AAeSwXV9q9v~T/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=GPS+-+Tom+Tom+GO+Expert+7+Plus,+7+\",+Mapas+del+mundo,+Camiones,++Negro",
-      "fecha_visto_primera_vez": "2026-11-29 13:10:43",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Reloj deportivo - Polar Pacer, Negro, 21 cm, 1.2\"",
-      "precio": 75.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/960157213173?itmmeta=01M8KPNCGTCA6P3JRYVP63314V&hash=itemdf8dd461f5:g:WQYAAeSwGEVq9w1B",
-      "imagen_url": "https://i.ebayimg.com/images/g/WQYAAeSwGEVq9w1B/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Reloj+deportivo+-+Polar+Pacer,+Negro,+21+cm,+1.2\"",
-      "fecha_visto_primera_vez": "2026-11-29 13:09:53",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Apple iPhone 16, Rosa, 512 GB, 5G, 6.1 \" OLED Super Retina XDR, Chip A18 Bionic",
-      "precio": 764.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158322415669?itmmeta=01M8KPNCGTNAMKE226Y4NFMT6A&hash=item24dcc05835:g:EGoAAeSwFbNqsqFE",
-      "imagen_url": "https://i.ebayimg.com/images/g/EGoAAeSwFbNqsqFE/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Apple+iPhone+16,+Rosa,+512+GB,+5G,+6.1+\"+OLED+Super+Retina+XDR,+Chip+A18+Bionic",
-      "fecha_visto_primera_vez": "2026-11-29 13:09:27",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "LG 32SR50F W 32",
-      "precio": 169.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/960204189644?itmmeta=01M8KPNCGTM64V67A6DQ4B9TSN&hash=itemdf90a12fcc:g:cqcAAeSwqkpq-zof",
-      "imagen_url": "https://i.ebayimg.com/images/g/cqcAAeSwqkpq-zof/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=LG+32SR50F+W+32",
-      "fecha_visto_primera_vez": "2026-11-29 13:09:01",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Monitor gaming  AOC C32G2ZE, 31.5",
       "precio": 169.0,
       "moneda": "EUR",
@@ -12127,34 +12543,8 @@
       "imagen_url": "https://i.ebayimg.com/images/g/6M8AAeSwXDNqsp8k/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Apple+iPhone+15,+Negro,+128+GB,+5G,+6.1\"+OLED+Super+Retina+XDR,+Chip+A16+Bionic",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-iphone-16-negro-128-gb-5g-61-oled-super-retina-xdr-chip-a18-bionic-ios-1582150.html",
       "fecha_visto_primera_vez": "2026-11-29 13:08:08",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Sony WH-1000XM5SA, Cancelación ruido , 30h, Carga Rápida, iOS/Android, Negro",
-      "precio": 137.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/960149594034?itmmeta=01M8KPNCGTPXHWWM4THP45K0RC&hash=itemdf8d601fb2:g:5P4AAeSwPWNq9w6e",
-      "imagen_url": "https://i.ebayimg.com/images/g/5P4AAeSwPWNq9w6e/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Sony+WH-1000XM5SA,+Cancelación+ruido+,+30h,+Carga+Rápida,+iOS/Android,+Negro",
-      "fecha_visto_primera_vez": "2026-11-29 13:07:42",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Suunto 9 Peak Pro, Autonomía 21 días, +80 Modos, Bluetooth, GPS",
-      "precio": 169.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/960250158049?itmmeta=01M8KPNCGT30M1B59JR3MJV4WQ&hash=itemdf935e9be1:g:fWsAAeSwTaVrCwC~",
-      "imagen_url": "https://i.ebayimg.com/images/g/fWsAAeSwTaVrCwC~/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Suunto+9+Peak+Pro,+Autonomía+21+días,++80+Modos,+Bluetooth,+GPS",
-      "fecha_visto_primera_vez": "2026-11-29 13:07:15",
       "seller_id": "mediamarktfinestrat",
       "nombre_mostrado": null
     },
@@ -15111,27 +15501,14 @@
     },
     {
       "titulo": "Mochila - Iniciales de Kanto, Pokémon",
-      "precio": 19.99,
+      "precio": 17.9,
       "moneda": "EUR",
       "url": "https://www.ebay.es/itm/206594772249?itmmeta=01M8705PGRDB777EDGD4K5V21Q&hash=item301a020d19:g:efYAAeSwxn9qvkAs",
-      "imagen_url": "https://i.ebayimg.com/images/g/efYAAeSwxn9qvkAs/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/wTYAAeSwFTZrJRKU/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mochila-iniciales-de-kanto-pokemon-1599606.html",
       "fecha_visto_primera_vez": "2026-11-24 14:44:13",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Póster - Pyramid International Harry Potter. Escudos y Hogwarts, 2 Pósters",
-      "precio": 1.9,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206587997967?itmmeta=01M8705PGQQA5Y6P4DYSY46EKQ&hash=item30199aaf0f:g:yr0AAeSwIFpqumwv",
-      "imagen_url": "https://i.ebayimg.com/images/g/yr0AAeSwIFpqumwv/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_poster-pyramid-internationalharry-potter-escudos-y-hogwarts-2-posters-52-x-38-cm-1593332.html",
-      "fecha_visto_primera_vez": "2026-11-24 14:43:58",
       "seller_id": "mediamarktdiagonalmar",
       "nombre_mostrado": null
     },
@@ -20258,32 +20635,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Funda móvil - ISY ISC-2320, Apple, iPhone 14 Plus, Violeta",
-      "precio": 1.09,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206675511605?itmmeta=01M6YD5YJCK4M3AJ3EAKTJ776C&hash=item301ed20935:g:iPgAAeSw76dq61ca",
-      "imagen_url": "https://i.ebayimg.com/images/g/iPgAAeSw76dq61ca/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-movil-isy-isc-2320-silicon-iphone-14-plus-purple-compatible-con-apple-iphone-14-plus-violeta-137452383.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:28:35",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable de carga - Ardistel BlackFire Charge & Play Twin Pack, Para Joy-Con 2",
-      "precio": 6.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206675660846?itmmeta=01M6YD5YJBQWTCAX3Y19AN82E4&hash=item301ed4502e:g:4GgAAeSwMgxq62-M",
-      "imagen_url": "https://i.ebayimg.com/images/g/4GgAAeSwMgxq62-M/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-de-carga-ardistel-blackfire-charge-and-play-twin-pack-para-joy-con-2-de-nintendo-switch-2-3-metros-negro-1599726.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:28:20",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Alfombrilla ratón - Logitech  Mouse Pad Studio Series, Nylon/ PoliésterCaucho",
       "precio": 5.99,
       "moneda": "EUR",
@@ -20310,84 +20661,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Pack Merchandising - Sherwood Set de fiambrera y botella 380 ml, Plástico",
-      "precio": 4.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206675448643?itmmeta=01M6YD5YJ9JTHPQG0MWWWZ8WT8&hash=item301ed11343:g:NDAAAeSwugdq6017",
-      "imagen_url": "https://i.ebayimg.com/images/g/NDAAAeSwugdq6017/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pack-merchandising-sherwood-set-de-fiambrera-rectangular-y-botella-sport-de-mickey-380-ml-plastico-1597141.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:26:55",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Protector pantalla - ISY IPG 5182-2.5D, Para iPhone 15 Pro",
-      "precio": 1.09,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206675599348?itmmeta=01M6YD5YJ920DQ9JE14SBHYTQ4&hash=item301ed35ff4:g:HgwAAeSw21Zq62S-",
-      "imagen_url": "https://i.ebayimg.com/images/g/HgwAAeSw21Zq62S-/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_protector-pantalla-isy-ipg-5182-25d-para-iphone-15-pro-antihuellas-dactilares-antiaranazos-vidrio-templado-1559120.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:26:40",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Mochila - Eevee, Pokémon",
-      "precio": 19.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206587989334?itmmeta=01M6YD5YJ9SFTFEBG8JPW1P8QJ&hash=item30199a8d56:g:By0AAeSwcUtq4cSo",
-      "imagen_url": "https://i.ebayimg.com/images/g/By0AAeSwcUtq4cSo/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mochila-eevee-pokemon-1599609.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:26:26",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Base de carga - Nacon Quadcharging Station RGB, Carga hasta 4 Joy-Con 2, RGB",
-      "precio": 7.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206675664706?itmmeta=01M6YD5YJ8DK825NHPVEMW34RT&hash=item301ed45f42:g:WI8AAeSwFgtq62~8",
-      "imagen_url": "https://i.ebayimg.com/images/g/WI8AAeSwFgtq62~8/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_base-de-carga-nacon-quadcharging-station-rgb-carga-hasta-4-joy-con-2-luces-rgb-indicador-carga-negro-1599378.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:25:59",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda móvil - ISY ISC 2348, Compatible con iPhone 16 Pro, Negro",
-      "precio": 1.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206675484863?itmmeta=01M6YD5YJ83N78C67EV21S0P16&hash=item301ed1a0bf:g:V6UAAeSwtZNq61Mf",
-      "imagen_url": "https://i.ebayimg.com/images/g/V6UAAeSwtZNq61Mf/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-isy-isc-2348-apple-iphone-16-pro-resistente-a-golpes-negro-1579635.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:25:45",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Reproductor multimedia - Amazon Fire TV Stick 4K Select (2025) [CAJA ABIERTA]",
-      "precio": 49.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206674942842?itmmeta=01M6YD5YJ64YR3P9BJY6K6V7T0&hash=item301ec95b7a:g:oyIAAeSwUnJq6yN7",
-      "imagen_url": "https://i.ebayimg.com/images/g/oyIAAeSwUnJq6yN7/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reproductor-multimedia-amazon-fire-tv-stick-4k-select-2025-mando-por-voz-alexa-reproduce-contenido-4k-streaming-tv-gratuita-y-en-directo-negro-1608386.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:24:36",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Funda móvil - ISY ISC 3745, Compatible con iPhone 16 Pro Max, Negro Carbón",
       "precio": 1.99,
       "moneda": "EUR",
@@ -20410,45 +20683,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_adaptador-isy-iad-1000-c-usb-c-5-gbits-plugandplay-45-w-negro-1522256.html",
       "fecha_visto_primera_vez": "2026-11-08 20:23:55",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda móvil - ISY ISC 3743, Compatible con iPhone 16, Negro Carbón",
-      "precio": 1.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206675485426?itmmeta=01M6YD5YJ66ZP9W8W7NX8B8JKD&hash=item301ed1a2f2:g:MKYAAeSw9xVq61NV",
-      "imagen_url": "https://i.ebayimg.com/images/g/MKYAAeSw9xVq61NV/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-isy-isc-3743-compatible-con-iphone-16-resistente-a-golpes-negro-carbon-1579648.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:23:41",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Mando - Sony Dualsense V2, Para PlayStation 5, Bluetooth [CAJA ROTA]",
-      "precio": 59.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206674884885?itmmeta=01M6YD5YJ5KDMKJFDA1GBX0D78&hash=item301ec87915:g:hpkAAeSwE9Zq6x-S",
-      "imagen_url": "https://i.ebayimg.com/images/g/hpkAAeSwE9Zq6x-S/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mando-sony-dualsense-v3-para-playstation-5-bluetooth-retroalimentacion-haptica-blanco-1609990.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:23:27",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Protector pantalla - ISY IPG 5200-2.5D, Compatible con iPhone 16 Pro Max",
-      "precio": 1.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206673316571?itmmeta=01M6YD5YJ50CK8QZW7C4KRPFEB&hash=item301eb08adb:g:uHIAAeSwAQFq62K7",
-      "imagen_url": "https://i.ebayimg.com/images/g/uHIAAeSwAQFq62K7/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_protector-pantalla-isy-ipg-5200-25d-compatible-con-iphone-16-pro-max-cristal-templado-transparente-1579613.html",
-      "fecha_visto_primera_vez": "2026-11-08 20:23:12",
       "seller_id": "mediamarktdiagonalmar",
       "nombre_mostrado": null
     },
@@ -24548,19 +24782,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Auriculares inalámbricos - Beats Studio Pro, Cancelación Activa Ruido, hasta 40h",
-      "precio": 169.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206581439456?itmmeta=01M3FXPH3ASCPGK0FM0RFZJGRH&hash=item3019369be0:g:f44AAeSwL7tqtopc",
-      "imagen_url": "https://i.ebayimg.com/images/g/f44AAeSwL7tqtopc/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_auriculares-inalambricos-beats-studio-pro-cancelacion-activa-de-ruido-diadema-hasta-40h-negro-1557372.html",
-      "fecha_visto_primera_vez": "2026-09-26 22:36:16",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cámara deportiva - GoPro MAX, 5K, 360º, 1.69\", Sumergible hasta 5m, Negro",
       "precio": 199.0,
       "moneda": "EUR",
@@ -24568,7 +24789,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/GGEAAeSwzfdq61Cn/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_camara-deportiva-gopro-max-5k-169-sumergible-hasta-5m-negro-1597341.html",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_camara-de-accion-mission-1-pro-ultimate-creator-edition-gopro-negro-185550609.html",
       "fecha_visto_primera_vez": "2026-09-26 22:35:46",
       "seller_id": "mediamarktdiagonalmar",
       "nombre_mostrado": null
@@ -26602,19 +26823,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Marshall Stockwell II, 20W, Bluetooth, Autonomía de 20h, IPX4, Negro",
-      "precio": 152.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158294337414?itmmeta=01M2X59258NW9XHBR1BTW5NJM2&hash=item24db13e786:g:8yYAAeSw2MBqqRhb",
-      "imagen_url": "https://i.ebayimg.com/images/g/8yYAAeSw2MBqqRhb/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-altavoz-inalambrico-marshall-middleton-ii-bluetooth-30-h-autonomia-microfono-integrado-ip67-crema-1668708.html",
-      "fecha_visto_primera_vez": "2026-09-19 15:43:07",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "JBL Authentics 300, 100W, Bluetooth, Wi-Fi,",
       "precio": 297.0,
       "moneda": "EUR",
@@ -26637,19 +26845,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_smartwatch-huawei-watch-gt-runner-2-reloj-inteligente-con-gps-ultrapreciso-en-runnning-14-dias-autonomia-maraton-mode-5atm-ecg-pago-nfc-negro-1619796.html",
       "fecha_visto_primera_vez": "2026-09-19 15:42:36",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "JBL PartyCover Stage 320, Para PartyBox Stage 320, Goma de estireno butadieno",
-      "precio": 25.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158294392150?itmmeta=01M2X592583A246JXK42TZKWNQ&hash=item24db14bd56:g:kDYAAeSwnsxqqR2r",
-      "imagen_url": "https://i.ebayimg.com/images/g/9B4AAeSwH~1q9w7p/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-altavoz-jbl-partycover-stage-320-para-partybox-stage-320-goma-de-estireno-butadieno-y-tejido-de-punto-de-poliester-de-doble-cara-negro-1595123.html",
-      "fecha_visto_primera_vez": "2026-09-19 15:42:18",
       "seller_id": "mediamarktfinestrat",
       "nombre_mostrado": null
     },
@@ -28392,19 +28587,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_protector-pantalla-ardistel-screen-protector-tempered-glass-para-nintendo-switch-oled-cristal-templado-1517150.html",
       "fecha_visto_primera_vez": "2026-09-15 04:10:53",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda tablet - Samsung EF-BX110TWEGWW, Para Galaxy Tab A9, Folio, 8.7\" Blanco",
-      "precio": 6.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158229941044?itmmeta=01M2HKXH5NTTBCAK99TS75VN4T&hash=item24d73d4b34:g:0r0AAeSwpSVqkGzS",
-      "imagen_url": "https://i.ebayimg.com/images/g/0r0AAeSwpSVqkGzS/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-tablet-samsung-ef-bx110twegww-para-galaxy-tab-a9-folio-87-blanco-1566199.html",
-      "fecha_visto_primera_vez": "2026-09-15 04:10:39",
       "seller_id": "mediamarktfinestrat",
       "nombre_mostrado": null
     },
@@ -38809,45 +38991,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Dron - DJI Neo, 12 megapixel, Autonomía 18 min, Seguimiento de objetivos por IA",
-      "precio": 140.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158079381892?itmmeta=01M0A7N88KS2AN5ART7XKK0KF1&hash=item24ce43f184:g:ehgAAeSwo4NqVRc8",
-      "imagen_url": "https://i.ebayimg.com/images/g/ddgAAeSwIHBqnvyn/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Dron+-+DJI+Neo,+12+megapixel,+Autonomía+18+min,+Seguimiento+de+objetivos+por+IA",
-      "fecha_visto_primera_vez": "2026-08-18 10:46:21",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda tablet - Samsung EF-BX110TBEGWW, Para Galaxy Tab A9 Negro",
-      "precio": 6.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/157600631164?itmmeta=01M0A7N88MEEBA9MPRYGBKXJGF&hash=item24b1bac97c:g:~jQAAeSw9WJqIatC",
-      "imagen_url": "https://i.ebayimg.com/images/g/~jQAAeSw9WJqIatC/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=Funda+tablet+-+Samsung+EF-BX110TBEGWW,+Para+Galaxy+Tab+A9+Negro",
-      "fecha_visto_primera_vez": "2026-08-18 10:46:21",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Auriculares True Wireless - Music Sound SWAG,   Autonomía de hasta 20h, Verde",
-      "precio": 11.9,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158142403925?itmmeta=01M0A7N88MG8KENBNTGWK82DG7&hash=item24d2059555:g:vFUAAeSwfRBqbcRC",
-      "imagen_url": "https://i.ebayimg.com/images/g/vFUAAeSwfRBqbcRC/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": null,
-      "fecha_visto_primera_vez": "2026-08-18 10:46:21",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Auriculares True Wireless - , 48h Autonomía,  Negro",
       "precio": 122.0,
       "moneda": "EUR",
@@ -38868,20 +39011,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/szAAAeSwquFqrA2b/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": null,
-      "fecha_visto_primera_vez": "2026-08-18 10:46:21",
-      "seller_id": "mediamarktfinestrat",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "- Xiaomi Buds 5, Cancelación de ruido, Autonomía 6 h, Blanco cerámico",
-      "precio": 42.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/158045152712?itmmeta=01M0A7N88N0W52D62BG5DXRCET&hash=item24cc39a5c8:g:o9IAAeSwutxqTN80",
-      "imagen_url": "https://i.ebayimg.com/images/g/8sUAAeSwCxdqrAhh/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=-+Xiaomi+Buds+5,+Cancelación+de+ruido,+Autonomía+6+h,+Blanco+cerámico",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-excelente-smartwatch-xiaomi-redmi-watch-5-active-bluetooth-bateria-hasta-18-dias-multideporte-black-1672954.html",
       "fecha_visto_primera_vez": "2026-08-18 10:46:21",
       "seller_id": "mediamarktfinestrat",
       "nombre_mostrado": null
@@ -38991,19 +39121,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Cámara Nintendo Switch 2 - Nintendo Switch 2, USB-C, Sensor alta sensibilidad",
-      "precio": 20.9,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/205891629927?itmmeta=01M0A7JV5T8WYV811FG9F2H71P&hash=item2ff018f367:g:WZAAAeSwag5qMUjN",
-      "imagen_url": "https://i.ebayimg.com/images/g/TAkAAeSwQ45q6i-Y/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": null,
-      "fecha_visto_primera_vez": "2026-08-18 10:45:08",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Tarjetero para móvil - Friendly License FRTAR003, Universal, Adhesivo 3M",
       "precio": 1.99,
       "moneda": "EUR",
@@ -39011,20 +39128,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/ljAAAeSw1f5q6itk/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tarjetero-para-movil-friendly-license-frtar012-tpu-y-adhesivo-3m-soporte-azul-ultramar-1583790.html",
-      "fecha_visto_primera_vez": "2026-08-18 10:45:08",
-      "seller_id": "mediamarktdiagonalmar",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Objetivo - Canon EF-S 10-18 mm f/4.5-5.6 IS STM",
-      "precio": 139.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/206022491228?itmmeta=01M0A7JXJ4MHYD5P7EB0GD2BMT&hash=item2ff7e5bc5c:g:SnwAAeSwnxdqYJqs",
-      "imagen_url": "https://i.ebayimg.com/images/g/4-0AAeSwRP9q6yZZ/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": null,
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tarjetero-para-movil-friendly-license-frtar009-tpu-y-adhesivo-3m-magsafe-rosa-1583764.html",
       "fecha_visto_primera_vez": "2026-08-18 10:45:08",
       "seller_id": "mediamarktdiagonalmar",
       "nombre_mostrado": null
@@ -54621,6 +54725,44 @@
       ]
     },
     {
+      "clave": "hucha - trifuerza de \"the legend of zelda\", cerámica, 15 cm",
+      "criterio": "titulo",
+      "titulo": "Hucha - Trifuerza de \"The Legend Of Zelda\", Cerámica, 15 cm",
+      "imagen_url": "https://i.ebayimg.com/images/g/CxQAAeSw-4NqaKHD/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktgandia",
+          "precio": 9.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/397020848724?itmmeta=01M0A7NPG6E0V16V7WJ0EK6QZ5&hash=item5c70496254:g:CxQAAeSw-4NqaKHD"
+        },
+        {
+          "tienda": "mediamarktcampanar",
+          "precio": 9.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/198668528819?itmmeta=01M3GJ133RD47781YS73J0RXA0&hash=item2e41912cb3:g:-f8AAeSwuiRqt6KJ"
+        },
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 9.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206777026010?itmmeta=01MB1XQF903KBEG36022WME143&hash=item3024df05da:i:206777026010"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 12.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937178069?itmmeta=01M08TCJQRVYC3XG6V2KT0TT0Q&hash=item5ebf588fd5:g:G98AAeSwKuRqDIqp"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 15.96,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937256841?itmmeta=01M08TCJQSPSYCEC5NYATZESZS&hash=item5ebf59c389:g:BBkAAeSw5spqDJl9"
+        }
+      ]
+    },
+    {
       "clave": "cepillo de vapor y plancha - cecotec ironhero v-1500 essential red, 1500 w,",
       "criterio": "titulo",
       "titulo": "Cepillo de vapor y plancha - Cecotec IronHero V-1500 Essential Red, 1500 W,",
@@ -54781,38 +54923,6 @@
       ]
     },
     {
-      "clave": "hucha - trifuerza de \"the legend of zelda\", cerámica, 15 cm",
-      "criterio": "titulo",
-      "titulo": "Hucha - Trifuerza de \"The Legend Of Zelda\", Cerámica, 15 cm",
-      "imagen_url": "https://i.ebayimg.com/images/g/CxQAAeSw-4NqaKHD/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktgandia",
-          "precio": 9.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/397020848724?itmmeta=01M0A7NPG6E0V16V7WJ0EK6QZ5&hash=item5c70496254:g:CxQAAeSw-4NqaKHD"
-        },
-        {
-          "tienda": "mediamarktcampanar",
-          "precio": 9.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/198668528819?itmmeta=01M3GJ133RD47781YS73J0RXA0&hash=item2e41912cb3:g:-f8AAeSwuiRqt6KJ"
-        },
-        {
-          "tienda": "mediamarktbarcelona",
-          "precio": 12.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/406937178069?itmmeta=01M08TCJQRVYC3XG6V2KT0TT0Q&hash=item5ebf588fd5:g:G98AAeSwKuRqDIqp"
-        },
-        {
-          "tienda": "mediamarktbarcelona",
-          "precio": 15.96,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/406937256841?itmmeta=01M08TCJQSPSYCEC5NYATZESZS&hash=item5ebf59c389:g:BBkAAeSw5spqDJl9"
-        }
-      ]
-    },
-    {
       "clave": "protector pantalla - samsung, para samsung galaxy s24, transparente",
       "criterio": "titulo",
       "titulo": "Protector pantalla - Samsung, Para Samsung Galaxy S24, Transparente",
@@ -54873,6 +54983,38 @@
           "precio": 49.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/318898689659?itmmeta=01M7Z0YSRP0NTGJBHHQ8AE81K1&hash=item4a3fd7d67b:g:5VEAAeSwx9pqsPYi"
+        }
+      ]
+    },
+    {
+      "clave": "ps5 tom clancy's rainbow six siege x (ed. elite)",
+      "criterio": "titulo",
+      "titulo": "PS5 Tom Clancy's Rainbow Six Siege X (Ed. Elite)",
+      "imagen_url": "https://i.ebayimg.com/images/g/JIIAAeSww-Zq~t7e/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktmataro",
+          "precio": 6.28,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/920156263478?itmmeta=01M8GGT91ZQ93B1CDQ3JR070AN&hash=itemd63d965436:g:JIIAAeSww-Zq~t7e"
+        },
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 6.29,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206760538659?itmmeta=01MB1XQF92SD7X045Z3JTV51QN&hash=item3023e37223:g:cZcAAeSwCSNrGoos"
+        },
+        {
+          "tienda": "mediamarkttoledo",
+          "precio": 9.34,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/800529514915?itmmeta=01M0JAKYH0AMT41S2R77D3X22S&hash=itemba634701a3:g:xwAAAeSwWOBqhHv9"
+        },
+        {
+          "tienda": "mediamarktsantcugat",
+          "precio": 9.69,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/318057144510?itmmeta=01M2NH9MD3P3D46314WM6RY1NP&hash=item4a0daee0be:g:XOMAAeSwnWRqThNm"
         }
       ]
     },
@@ -54995,32 +55137,6 @@
           "precio": 5.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/146878861166?itmmeta=01M08T62HSW1JWJHV39FYRMHF9&hash=item2232a98f6e:g:jewAAeSwnWRqT3dY"
-        }
-      ]
-    },
-    {
-      "clave": "cable de carga - ardistel blackfire charge & play twin pack, para joy-con 2",
-      "criterio": "titulo",
-      "titulo": "Cable de carga - Ardistel BlackFire Charge & Play Twin Pack, Para Joy-Con 2",
-      "imagen_url": "https://i.ebayimg.com/images/g/NmcAAeSwJoxqfEZT/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalfafar",
-          "precio": 2.49,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/297964337862?itmmeta=01M08T46VX4VADT7XMAV1T6R7M&hash=item45600efac6:g:2fgAAeSwRTtqcwFT"
-        },
-        {
-          "tienda": "mediamarktislazul",
-          "precio": 4.49,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/306838822375?itmmeta=01M0A7SNZS07QWCM75DK5N1NWA&hash=item477104dde7:g:RowAAeSw6wpqcg~4"
-        },
-        {
-          "tienda": "mediamarktdiagonalmar",
-          "precio": 6.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/206675660846?itmmeta=01M6YD5YJBQWTCAX3Y19AN82E4&hash=item301ed4502e:g:4GgAAeSwMgxq62-M"
         }
       ]
     },
@@ -55704,11 +55820,11 @@
       "clave": "mochila - iniciales de kanto, pokémon",
       "criterio": "titulo",
       "titulo": "Mochila - Iniciales de Kanto, Pokémon",
-      "imagen_url": "https://i.ebayimg.com/images/g/efYAAeSwxn9qvkAs/s-l300.webp",
+      "imagen_url": "https://i.ebayimg.com/images/g/wTYAAeSwFTZrJRKU/s-l300.webp",
       "ofertas": [
         {
           "tienda": "mediamarktdiagonalmar",
-          "precio": 19.99,
+          "precio": 17.9,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/206594772249?itmmeta=01M8705PGRDB777EDGD4K5V21Q&hash=item301a020d19:g:efYAAeSwxn9qvkAs"
         },
@@ -56117,32 +56233,6 @@
       ]
     },
     {
-      "clave": "ps5 tom clancy's rainbow six siege x (ed. elite)",
-      "criterio": "titulo",
-      "titulo": "PS5 Tom Clancy's Rainbow Six Siege X (Ed. Elite)",
-      "imagen_url": "https://i.ebayimg.com/images/g/JIIAAeSww-Zq~t7e/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktmataro",
-          "precio": 6.28,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/920156263478?itmmeta=01M8GGT91ZQ93B1CDQ3JR070AN&hash=itemd63d965436:g:JIIAAeSww-Zq~t7e"
-        },
-        {
-          "tienda": "mediamarkttoledo",
-          "precio": 9.34,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/800529514915?itmmeta=01M0JAKYH0AMT41S2R77D3X22S&hash=itemba634701a3:g:xwAAAeSwWOBqhHv9"
-        },
-        {
-          "tienda": "mediamarktsantcugat",
-          "precio": 9.69,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318057144510?itmmeta=01M2NH9MD3P3D46314WM6RY1NP&hash=item4a0daee0be:g:XOMAAeSwnWRqThNm"
-        }
-      ]
-    },
-    {
       "clave": "apple, cable de usb-c a conector lightning, 2 metros, blanco",
       "criterio": "titulo",
       "titulo": "Apple, Cable de USB-C a conector Lightning, 2 metros, Blanco",
@@ -56269,6 +56359,32 @@
           "precio": 39.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/198516419251?itmmeta=01M1EXH5JFDYFV25YF1MP9D1D0&hash=item2e38802ab3:g:uHkAAeSw8OVqYOl8"
+        }
+      ]
+    },
+    {
+      "clave": "correa - meta elite strap, para meta quest 3, blanco",
+      "criterio": "titulo",
+      "titulo": "Correa - Meta Elite Strap, Para Meta Quest 3, Blanco",
+      "imagen_url": "https://i.ebayimg.com/images/g/efIAAeSwv9hrIn1X/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktcalafell",
+          "precio": 24.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336852513086?itmmeta=01M5YVH0G98KQMX71YER5WKZXK&hash=item4e6df9713e:g:2zQAAeSw8LZq1kI-"
+        },
+        {
+          "tienda": "mediamarktalcala",
+          "precio": 49.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/138038936209?itmmeta=01MB1X91DQ1SVTV74QXJYCFF4M&hash=item2023c30291:g:oJ4AAeSwVWtrM-aM"
+        },
+        {
+          "tienda": "mediamarktlorca",
+          "precio": 63.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/318890877738?itmmeta=01M3504QQNG7W918ND2DSPH1T6&hash=item4a3f60a32a:g:V94AAeSw~n5qrozy"
         }
       ]
     },
@@ -56505,6 +56621,26 @@
           "precio": 38.9,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/206348960890?itmmeta=01M0WNE3B97K0K899FKJTWAD1T&hash=item300b5b447a:g:WVkAAeSwQERqMAev"
+        }
+      ]
+    },
+    {
+      "clave": "cable de carga - ardistel blackfire charge & play twin pack, para joy-con 2",
+      "criterio": "titulo",
+      "titulo": "Cable de carga - Ardistel BlackFire Charge & Play Twin Pack, Para Joy-Con 2",
+      "imagen_url": "https://i.ebayimg.com/images/g/NmcAAeSwJoxqfEZT/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalfafar",
+          "precio": 2.49,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/297964337862?itmmeta=01M08T46VX4VADT7XMAV1T6R7M&hash=item45600efac6:g:2fgAAeSwRTtqcwFT"
+        },
+        {
+          "tienda": "mediamarktislazul",
+          "precio": 4.49,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/306838822375?itmmeta=01M0A7SNZS07QWCM75DK5N1NWA&hash=item477104dde7:g:RowAAeSw6wpqcg~4"
         }
       ]
     },
@@ -57349,6 +57485,66 @@
       ]
     },
     {
+      "clave": "taza - sherwood donkey kong - barril con relieve, 300 ml, cerámica",
+      "criterio": "titulo",
+      "titulo": "Taza - Sherwood Donkey Kong - Barril con relieve, 300 ml, Cerámica",
+      "imagen_url": "https://i.ebayimg.com/images/g/FPQAAeSwD7drJSCs/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 8.79,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206777105043?itmmeta=01MB1XQF90KCHAWBFP0FPHJ44A&hash=item3024e03a93:g:FPQAAeSwD7drJSCs"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 10.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937196179?itmmeta=01M08TCN7A5MXJT5CTN7GHCPCE&hash=item5ebf58d693:g:Df0AAeSwX9xqDI4X"
+        }
+      ]
+    },
+    {
+      "clave": "estuche - sherwood lilo & stitch rectangle pencil case, cremallera",
+      "criterio": "titulo",
+      "titulo": "Estuche - Sherwood Lilo & Stitch Rectangle Pencil case, Cremallera",
+      "imagen_url": "https://i.ebayimg.com/images/g/0ZkAAeSw80FrJRFp/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 1.89,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206777027068?itmmeta=01MB1XQF91BEPCC9TNYA5BTBJE&hash=item3024df09fc:g:0ZkAAeSw80FrJRFp"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 5.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937252835?itmmeta=01M08TCN7BDH4CGXWESBTHXN0B&hash=item5ebf59b3e3:g:MnYAAeSwVqBqDJcq"
+        }
+      ]
+    },
+    {
+      "clave": "estuche - sherwood lilo & stitch laugh out loud, cremallera",
+      "criterio": "titulo",
+      "titulo": "Estuche - Sherwood Lilo & Stitch Laugh out Loud, Cremallera",
+      "imagen_url": "https://i.ebayimg.com/images/g/l80AAeSw6UhrJRAW/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 4.29,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206777023432?itmmeta=01MB1XQF943MV99ZBB6EKTDNCG&hash=item3024defbc8:g:l80AAeSw6UhrJRAW"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 12.7,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937252430?itmmeta=01M08TCN7B7HX4KQDM1C07KGCX&hash=item5ebf59b24e:g:jYwAAeSw1URqDJbr"
+        }
+      ]
+    },
+    {
       "clave": "figura - magicbox t-racers mix n race 1 blíster, aleatorio",
       "criterio": "titulo",
       "titulo": "Figura - Magicbox T-Racers Mix N Race 1 Blíster, Aleatorio",
@@ -57389,6 +57585,26 @@
       ]
     },
     {
+      "clave": "figura - magicbox piratix: wild kingdom two pack",
+      "criterio": "titulo",
+      "titulo": "Figura - MagicBox Piratix: Wild Kingdom Two Pack",
+      "imagen_url": "https://i.ebayimg.com/images/g/40UAAeSwfA5rJRPN/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 1.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206777046594?itmmeta=01MB1XQF93XFQZR2DBZPDDFCM8&hash=item3024df5642:g:40UAAeSwfA5rJRPN"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 2.25,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937259097?itmmeta=01M08TCTDYSS23QM9TJHCXQZ71&hash=item5ebf59cc59:g:PX0AAeSwrmVqDJms"
+        }
+      ]
+    },
+    {
       "clave": "póster - pyramid internationalharry potter. mapa de merodeador y lista de sumini",
       "criterio": "titulo",
       "titulo": "Póster - Pyramid InternationalHarry Potter. Mapa de merodeador y lista de sumini",
@@ -57405,6 +57621,26 @@
           "precio": 4.49,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/318023208412?itmmeta=01MAXJ1JXMVFENV8EFXV11NJD7&hash=item4a0ba90ddc:g:ZKoAAeSw-B9rEC-2"
+        }
+      ]
+    },
+    {
+      "clave": "figura - magicbox piratix: wild kingdom one pack",
+      "criterio": "titulo",
+      "titulo": "Figura - MagicBox Piratix: Wild Kingdom One Pack",
+      "imagen_url": "https://i.ebayimg.com/images/g/3WIAAeSwa6ZrJROe/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 1.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206777046126?itmmeta=01MB1XQF954SEK5NPFTW9YN46A&hash=item3024df546e:g:3WIAAeSwa6ZrJROe"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 3.59,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937259149?itmmeta=01M08TCWZXHB7CKVK4HV393SMJ&hash=item5ebf59cc8d:g:cI8AAeSwBtJqDJnW"
         }
       ]
     },
@@ -57445,6 +57681,26 @@
           "precio": 8.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/406937140965?itmmeta=01M08TCX0079FFRZW5KECPSQMC&hash=item5ebf57fee5:g:A6IAAeSw3w1qDIUB"
+        }
+      ]
+    },
+    {
+      "clave": "botella - sherwood the legend of zelda, 850 ml, plástico",
+      "criterio": "titulo",
+      "titulo": "Botella - Sherwood The Legend of Zelda, 850 ml, Plástico",
+      "imagen_url": "https://i.ebayimg.com/images/g/1MwAAeSwVxNrJRHP/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 2.69,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206777032025?itmmeta=01MB1XQF90GJJKDP9W7A4GEPTQ&hash=item3024df1d59:g:1MwAAeSwVxNrJRHP"
+        },
+        {
+          "tienda": "mediamarktbarcelona",
+          "precio": 7.6,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/406937255218?itmmeta=01M08TCX00R3ZVSXKF1X2VZJGJ&hash=item5ebf59bd32:g:BUYAAeSwo2lqDJh2"
         }
       ]
     },
@@ -57525,26 +57781,6 @@
           "precio": 440.3,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/406587615236?itmmeta=01M08TD2DHE244Y703Z91B40S4&hash=item5eaa82a804:g:JDwAAeSwPsRpqrki"
-        }
-      ]
-    },
-    {
-      "clave": "mochila - eevee, pokémon",
-      "criterio": "titulo",
-      "titulo": "Mochila - Eevee, Pokémon",
-      "imagen_url": "https://i.ebayimg.com/images/g/By0AAeSwcUtq4cSo/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktdiagonalmar",
-          "precio": 19.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/206587989334?itmmeta=01M6YD5YJ9SFTFEBG8JPW1P8QJ&hash=item30199a8d56:g:By0AAeSwcUtq4cSo"
-        },
-        {
-          "tienda": "mediamarktbarcelona",
-          "precio": 30.55,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/406937252392?itmmeta=01M08TD2DJCBHKK4ZG72XEW6G1&hash=item5ebf59b228:g:9-oAAeSwA7pqDJgC"
         }
       ]
     },
@@ -59589,26 +59825,6 @@
       ]
     },
     {
-      "clave": "correa - meta elite strap, para meta quest 3, blanco",
-      "criterio": "titulo",
-      "titulo": "Correa - Meta Elite Strap, Para Meta Quest 3, Blanco",
-      "imagen_url": "https://i.ebayimg.com/images/g/efIAAeSwv9hrIn1X/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 24.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336852513086?itmmeta=01M5YVH0G98KQMX71YER5WKZXK&hash=item4e6df9713e:g:2zQAAeSw8LZq1kI-"
-        },
-        {
-          "tienda": "mediamarktlorca",
-          "precio": 63.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318890877738?itmmeta=01M3504QQNG7W918ND2DSPH1T6&hash=item4a3f60a32a:g:V94AAeSw~n5qrozy"
-        }
-      ]
-    },
-    {
       "clave": "recambio para afeitadora - philips bg2010/43, para series bg34xx, bg54xx, bg74xx",
       "criterio": "titulo",
       "titulo": "Recambio para afeitadora - Philips BG2010/43, Para Series BG34XX, BG54XX, BG74XX",
@@ -60629,6 +60845,26 @@
       ]
     },
     {
+      "clave": "nintendo switch starbites (ed. deluxe)",
+      "criterio": "titulo",
+      "titulo": "Nintendo Switch STARBITES (Ed. Deluxe)",
+      "imagen_url": "https://i.ebayimg.com/images/g/eeMAAeSwHkNrJ~rp/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktdiagonalmar",
+          "precio": 29.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/206760542846?itmmeta=01MB1XQF8ZFF7AT0Q2MXY0BJ8Z&hash=item3023e3827e:g:eeMAAeSwHkNrJ~rp"
+        },
+        {
+          "tienda": "mediamarkthuelva",
+          "precio": 37.79,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/377681656158?itmmeta=01M93J7NKTMEXYXDT9FT5WRQD1&hash=item57ef94b95e:g:sZ8AAeSwSexrCZTo"
+        }
+      ]
+    },
+    {
       "clave": "auriculares inalámbricos - sony wh-1000xm5b, estuche rígido, cancelación ruido,",
       "criterio": "titulo",
       "titulo": "Auriculares inalámbricos - Sony WH-1000XM5B, Estuche rígido, Cancelación ruido,",
@@ -60845,26 +61081,6 @@
           "precio": 9.9,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/860224629620?itmmeta=01MA5DD3YCYCQBY9KAYPRJHAAM&hash=itemc849622b74:g:DQMAAeSwxOBrHAVq"
-        }
-      ]
-    },
-    {
-      "clave": "centro de planchado - philips perfectcare serie 6000 psg6066/20, 2400 w, 8 bar,",
-      "criterio": "titulo",
-      "titulo": "Centro de planchado - Philips PerfectCare Serie 6000 PSG6066/20, 2400 W, 8 Bar,",
-      "imagen_url": "https://i.ebayimg.com/images/g/tY0AAeSwJ1drMVnB/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalcala",
-          "precio": 185.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/138034745600?itmmeta=01MAWK0GM03BGDP00YAZ7MH2SH&hash=item2023831100:g:tY0AAeSwJ1drMVnB"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 224.1,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952106948?itmmeta=01MARCCADTTJSR3VJ49FRTVGH8&hash=item4e73e91fc4:g:1OcAAeSwLJ1rKAi4"
         }
       ]
     },
