@@ -1,17 +1,12 @@
 {
-  "actualizado": "2026-12-30T21:56:30.714275+00:00",
+  "actualizado": "2026-12-31T05:41:18.309781+00:00",
   "total_tiendas": 101,
-  "total_articulos": 4113,
+  "total_articulos": 4025,
   "tiendas": [
     {
       "seller_id": "mediamarktbarcelona",
       "nombre_mostrado": null,
       "num_articulos": 430
-    },
-    {
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null,
-      "num_articulos": 310
     },
     {
       "seller_id": "mediamarktalicante",
@@ -22,6 +17,11 @@
       "seller_id": "mediamarktcastellon",
       "nombre_mostrado": null,
       "num_articulos": 271
+    },
+    {
+      "seller_id": "mediamarktcalafell",
+      "nombre_mostrado": null,
+      "num_articulos": 231
     },
     {
       "seller_id": "mediamarktalfafar",
@@ -41,7 +41,7 @@
     {
       "seller_id": "mediamarktbahiadecadiz",
       "nombre_mostrado": null,
-      "num_articulos": 66
+      "num_articulos": 62
     },
     {
       "seller_id": "mediamarktvelezmalaga",
@@ -124,11 +124,6 @@
       "num_articulos": 43
     },
     {
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null,
-      "num_articulos": 42
-    },
-    {
       "seller_id": "mediamarkthuelva",
       "nombre_mostrado": null,
       "num_articulos": 42
@@ -157,6 +152,11 @@
       "seller_id": "mediamarkttoledo",
       "nombre_mostrado": null,
       "num_articulos": 40
+    },
+    {
+      "seller_id": "mediamarktalcala",
+      "nombre_mostrado": null,
+      "num_articulos": 39
     },
     {
       "seller_id": "mediamarktdonosti",
@@ -269,14 +269,14 @@
       "num_articulos": 33
     },
     {
-      "seller_id": "mediamarktbadajoz",
+      "seller_id": "mediamarktparets",
       "nombre_mostrado": null,
       "num_articulos": 32
     },
     {
-      "seller_id": "mediamarktparets",
+      "seller_id": "mediamarktbadajoz",
       "nombre_mostrado": null,
-      "num_articulos": 32
+      "num_articulos": 31
     },
     {
       "seller_id": "mediamarktburgos",
@@ -304,11 +304,6 @@
       "num_articulos": 28
     },
     {
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null,
-      "num_articulos": 27
-    },
-    {
       "seller_id": "mediamarkttarragona",
       "nombre_mostrado": null,
       "num_articulos": 27
@@ -317,6 +312,11 @@
       "seller_id": "mediamarktvigomeixoeiro",
       "nombre_mostrado": null,
       "num_articulos": 27
+    },
+    {
+      "seller_id": "mediamarktalmeria",
+      "nombre_mostrado": null,
+      "num_articulos": 26
     },
     {
       "seller_id": "mediamarktpuertovenecia",
@@ -520,19 +520,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_movil-xiaomi-17t-pro-negro-1tb-12-gb-ram-683-poled-mediatek-dimensity-9500-7000-mah-1627853.html",
       "fecha_visto_primera_vez": "2026-12-30 21:55:41",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Apple Watch Series 10 (2024),GPS,46mm,Caja aluminio Negro,Correa Negra,Talla M/L",
-      "precio": 139.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/138041609381?itmmeta=01MB4F5AKQS3VM2X2FTJ9TZ3ZJ&hash=item2023ebcca5:g:ddwAAeSwqeNrNXgx",
-      "imagen_url": "https://i.ebayimg.com/images/g/ddwAAeSwqeNrNXgx/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_smartwatch-apple-meuw4qla-sm-not-available-not-available-162854137.html",
-      "fecha_visto_primera_vez": "2026-12-30 21:55:17",
       "seller_id": "mediamarktalcala",
       "nombre_mostrado": null
     },
@@ -1044,19 +1031,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Papel fotográfico Fujifilm INSTAX Wide ISO 800, borde blanco,Pack 20 fotografías",
-      "precio": 14.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/138039081442?itmmeta=01MB1X91DRY605EKRE2P2E9CXE&hash=item2023c539e2:g:UgMAAeSw~wVrM~pW",
-      "imagen_url": "https://i.ebayimg.com/images/g/UgMAAeSw~wVrM~pW/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_papel-fotografico-fujifilm-instax-wide-iso-800-con-borde-blanco-pack-de-20-fotografias-1595368.html",
-      "fecha_visto_primera_vez": "2026-12-29 22:05:37",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Correa - Meta Elite Strap, Para Meta Quest 3, Blanco",
       "precio": 49.99,
       "moneda": "EUR",
@@ -1093,19 +1067,6 @@
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cockpit-playseat-playseat-challenge-x-logitech-g-edicion-altura-max-120-220-cm-negro-1563361.html",
       "fecha_visto_primera_vez": "2026-12-29 02:52:01",
       "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Batidora de vaso - Moulinex PerfectMix+ LM871D, 1200 W, 2 L, 6 Cuchillas, Veloci",
-      "precio": 67.5,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336966840445?itmmeta=01MAZ08063KN5KKY54FXK1D4RS&hash=item4e74c9f07d:g:-5EAAeSw6dJrMpVs",
-      "imagen_url": "https://i.ebayimg.com/images/g/-5EAAeSw6dJrMpVs/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_batidora-de-vaso-moulinex-perfectmix-lm871d10-1200w-2-l-6-cuchillas-panel-tactil-acero-inox-1546498.html",
-      "fecha_visto_primera_vez": "2026-12-28 19:02:01",
-      "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
     {
@@ -1157,19 +1118,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-asus-vivobook-s14-s5452ma-tm105w-14-wuxga-intelr-coretm-7-350-16gb-ram-256gb-ssd-hd-graphics-windows-11-home-sin-cargador-1669472.html",
       "fecha_visto_primera_vez": "2026-12-28 19:00:35",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Altavoz bluetooth - JBL Charge Essential 3 SE, 40 W, Bluetooth, Autonomía 20 h,",
-      "precio": 107.1,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336966739169?itmmeta=01MAZ080627H7KW0709NQYZB19&hash=item4e74c864e1:g:bsYAAeSwX0BrMn6z",
-      "imagen_url": "https://i.ebayimg.com/images/g/bsYAAeSwX0BrMn6z/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_altavoz-bluetooth-jbl-charge-essential-3-se-40-w-bluetooth-autonomia-20-h-auracasttm-gun-metal-black-1666919.html",
-      "fecha_visto_primera_vez": "2026-12-28 19:00:15",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -1863,19 +1811,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "TV QLED 55\" - Philips 55PQS8501/12, Ambilight, UHD 4K, Smart TV, Dolby Atmos, Ti",
-      "precio": 375.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/138034173550?itmmeta=01MAW0V2099ABDXGDG5M5705YP&hash=item20237a566e:g:o50AAeSwwPBrMQI6",
-      "imagen_url": "https://i.ebayimg.com/images/g/o50AAeSwwPBrMQI6/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-qled-55-philips-55pqs850112-uhd-4k-pixel-precise-ultra-hd-smart-tv-dvb-t2-ambilight-dolby-atmos-hdr10-negro-1668301.html",
-      "fecha_visto_primera_vez": "2026-12-27 15:15:29",
-      "seller_id": "mediamarktalcala",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "TV LED 50\" - Philips 50PUS7001/12, UHD 4K, Smart TV, DVB-T2, Dolby Audio, Titan",
       "precio": 299.0,
       "moneda": "EUR",
@@ -2006,32 +1941,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Cable audio - ISY IAU-1015, 1.5 m, 3.5 mm jack a 3.5 mm jack, PVC, Negro",
-      "precio": 4.49,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952140055?itmmeta=01MASDBWNQ9KH0PZKFB87ZF6TA&hash=item4e73e9a117:g:4yoAAeSwFVBrKA4s",
-      "imagen_url": "https://i.ebayimg.com/images/g/4yoAAeSwFVBrKA4s/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-audio-isy-iau-1015-15-m-35-mm-jack-a-35-mm-jack-pvc-negro-1597912.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:32:57",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable audio - ISY IAU-1009, 3m, 3.5 mm jack a 3.5 mm out, PVC, Negro",
-      "precio": 4.49,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952139991?itmmeta=01MASDBWNQRM7RZ31DG9BRBMW7&hash=item4e73e9a0d7:g:7ykAAeSwUBRrKA4n",
-      "imagen_url": "https://i.ebayimg.com/images/g/7ykAAeSwUBRrKA4n/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-audio-isy-iau-1009-3m-35-mm-jack-a-35-mm-out-pvc-negro-1597910.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:32:43",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cable USB - ISY IUC-1020, USB 2.0, USB-A a USB-A, 1.5m, 480 Mbps, Negro",
       "precio": 4.49,
       "moneda": "EUR",
@@ -2041,19 +1950,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-isy-iuc-1020-usb-20-usb-a-a-usb-a-15m-480-mbps-negro-1606466.html",
       "fecha_visto_primera_vez": "2026-12-26 15:32:29",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable USB - Belkin , CAB024 CAB024, 2m, Universal, USB-C a USB-C, 60W, Negro",
-      "precio": 13.49,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952138111?itmmeta=01MASDBWNQGMPEG76YSF97F4RB&hash=item4e73e9997f:g:Xk8AAeSw63drKA20",
-      "imagen_url": "https://i.ebayimg.com/images/g/Xk8AAeSw63drKA20/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-belkin-cab024-cab024-2m-universal-usb-c-a-usb-c-60w-negro-1624006.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:32:15",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -2093,19 +1989,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_candado-beetle-helm-mini-56-cm-3-digitos-plastico-endurecido-negro-1564816.html",
       "fecha_visto_primera_vez": "2026-12-26 15:31:32",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Café en grano - Café de Finca Colombia Cooperativa Ally, Colombia, Caturra y Cas",
-      "precio": 10.79,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952110608?itmmeta=01MASDBWNPHMN3RNR8WMSX6FYV&hash=item4e73e92e10:g:vgsAAeSwJ6JrKAk-",
-      "imagen_url": "https://i.ebayimg.com/images/g/vgsAAeSwJ6JrKAk-/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafe-en-grano-cafe-de-finca-colombia-cooperativa-ally-colombia-caturra-y-castillo-cacao-y-frutos-secos-tostados-250g-1578878.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:31:18",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -2188,19 +2071,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Cable de red - ISY IPC-1006, Cat-6A, 3m, 10 Gbps, Negro",
-      "precio": 8.09,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952139635?itmmeta=01MASDBWNMAGDR768ZEPH4RZ6V&hash=item4e73e99f73:g:698AAeSwCrdrKA4V",
-      "imagen_url": "https://i.ebayimg.com/images/g/698AAeSwCrdrKA4V/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-de-red-isy-ipc-1006-cat-6a-3m-10-gbps-negro-1606471.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:29:09",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cable de red - ISY IPC-1018, Cat-5e, 10m, 1 Gbps, RJ-45, Blanco",
       "precio": 14.39,
       "moneda": "EUR",
@@ -2223,32 +2093,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-baseus-3-en-1-bright-mirror-100w-cable-retractil-carga-rapida-multidispositivo-usb-c-a-usb-c-lightning-micro-110-cm-negro-1607856.html",
       "fecha_visto_primera_vez": "2026-12-26 15:28:42",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable USB a USB C - CellularLine Power Cable, 15 W, USB a USB C, 200 cm, Blanco",
-      "precio": 8.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952109318?itmmeta=01MASDBWNMXHVN5C69BK7ET8FZ&hash=item4e73e92906:g:uMcAAeSw5dVrKAkl",
-      "imagen_url": "https://i.ebayimg.com/images/g/uMcAAeSw5dVrKAkl/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_vivanco-38570-2m-usb-a-usb-c-macho-macho-blanco-cable-usb-1368429.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:28:27",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "motorola edge 70 fusion, Silhouette, 256GB, 12GB RAM, 6.78\" Extreme AMOLED, Qual",
-      "precio": 359.1,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336957727750?itmmeta=01MASDBWNM2YCZ54DBW1ZQMVQD&hash=item4e743ee406:g:2HgAAeSw3oprLAaW",
-      "imagen_url": "https://i.ebayimg.com/images/g/2HgAAeSw3oprLAaW/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_motorola-edge-70-fusion-silhouette-256-gb-12-gb-ram-678-extreme-amoled-qualcomm-snapdragon-7s-gen-3-7000-mah-1674708.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:28:14",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -2396,19 +2240,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Pilas AA - Duracell Optimum, 4 Unidades, 1.5 V LR6 / MX1500, Negro",
-      "precio": 5.57,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952105947?itmmeta=01MASDBQM5HJMMQ18S0653KSES&hash=item4e73e91bdb:g:UGgAAeSwYkdrKAhs",
-      "imagen_url": "https://i.ebayimg.com/images/g/UGgAAeSwYkdrKAhs/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_duracell-aa-lr06-optimum-al-4kp-1508537.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:25:26",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Apple Magic Mouse, Ratón inalámbrico y recargable, Superficie Multi-Touch, Cable",
       "precio": 98.1,
       "moneda": "EUR",
@@ -2431,19 +2262,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_convertible-2-en-1-lenovo-chromebook-11m889-1095-wuxga-mediatek-kompanio-838-8gb-ram-128gb-chromeos-incl-funda-y-lapiz-no-incl-cargador-1623670.html",
       "fecha_visto_primera_vez": "2026-12-26 15:24:57",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "PS5 Marvel: Lobezno",
-      "precio": 63.89,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336954031067?itmmeta=01MASDBQM519SWW81KFPM46XM7&hash=item4e74067bdb:g:BFkAAeSwykFrKX7m",
-      "imagen_url": "https://i.ebayimg.com/images/g/BFkAAeSwykFrKX7m/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-marvel-lobezno-1667795.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:24:43",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -2539,19 +2357,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Barbero - Braun Series 3 BT3560, 4 cabezales para barba, 40 ajustes de longitud,",
-      "precio": 44.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952134633?itmmeta=01MASDBQM36RF1PXQTVA1RHQ52&hash=item4e73e98be9:g:1CAAAeSwIBZrKAz0",
-      "imagen_url": "https://i.ebayimg.com/images/g/1CAAAeSwIBZrKAz0/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_barbero-braun-series-3-bt3560-4-cabezales-para-barba-40-ajustes-de-longitud-lamina-ultra-afilada-gris-1595284.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:22:33",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Altavoz inalámbrico - Vieta Moon 2, 20 W, Bluetooth, Autonomía 11 h, Negro",
       "precio": 35.99,
       "moneda": "EUR",
@@ -2565,32 +2370,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Afeitadora multifunción - Philips All in One MG3935/15 ALL IN ONE, 7, Recortador",
-      "precio": 31.49,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336954022045?itmmeta=01MASDBQM26XAN4AZTPMDX0EQP&hash=item4e7406589d:g:iy4AAeSwTw5rKX4I",
-      "imagen_url": "https://i.ebayimg.com/images/g/iy4AAeSwTw5rKX4I/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_afeitadora-corporal-philips-mg393515-all-in-one-7-recortadora-7-en-1-cuerpo-y-barba-uso-en-secohumedo-autonomia-70-min-negro-1604340.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:22:05",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Centro de planchado - Philips PSG6022/20, 2400 W, Depósito de 1,8 L, 6.5 bares,",
-      "precio": 161.1,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952107255?itmmeta=01MASDBQM2DDS25CQE4QDVMK4T&hash=item4e73e920f7:g:yoQAAeSwftRrKAjR",
-      "imagen_url": "https://i.ebayimg.com/images/g/yoQAAeSwftRrKAjR/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-b-centro-de-planchado-philips-psg602220-2400-w-deposito-de-18-l-65-bares-steamglide-plus-blancoazul-1559691.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:21:50",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Apple AirTag (2.ª generación), Localizador, Paquete de 1 unidad, Bluetooth, Chip",
       "precio": 24.29,
       "moneda": "EUR",
@@ -2600,19 +2379,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-airtag-2a-generacion-localizador-paquete-de-1-unidad-bluetooth-chip-u1-nfc-privaciad-de-serie-plata-1619405.html",
       "fecha_visto_primera_vez": "2026-12-26 15:21:37",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cafetera de cápsulas - De'Longhi Nespresso® EN85.WMT, 1310 W, 19 bar, 0.6 l, Cal",
-      "precio": 73.53,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336953975593?itmmeta=01MASDBQM1E0SY59F8S6AK46D3&hash=item4e7405a329:g:EMUAAeSwEf5rKXWy",
-      "imagen_url": "https://i.ebayimg.com/images/g/EMUAAeSwEf5rKXWy/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafetera-de-capsulas-delonghi-nespressor-en85wmt-1310-w-19-bar-06-l-calentamiento-26-s-apagado-automatico-blanco-mate-1666733.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:21:23",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -2639,19 +2405,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_smartwatch-huawei-watch-gt-7-41mm-hasta-21-dias-de-autonomia-pantalla-amoled-132-resistente-al-agua-rosa-1669966.html",
       "fecha_visto_primera_vez": "2026-12-26 15:20:55",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Placa inducción - Bosch PID61RBB5E, 3 zonas, Zona grande 32 cm, 17 niveles, Cont",
-      "precio": 342.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336953896590?itmmeta=01MASDBQM0YWBXW8V3MS6DEPA1&hash=item4e74046e8e:g:3hsAAeSw5VZrKWYZ",
-      "imagen_url": "https://i.ebayimg.com/images/g/3hsAAeSw5VZrKWYZ/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_encimera-bosch-pid61rbb5e-electrica-17-niveles-induccion-3-zonas-negro-1535167.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:20:41",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -2708,32 +2461,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Cortapelos nariz - Philips NT3650/16, Acero inoxidable, Para orejas y cejas, 2 P",
-      "precio": 12.51,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952143467?itmmeta=01MASDBQKZAMKJ3652YD3RE654&hash=item4e73e9ae6b:g:d8wAAeSwTHprKA7a",
-      "imagen_url": "https://i.ebayimg.com/images/g/d8wAAeSwTHprKA7a/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cortapelos-nariz-philips-nt365016-acero-inoxidable-para-orejas-y-cejas-2-peines-guia-resistente-agua-gris-pila-aa-1567864.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:19:13",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Nintendo Switch 2 Pokémon Pokopia (Game Key Card)",
-      "precio": 62.91,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952142255?itmmeta=01MASDBQKZM2P6QQH1DF4ERCQW&hash=item4e73e9a9af:g:ZoEAAeSwhhJrKA6b",
-      "imagen_url": "https://i.ebayimg.com/images/g/ZoEAAeSwhhJrKA6b/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-pokemon-pokopia-1611439.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:18:59",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Centro de planchado - Rowenta VR9034, 2800 w, 550 g/min, 7.5 bar, 1.8 L, Microst",
       "precio": 152.1,
       "moneda": "EUR",
@@ -2769,19 +2496,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-hdmi-isy-idv-5001-15m-dvi-a-hdmi-resolucion-4096-x-2160-4k-pixeles-negro-1606454.html",
       "fecha_visto_primera_vez": "2026-12-26 15:18:18",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Router - TP-Link M7005, Inalámbrico, 287 Mbps, Wi-Fi 6, MIMO, Negro",
-      "precio": 44.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952141934?itmmeta=01MASDBQKYTZYY2W9Q73SE0MTC&hash=item4e73e9a86e:g:0xAAAeSwjuZrKA6I",
-      "imagen_url": "https://i.ebayimg.com/images/g/0xAAAeSwjuZrKA6I/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_router-tp-link-m7005-inalambrico-287-mbps-wi-fi-6-mimo-negro-1667348.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:18:04",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -2825,188 +2539,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Gafas IA - Ray-Ban Meta Wayfarer (Gen 2), Negro mate, Lentes polarizadas en graf",
-      "precio": 303.07,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952141556?itmmeta=01MASDBQKWMVV2ZNJE9TN825S8&hash=item4e73e9a6f4:g:bqQAAeSwPx1rKA55",
-      "imagen_url": "https://i.ebayimg.com/images/g/bqQAAeSwPx1rKA55/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_gafas-ia-ray-ban-meta-wayfarer-gen-2-negro-mate-lentes-polarizadas-en-grafito-degradado-talla-grande-1606650.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:17:01",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Soporte microondas - Scanpart 7300005510, Universal, Regulable, Blanco",
-      "precio": 22.49,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952110374?itmmeta=01MASDBQKWX272SFYE6Q731YNM&hash=item4e73e92d26:g:wyUAAeSw0vlrKAk5",
-      "imagen_url": "https://i.ebayimg.com/images/g/wyUAAeSw0vlrKAk5/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-soporte-blanco-microondas-scanpart-universal-regulable-1596447.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:16:47",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Plancha de vapor - KOENIC KSI 2625,  400 ml, 40 g/min, Sistema Antical, Negro/Az",
-      "precio": 17.91,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952128166?itmmeta=01MASDBQKWY5526XR5CJCW17C3&hash=item4e73e972a6:g:xykAAeSwAy9rKAv4",
-      "imagen_url": "https://i.ebayimg.com/images/g/xykAAeSwAy9rKAv4/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-plancha-de-vapor-koenic-ksi-2625-400-ml-40-gmin-sistema-antical-negroazul-1679831.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:16:33",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cepillo eléctrico - Oral-B iO 9S, Seguimiento 3D con app, Sensor de Presión, Est",
-      "precio": 166.5,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952141141?itmmeta=01MASDBQKVTRVP6WEYVXKFX798&hash=item4e73e9a555:g:bhkAAeSwcAdrKA5f",
-      "imagen_url": "https://i.ebayimg.com/images/g/bhkAAeSwcAdrKA5f/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cepillo-electrico-oral-b-io-9s-con-2-cabezales-y-1-estuche-de-viaje-de-carga-disenado-por-braun-negro-1535295.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:15:52",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Repelente de mosquitos - NK Pulseras Cintronela, Pack 4, Hasta 250 h, Aceite de",
-      "precio": 3.59,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952109789?itmmeta=01MASDBQKV68DRF5JP2CZNRN79&hash=item4e73e92add:g:ys0AAeSw45JrKAkt",
-      "imagen_url": "https://i.ebayimg.com/images/g/ys0AAeSw45JrKAkt/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_repelente-de-mosquitos-nk-pulseras-cintronela-pack-4-hasta-250-h-aceite-de-esencial-multicolor-1553988.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:15:38",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Aspirador escoba - Dyson V16 Piston Animal™, Potencia succión 315 AW, Autonomía",
-      "precio": 611.1,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952141021?itmmeta=01MASDBQKV07F9478RH0KWDHMP&hash=item4e73e9a4dd:g:130AAeSwqqxrKA5b",
-      "imagen_url": "https://i.ebayimg.com/images/g/130AAeSwqqxrKA5b/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_aspirador-escoba-dyson-v16-piston-animaltm-potencia-succion-315-aw-autonomia-70-min-antienredos-blackcooper-1602573.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:15:25",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cartucho de tinta - HP 305 Combo 2 Pack, Negro/Tricolor, 6ZD17AE",
-      "precio": 31.41,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952127914?itmmeta=01MASDBQKT79XRJN7N0Z061239&hash=item4e73e971aa:g:3WEAAeSwqTxrKAvj",
-      "imagen_url": "https://i.ebayimg.com/images/g/3WEAAeSwqTxrKAvj/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cartucho-de-tinta-hp-original-305-pack-de-2-6zd17ae-instant-ink-negro-cian-magenta-amarillo-1676332.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:15:12",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "TV LED 24\" - PEAQ PTV 24GH-5025C, HD Ready, Google TV, Dolby Audio, DVB-T2, Negr",
-      "precio": 107.1,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952140906?itmmeta=01MASDBQKTYN5VENWK1P7FRJ2N&hash=item4e73e9a46a:g:09IAAeSw6jprKA5U",
-      "imagen_url": "https://i.ebayimg.com/images/g/09IAAeSw6jprKA5U/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tv-led-24-peaq-ptv-24gh-5025c-hd-ready-google-tv-dolby-audio-dvb-t2-negro-1597672.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:14:59",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda móvil - CellularLine, Apple iPhone 16 PRO, TPU, Trasera, Transparente",
-      "precio": 13.59,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952100549?itmmeta=01MASDBQKTTMSJ64BN94M9E31Q&hash=item4e73e906c5:g:xGQAAeSwn19rKAeg",
-      "imagen_url": "https://i.ebayimg.com/images/g/xGQAAeSwn19rKAeg/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-cellularline-apple-iphone-16-pro-max-tpu-trasera-transparente-1578517.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:14:44",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda tablet - Targus Click-In, Apple iPad (10ª generación) de 10,9\", Esquinas R",
-      "precio": 30.59,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952110789?itmmeta=01MASDBN6J8N11R2ZGVCW2JBJS&hash=item4e73e92ec5:g:XHgAAeSweqlrKAlE",
-      "imagen_url": "https://i.ebayimg.com/images/g/XHgAAeSweqlrKAlE/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-tablet-targus-click-in-apple-ipad-10a-generacion-de-109-esquinas-reforzadas-transparente-1577489.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:14:31",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Microondas - ok. OMW 2024-3 W, 700 W, 5 Niveles de Potencia, 20 l, Control Mecán",
-      "precio": 35.91,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952140837?itmmeta=01MASDBN6JJX5YY6AZJYDEXM9S&hash=item4e73e9a425:g:6P0AAeSwVxVrKA5N",
-      "imagen_url": "https://i.ebayimg.com/images/g/6P0AAeSwVxVrKA5N/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_microondas-ok-omw-2024-3-s-1050-w-5-niveles-de-potencia-20l-control-mecanico-plata-1592321.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:14:17",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Recambio para cepillo dental - Oral-B iO Gentle Care, Pack de 6 unidades, Para e",
-      "precio": 26.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952109531?itmmeta=01MASDBN6JTY4KQ1D24Y4NBYQZ&hash=item4e73e929db:g:RKYAAeSwoJhrKAko",
-      "imagen_url": "https://i.ebayimg.com/images/g/RKYAAeSwoJhrKAko/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_recambio-para-cepillo-dental-oral-b-io-gentle-care-pack-de-6-unidades-para-encias-sensibles-blanco-1595299.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:14:03",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cepillo eléctrico - Oral-B iO 6S, 5 modos, Seguimiento con app, Pantalla interac",
-      "precio": 107.95,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952140635?itmmeta=01MASDBN6JS7QYNKD4P8GBJ60Y&hash=item4e73e9a35b:g:4usAAeSwx7RrKA5H",
-      "imagen_url": "https://i.ebayimg.com/images/g/4usAAeSwx7RrKA5H/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cepillo-electrico-oral-b-io-6s-5-modos-seguimiento-con-app-pantalla-interactiva-sensor-de-presion-4-cabezales-negro-mate-edicion-navidad-1673627.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:13:50",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Portátil - ASUS Chromebook Plus CX15 CX1505CTA-S70119, 15.6\" Full-HD, Intel® Cor",
-      "precio": 386.1,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952140571?itmmeta=01MASDBN6J5B99BNQJWRCPJWNE&hash=item4e73e9a31b:g:7eMAAeSwiCJrKA5D",
-      "imagen_url": "https://i.ebayimg.com/images/g/7eMAAeSwiCJrKA5D/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_portatil-asus-chromebook-plus-cx15-cx1505cta-s70119-156-full-hd-intelr-coretm-3-n355-8-gb-ram-256-gb-emmc-google-chromeos-sin-cargador-1670703.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:13:36",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cable USB - ISY IUC-1009, USB 2.0, USB-A a miniUSB, 1.5m, 480 Mbps, Negro",
       "precio": 5.39,
       "moneda": "EUR",
@@ -3016,32 +2548,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-isy-iuc-1009-usb-20-usb-a-a-miniusb-15m-480-mbps-negro-1606461.html",
       "fecha_visto_primera_vez": "2026-12-26 15:13:22",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable USB-C - Hama 00200630, USB-C, USB 2.0, 480 Mbit/s, 1.50 m, Negro",
-      "precio": 9.89,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952137619?itmmeta=01MASDBN6HBKR1WY7V9840QEFP&hash=item4e73e99793:g:az4AAeSw6cZrKA2M",
-      "imagen_url": "https://i.ebayimg.com/images/g/az4AAeSw6cZrKA2M/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-hama-00200630-usb-c-usb-20-480-mbits-150-m-negro-1502668.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:13:08",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable audio - ISY IAU-1003, PVC, 1x 6.35 mm jack y 1x 3.5 mm out, Negro",
-      "precio": 4.04,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952140115?itmmeta=01MASDBN6H7GYA8W209RZNAF20&hash=item4e73e9a153:g:54QAAeSwtg5rKA4u",
-      "imagen_url": "https://i.ebayimg.com/images/g/54QAAeSwtg5rKA4u/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-audio-isy-iau-1003-pvc-1x-635-mm-jack-y-1x-35-mm-out-negro-1597907.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:12:54",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -3085,19 +2591,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Adaptador cable de audio - Hama 00200349, De Jack de 3.5 mm a 2x Jack de 3.5 mm,",
-      "precio": 6.29,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952139477?itmmeta=01MASDBN6HDAD8NBYBEJCTXT25&hash=item4e73e99ed5:g:apQAAeSwd7NrKA4J",
-      "imagen_url": "https://i.ebayimg.com/images/g/apQAAeSwd7NrKA4J/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_adaptador-cable-de-audio-hama-00200349-de-jack-de-3-5-mm-a-2x-jack-de-3-5-mm-negro-1499425.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:11:57",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Funda eBook - Maillon Technologique Travel MTeBook6TRAVEL, Para eBook de 6\", Tip",
       "precio": 11.69,
       "moneda": "EUR",
@@ -3111,32 +2604,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Pilas AA - ISY IBA-2004, Alcalina, LR06 1.5V, 4 unidades, Blanco y Azul",
-      "precio": 1.79,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952106544?itmmeta=01MASDBN6HTMKKAE95Q1KBXWQD&hash=item4e73e91e30:g:U~MAAeSwc1BrKAiW",
-      "imagen_url": "https://i.ebayimg.com/images/g/U~MAAeSwc1BrKAiW/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pilas-aa-isy-iba-2004-alcalina-lr06-15v-4-unidades-blanco-y-azul-1524509.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:11:30",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Botella de tinta - Epson 102 EcoTank, Compatible con ET-2856 / ET-3850, 70ml, Am",
-      "precio": 10.34,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952139312?itmmeta=01MASDBN6GJ65K1TJW54SWC4KF&hash=item4e73e99e30:g:30cAAeSwxV1rKA37",
-      "imagen_url": "https://i.ebayimg.com/images/g/30cAAeSwxV1rKA37/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_botella-tinta-epson-102-70ml-amarillo-1376016.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:11:17",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cable de red - ISY IPC-1025, Cat-5e, RJ-45 a RJ-45, 1 Gbps, Redondo, Gris",
       "precio": 6.29,
       "moneda": "EUR",
@@ -3146,19 +2613,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-de-red-isy-ipc-1025-cat-5e-rj-45-a-rj-45-1-gbps-redondo-gris-1606482.html",
       "fecha_visto_primera_vez": "2026-12-26 15:11:00",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Bebida energética - Red Bull, 35.50cl, Lata, Azul",
-      "precio": 1.7,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952139223?itmmeta=01MASDBN6GK91F7SASRNPA7JNQ&hash=item4e73e99dd7:g:cXIAAeSw7wNrKA30",
-      "imagen_url": "https://i.ebayimg.com/images/g/cXIAAeSw7wNrKA30/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_bebida-energética-red-bull-35-50cl-lata-azul-1273818.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:10:43",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -3254,58 +2708,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Pila cilíndrica - Panasonic LRV 08/1 BP, 12 V, 38 mAh",
-      "precio": 2.29,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952104762?itmmeta=01MASDBN6FNC9NMK2D8667JMH9&hash=item4e73e9173a:g:t9oAAeSwgfVrKAgy",
-      "imagen_url": "https://i.ebayimg.com/images/g/t9oAAeSwgfVrKAgy/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pila-cilíndrica-panasonic-lrv-08-1-bp-12-v-38-mah-1022632.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:08:31",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Tapa microondas - ScanPart, 26.5 cm, Transparente",
-      "precio": 2.15,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952138554?itmmeta=01MASDBN6FZGSBKAAPWV53F531&hash=item4e73e99b3a:g:5KwAAeSwPPdrKA3M",
-      "imagen_url": "https://i.ebayimg.com/images/g/5KwAAeSwPPdrKA3M/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_accesorio-microondas-scan-parts-tapa-microondas-1000339.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:08:16",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cápsulas monodosis - Oquendo Cappuccino Clásico, 12 Cápsulas, Con sabor a chocol",
-      "precio": 3.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952104810?itmmeta=01MASDBN6FRAR63GSN7AYVJ5S0&hash=item4e73e9176a:g:yf0AAeSw8i9rKAg2",
-      "imagen_url": "https://i.ebayimg.com/images/g/yf0AAeSw8i9rKAg2/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_capsulas-monodosis-oquendo-cappuccino-clasico-12-capsulas-con-sabor-a-chocolate-1535123.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:08:03",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable de red - ISY IPC-1010, Cat-6A, 10m, 10 Gbps, Negro",
-      "precio": 19.79,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952138474?itmmeta=01MASDBN6FC1VD0VXNNM6P7BRV&hash=item4e73e99aea:g:0DQAAeSw7PxrKA3H",
-      "imagen_url": "https://i.ebayimg.com/images/g/0DQAAeSw7PxrKA3H/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-de-red-isy-ipc-1010-cat-6a-10m-10-gbps-negro-1606473.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:07:50",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Cable USB-C - Hama 00201590, USB 2.0, USB-C, 1m, 480 Mbit/s, Blanco",
       "precio": 11.69,
       "moneda": "EUR",
@@ -3315,19 +2717,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-hama-00201590-usb-20-usb-c-1m-480-mbits-blanco-1575824.html",
       "fecha_visto_primera_vez": "2026-12-26 15:07:36",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Pilas AAA - ISY IBA-1004, Alcalina, 1.5V, 4 unidades, LR03 Micro",
-      "precio": 1.79,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952138295?itmmeta=01MASDBN6EW2QK20FFKK5D1GGK&hash=item4e73e99a37:g:23cAAeSweIhrKA27",
-      "imagen_url": "https://i.ebayimg.com/images/g/23cAAeSweIhrKA27/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pilas-aaa-isy-iba-1004-alcalina-15v-4-unidades-1526435.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:07:21",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -3345,32 +2734,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Cable adaptador - ISY IDP-1015, Compatibilidad Universal, 1.5m, 21.6 Gbps, Negro",
-      "precio": 14.39,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952137767?itmmeta=01MASDBN6EDFR8WKX8V4AXZKG7&hash=item4e73e99827:g:4ogAAeSw6h1rKA2W",
-      "imagen_url": "https://i.ebayimg.com/images/g/4ogAAeSw6h1rKA2W/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-adaptador-isy-idp-1015-compatibilidad-universal-15m-216-gbps-negro-1597437.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:06:40",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Termo - Jata HTER1001, 500ml, Libre de BPA, Cierre Hermético a Rosca, Frío / Cal",
-      "precio": 8.09,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952136704?itmmeta=01MASDBN6EWYBBA9X0461YQHXQ&hash=item4e73e99400:g:4GsAAeSwba5rKA1T",
-      "imagen_url": "https://i.ebayimg.com/images/g/4GsAAeSwba5rKA1T/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_termo-jata-hter1001-500ml-libre-de-bpa-cierre-hermetico-a-rosca-frio-caliente-doble-pared-inox-1622530.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:06:27",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Bebida de café - Nescafé Espresso concentrate Caramelo, Intenso de espresso sin",
       "precio": 4.76,
       "moneda": "EUR",
@@ -3384,19 +2747,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Grill - Moulinex Inicio Compact GI270D, 2 en 1, Grill & sandwichera, 2 raciones,",
-      "precio": 31.89,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952134216?itmmeta=01MASDBN6D4SPHNDY3388MVFHF&hash=item4e73e98a48:g:YtUAAeSwyoprKAzo",
-      "imagen_url": "https://i.ebayimg.com/images/g/YtUAAeSwyoprKAzo/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_grill-moulinex-inicio-compact-gi270d-2-en-1-grill-and-sandwichera-2-raciones-antiadherente-1000-w-bandeja-de-goteo-extraible-acero-inoxidable-1579579.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:05:59",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Adaptador - ISY IAD-1006, Compatibilidad Universal,  Plug & Play, 900 mAh, 1920x",
       "precio": 16.19,
       "moneda": "EUR",
@@ -3406,32 +2756,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_adaptador-isy-iad-1006-compatibilidad-universal-plug-and-play-900-mah-1920x108060hz30hz-negro-1597435.html",
       "fecha_visto_primera_vez": "2026-12-26 15:05:46",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable USB - Belkin CAB024, 1 m, Dispositivos provistos de puerto USB-C, USB-C a",
-      "precio": 11.69,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952132260?itmmeta=01MASDBN6D12QY9J4G34QE1YKR&hash=item4e73e982a4:g:x8EAAeSwSulrKAx9",
-      "imagen_url": "https://i.ebayimg.com/images/g/x8EAAeSwSulrKAx9/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-belkin-cab024-1-m-dispositivos-provistos-de-puerto-usb-c-usb-c-a-usb-c-60-w-trenzado-blanco-1663111.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:05:32",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Recambio para afeitadora - Braun 74S, Compatible con afeitadoras Series 7, Plata",
-      "precio": 24.39,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952129690?itmmeta=01MASDBN6D5ECJ03WKKEQX0GCB&hash=item4e73e9789a:g:X58AAeSwt3lrKAw7",
-      "imagen_url": "https://i.ebayimg.com/images/g/X58AAeSwt3lrKAw7/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_recambio-para-afeitadora-braun-74s-compatible-con-afeitadoras-series-7-plata-1602384.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:05:17",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -3501,19 +2825,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Pilas AA - ISY IBA 2001, 20 unidades, 1.5 v, Para fotos y videocámaras",
-      "precio": 5.39,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952137162?itmmeta=01MASDBJWTSB1F67ZXPMPZCK2V&hash=item4e73e995ca:g:3eIAAeSwgIRrKA1u",
-      "imagen_url": "https://i.ebayimg.com/images/g/3eIAAeSwgIRrKA1u/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pilas-aa-isy-iba-2001-20-unidades-1-5-v-para-fotos-y-videocámaras-1439287.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:03:12",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Pinzas de cocina - Jata AC35, Acero inoxidable/ Silicona, Resistente 240º C, Neg",
       "precio": 4.49,
       "moneda": "EUR",
@@ -3523,19 +2834,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pinzas-de-cocina-jata-ac35-acero-inoxidable-silicona-resistente-240o-c-negro-1532798.html",
       "fecha_visto_primera_vez": "2026-12-26 15:02:57",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable USB a USB C - CellularLine Power Cable, 15 W, USB, USB C, 120 cm, Blanco",
-      "precio": 7.19,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952136465?itmmeta=01MASDBJWTC22R3HKRBT6PQG8T&hash=item4e73e99311:g:WDYAAeSwGmprKA1F",
-      "imagen_url": "https://i.ebayimg.com/images/g/WDYAAeSwGmprKA1F/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-usb-cellular-line-usb-blanco-tipoa-c-1324918.html",
-      "fecha_visto_primera_vez": "2026-12-26 15:02:42",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -3696,32 +2994,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Sandwichera - Taurus Toast & C Ver. II GR1003P, 1000W,  Placas de aluminio, Tapa",
-      "precio": 27.81,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952133985?itmmeta=01MASDBJWSFACJBEYR6FD2R3A7&hash=item4e73e98961:g:3bkAAeSwJSdrKAzY",
-      "imagen_url": "https://i.ebayimg.com/images/g/3bkAAeSwJSdrKAzY/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_sandwichera-taurus-toast-and-c-ver-ii-gr1003p-1000w-placas-de-aluminio-tapa-basculante-libre-de-pfoa-granate-1619501.html",
-      "fecha_visto_primera_vez": "2026-12-26 14:59:40",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Teclado gaming - ISY IGK 3500-ES, Cable 1.7 m USB, Mini, Retroiluminación, Negro",
-      "precio": 28.79,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952106118?itmmeta=01MASDBJWR9FR8FVX92KFAMF79&hash=item4e73e91c86:g:U54AAeSwbvlrKAh6",
-      "imagen_url": "https://i.ebayimg.com/images/g/U54AAeSwbvlrKAh6/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_teclado-gaming-isy-igk-3500-es-cable-17-m-usb-mini-retroiluminacion-negro-1557633.html",
-      "fecha_visto_primera_vez": "2026-12-26 14:59:27",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Enchufe inteligente - ‎TP-Link Tapo P100 Mini, Wi-Fi, Bluetooth 4.2, Alexa, Goog",
       "precio": 8.09,
       "moneda": "EUR",
@@ -3852,19 +3124,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Mini horno - KOENIC KMO 45225, 2000 W, 45l, Temporizador, Negro",
-      "precio": 58.49,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952132732?itmmeta=01MASDBJWRKQ2DVF6ZJZTWRR9B&hash=item4e73e9847c:g:4SkAAeSwcLFrKAyY",
-      "imagen_url": "https://i.ebayimg.com/images/g/4SkAAeSwcLFrKAyY/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_mini-horno-koenic-kmo-38225-2000-w-38l-temporizador-negro-1591455.html",
-      "fecha_visto_primera_vez": "2026-12-26 14:56:54",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Repelente de mosquitos - KOENIC Ultrasonico, 150m², Frecuencia ultrasónica, Blan",
       "precio": 6.29,
       "moneda": "EUR",
@@ -3874,19 +3133,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_repelente-de-mosquitos-nk-ultrasonico-150m-frecuencia-ultrasonica-blanco-1553987.html",
       "fecha_visto_primera_vez": "2026-12-26 14:56:40",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Secador - BaByliss Air Wand, Alisador y Styler, De cabello mojado a peinado perf",
-      "precio": 71.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952107113?itmmeta=01MASDBJWQDP5EJ955DSFBWW5Q&hash=item4e73e92069:g:VE0AAeSwckprKAjH",
-      "imagen_url": "https://i.ebayimg.com/images/g/VE0AAeSwckprKAjH/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_secador-babyliss-air-wand-4-niveles-temperatura-3-velocidades-alisador-y-styler-azul-1572581.html",
-      "fecha_visto_primera_vez": "2026-12-26 14:56:26",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -3943,19 +3189,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Sistema de Filtro de Agua - BRITA ON TAP Pro, microfiltración de 5 etapas, panta",
-      "precio": 53.91,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952131530?itmmeta=01MASDBJWQD0Y4D6MANWVT2VHC&hash=item4e73e97fca:g:wR0AAeSw7x9rKAxf",
-      "imagen_url": "https://i.ebayimg.com/images/g/wR0AAeSw7x9rKAxf/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_sistema-de-filtración-filtro-on-tap-brita-on-tap-para-grifo-capacidad-de-600-l-blanco-1464848.html",
-      "fecha_visto_primera_vez": "2026-12-26 14:55:14",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Plancha Secador - Cecotec AirLisse 2in1 ForceDry Champagne, Motor Brushless, Fun",
       "precio": 53.91,
       "moneda": "EUR",
@@ -3978,19 +3211,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_philips-all-in-one-s7000-mg795115-recortador-17-en-1-cara-pelo-y-cuerpo-precision-02-mm-beardsense-autoafilable-120-min-uso-secomojado-1617712.html",
       "fecha_visto_primera_vez": "2026-12-26 14:54:47",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Nintendo Switch 2  Little Nightmares III (Game Key Card)",
-      "precio": 35.09,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952108145?itmmeta=01MASDBGE9Q3J3C0BZ8FMZ6ZMF&hash=item4e73e92471:g:UhcAAeSwhO1rKAkG",
-      "imagen_url": "https://i.ebayimg.com/images/g/UhcAAeSwhO1rKAkG/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-little-nightmares-iii-1602761.html",
-      "fecha_visto_primera_vez": "2026-12-26 14:54:34",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -4030,19 +3250,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_set-de-cuchillos-tefal-colorfood-k2733s04-3-piezas-acero-inoxidable-negro-1579542.html",
       "fecha_visto_primera_vez": "2026-12-26 14:53:51",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Pilas - Duracell Plus D, 2 Unidades, 1.5 V LR20/ MN1300, Tipo C",
-      "precio": 4.5,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952102165?itmmeta=01MASDBDZZYQQXTX5M36BHMVYM&hash=item4e73e90d15:g:R5AAAeSwoZVrKAfU",
-      "imagen_url": "https://i.ebayimg.com/images/g/R5AAAeSwoZVrKAfU/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_duracell-d-lr-20-plus-power-al-2kp-1508544.html",
-      "fecha_visto_primera_vez": "2026-12-26 14:53:38",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -4541,19 +3748,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Nintendo Switch 2 Metal Gear Solid: Master Collection Volume 2 (Game Key Card)",
-      "precio": 44.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952129169?itmmeta=01MARCCCRNNPND8JG0RRPT1C84&hash=item4e73e97691:g:vXsAAeSw4NtrKAwe",
-      "imagen_url": "https://i.ebayimg.com/images/g/vXsAAeSw4NtrKAwe/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_nintendo-switch-2-metal-gear-solid-master-collection-volume-2-game-key-card-1621007.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:42:23",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Pilas AA - Panasonic Everyday Power, Batería alcalina, 6+4 unidades",
       "precio": 5.59,
       "moneda": "EUR",
@@ -4749,19 +3943,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Hervidor de agua - ok. OWK 103 W, Potencia de 2200W, Capacidad de 1,7L, Indicado",
-      "precio": 10.79,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952112247?itmmeta=01MARCCCRJPNBEW22RMVN6KCNC&hash=item4e73e93477:g:xEAAAeSwG6VrKAlo",
-      "imagen_url": "https://i.ebayimg.com/images/g/xEAAAeSwG6VrKAlo/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_hervidor-de-agua-ok-owk-103-w-potencia-de-2200w-capacidad-de-1-7l-indicador-de-nivel-de-agua-1264085.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:38:28",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Recambio para cepillo dental - Philips Sonicare HX6034/90, For Kids, Pack 4, Dis",
       "precio": 10.12,
       "moneda": "EUR",
@@ -4814,19 +3995,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Pilas AAA - Duracell Plus Power Boost LR03 , Pack de 18, 1.5V",
-      "precio": 14.39,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952111638?itmmeta=01MARCCCRH1QV7FZRZ2Q02K4NF&hash=item4e73e93216:g:w5EAAeSw0vlrKAla",
-      "imagen_url": "https://i.ebayimg.com/images/g/w5EAAeSw0vlrKAla/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_pilas-duracell-lr03-aaa-pack-de-18-1600347.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:36:33",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Ventilador de sobremesa - NK HO350132, 2 Velocidades, 3.5W, 3 Aspas, Negro",
       "precio": 14.39,
       "moneda": "EUR",
@@ -4836,19 +4004,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ventilador-de-sobremesa-nk-ho350132-2-velocidades-35w-3-aspas-negro-1627998.html",
       "fecha_visto_primera_vez": "2026-12-26 05:36:18",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Afeitadora corporal - Gillette Labs i3 Body + Intimate, Recortadora corporal par",
-      "precio": 24.39,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952107941?itmmeta=01MARCCCRGMDAYJ925KE5K2MC1&hash=item4e73e923a5:g:TzAAAeSw879rKAj8",
-      "imagen_url": "https://i.ebayimg.com/images/g/TzAAAeSw879rKAj8/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_afeitadora-corporal-gillette-labs-i3-body-intimate-recortadora-corporal-para-hombres-tecnologia-skinfirst-wetanddry-2-peines-1668621.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:36:03",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -4931,32 +4086,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Adaptador - ISY IAD-1038, Universal, micro USB - USB-A 2.0, Hasta 480 Mbps, Negr",
-      "precio": 4.24,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952099331?itmmeta=01MARCCCREWDE46HY000J4BW8P&hash=item4e73e90203:g:OFIAAeSw9d9rKAdf",
-      "imagen_url": "https://i.ebayimg.com/images/g/OFIAAeSw9d9rKAdf/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_adaptador-isy-iad-1038-universal-micro-usb-usb-a-20-hasta-480-mbps-negro-1605846.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:34:20",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Funda tablet - Targus Click-In, Para iPad 10,9'' (10ª Gen), Con soporte, Negro",
-      "precio": 22.49,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952109059?itmmeta=01MARCCADYB56AY3XS5G28RWNJ&hash=item4e73e92803:g:v1gAAeSwZzxrKAkh",
-      "imagen_url": "https://i.ebayimg.com/images/g/v1gAAeSwZzxrKAkh/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_funda-tablet-targus-click-in-para-ipad-109-10a-gen-con-soporte-negro-1543974.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:34:04",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Café en grano - Café de Finca Brasil Santa Cecilia, IPR 100 – Red Catuai, Crema",
       "precio": 10.79,
       "moneda": "EUR",
@@ -4966,45 +4095,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafe-en-grano-cafe-de-finca-brasil-santa-cecilia-ipr-100-red-catuai-crema-avellana-intensidad-alta-apto-para-cafeteras-superautomaticas-250-g-1578875.html",
       "fecha_visto_primera_vez": "2026-12-26 05:33:49",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cartucho de tinta - HP 301 XL, color negro, alto rendimiento",
-      "precio": 55.79,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952108650?itmmeta=01MARCCADYQ387XQ9MJD2JPPN4&hash=item4e73e9266a:g:LSAAAeSwoa1rKAkW",
-      "imagen_url": "https://i.ebayimg.com/images/g/LSAAAeSwoa1rKAkW/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cartucho-de-impresion-hewlett-packard-301-xl-color-negro-alto-rendimiento-1234802.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:33:34",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Sacacorchos - Ufesa EasyOpen, Eléctrico, Decantador Antigoteo, Luz LED, Negro",
-      "precio": 17.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952108379?itmmeta=01MARCCADX3MV3GYT7SPGWD3F5&hash=item4e73e9255b:g:yH4AAeSwgVZrKAkO",
-      "imagen_url": "https://i.ebayimg.com/images/g/yH4AAeSwgVZrKAkO/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_sacacorchos-ufesa-easyopen-electrico-decantador-antigoteo-luz-led-negro-1565772.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:33:20",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Café en grano - Lavazza Espresso Café en grano con sabor espresso de 1 kg",
-      "precio": 26.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952108030?itmmeta=01MARCCADXSE5PBRJF48BSMQJB&hash=item4e73e923fe:g:vYIAAeSwrW9rKAkD",
-      "imagen_url": "https://i.ebayimg.com/images/g/vYIAAeSwrW9rKAkD/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cafe-en-grano-lavazza-espresso-cafe-en-grano-con-sabor-espresso-de-1-kg-1540968.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:33:05",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -5113,19 +4203,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Recambio para cepillo dental - Oral-B iO Gentle Care, Pack de 3 unidades, Para e",
-      "precio": 25.19,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952107325?itmmeta=01MARCCADVYRY6ZFFVFWEGY39Z&hash=item4e73e9213d:g:vvUAAeSwUZ9rKAjZ",
-      "imagen_url": "https://i.ebayimg.com/images/g/vvUAAeSwUZ9rKAjZ/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_recambio-para-cepillo-dental-oral-b-io-gentle-care-pack-de-3-unidades-para-encias-sensibles-negro-1595297.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:30:53",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Centro de planchado - Braun CareStyle 5 IS5245BL, 2400 W, Golpe de vapor 480 g/m",
       "precio": 143.1,
       "moneda": "EUR",
@@ -5135,19 +4212,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_centro-de-planchado-braun-carestyle-5-is-5245-bl-2400-w-480-gmin-7-bar-suela-de-eloxal-azul-1577460.html",
       "fecha_visto_primera_vez": "2026-12-26 05:30:38",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Tarjeta de red - TP-Link ARCHER TX50E, AX3000, Wi-Fi 6, Bluetooth 5.0 PCle, Negr",
-      "precio": 35.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952107050?itmmeta=01MARCCADV7GSYBGQEXFT62R9G&hash=item4e73e9202a:g:Ti0AAeSwDaBrKAjB",
-      "imagen_url": "https://i.ebayimg.com/images/g/Ti0AAeSwDaBrKAjB/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_adaptador-wi-fi-usb-tp-link-archer-tx50e-ax3000-wi-fi-6-bluetooth-5-0-pcle-negro-1501416.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:30:24",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -5178,19 +4242,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Centro de planchado - Philips PerfectCare Serie 6000 PSG6066/20, 2400 W, 8 Bar,",
-      "precio": 224.1,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952106948?itmmeta=01MARCCADTTJSR3VJ49FRTVGH8&hash=item4e73e91fc4:g:1OcAAeSwLJ1rKAi4",
-      "imagen_url": "https://i.ebayimg.com/images/g/1OcAAeSwLJ1rKAi4/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_plancha-de-vapor-philips-perfectcare-serie-psg606620-2400w-130-gmin-12l-optimaltemp-hierro-gris-1530517.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:29:40",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Auriculares conducción ósea - Shokz OpenRun Pro 2 Standard, Banda para el cuello",
       "precio": 134.1,
       "moneda": "EUR",
@@ -5200,32 +4251,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_auriculares-conduccion-osea-shokz-openrun-pro-2-standard-banda-para-el-cuello-bluetooth-12h-autonomia-dualpitch-ip55-negro-1583415.html",
       "fecha_visto_primera_vez": "2026-12-26 05:29:25",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable audio - ISY IAU-1016, Jack 3.5 mm, 5 m, Negro",
-      "precio": 14.39,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952106631?itmmeta=01MARCCADT5MVYKKT4JPTKPD57&hash=item4e73e91e87:g:yZ0AAeSwJtlrKAic",
-      "imagen_url": "https://i.ebayimg.com/images/g/yZ0AAeSwJtlrKAic/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-audio-isy-iau-1016-jack-35-mm-5-m-negro-1597913.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:29:10",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Cable de red - ISY IPC-1015, Cat-8, 5m, RJ-45 a RJ-45, 40 Gbps, Negro",
-      "precio": 17.09,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952106334?itmmeta=01MARCCADTB87RG0B206W6MTYK&hash=item4e73e91d5e:g:y0YAAeSw8i9rKAiM",
-      "imagen_url": "https://i.ebayimg.com/images/g/y0YAAeSw8i9rKAiM/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_cable-de-red-isy-ipc-1015-cat-8-5m-rj-45-a-rj-45-40-gbps-negro-1606477.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:28:55",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -5291,19 +4316,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_accesorio-afeitadora-philips-sh7150-3-cabezales-para-afeitadoras-shaver-series-7000-5000-plata-1513330.html",
       "fecha_visto_primera_vez": "2026-12-26 05:27:41",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Juego de cuchillos - Tefal Precision, Set de 3 cuchillos, Chef 20 cm, Multiusos",
-      "precio": 52.19,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952105886?itmmeta=01MARCCADS5G5V2D0J08AK9W58&hash=item4e73e91b9e:g:xG0AAeSwvhFrKAhm",
-      "imagen_url": "https://i.ebayimg.com/images/g/xG0AAeSwvhFrKAhm/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_juego-de-cuchillos-tefal-precision-set-de-3-cuchillos-chef-20-cm-multiusos-12-cm-pelador-9-cm-afilado-excepcional-acero-inoxidable-1630641.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:27:26",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -5785,19 +4797,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_datafono-sumup-solo-impresora-tarjeta-165083679.html",
       "fecha_visto_primera_vez": "2026-12-26 05:17:17",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Barra de sonido - Samsung HW-Q990H/XC, Bluetooth, Inalámbrico, 756 W, Samsung",
-      "precio": 679.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336952052765?itmmeta=01MARCC84N6654JSC54F136JFC&hash=item4e73e84c1d:g:GacAAeSwwalrJ~6J",
-      "imagen_url": "https://i.ebayimg.com/images/g/GacAAeSwwalrJ~6J/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_barra-de-sonido-samsung-hw-q990hxc-bluetooth-subwoofer-inalambrico-756-w-samsung-smartthings-negro-titanio-177418550.html",
-      "fecha_visto_primera_vez": "2026-12-26 05:17:02",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -9364,19 +8363,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Ventilador de techo con luz - Cecotec EnergySilence Aero 560, 60 W, 3 Aspas, 3 V",
-      "precio": 79.19,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/318843066827?itmmeta=01M9MBWCD39504W78ZJH24T9CE&hash=item4a3c8719cb:g:k4QAAeSwy-xqn~GO",
-      "imagen_url": "https://i.ebayimg.com/images/g/k4QAAeSwy-xqn~GO/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ventilador-de-techo-cecotec-energysilence-aero-560-60-w-3-aspas-3-velocidades-cool-heat-system-gris-1501607.html",
-      "fecha_visto_primera_vez": "2026-12-12 05:39:37",
-      "seller_id": "mediamarktbahiadecadiz",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Recambio para afeitadora - Braun 96M, Compatible con afeitadoras Series 9 PRO+,",
       "precio": 41.31,
       "moneda": "EUR",
@@ -9845,19 +8831,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Altavoz inalámbrico - Vieta Pro Star, 40 W, Bluetooth 5.3,IPX 7, Radio FM, Negro",
-      "precio": 38.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336920987733?itmmeta=01M95Q3DRVYERBSK07RF44JNJT&hash=item4e720e4855:g:VsoAAeSw-bFrCu~L",
-      "imagen_url": "https://i.ebayimg.com/images/g/VsoAAeSw-bFrCu~L/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_altavoz-inalambrico-vieta-pro-mini-thunder-2-100-w-bluetooth-15h-autonomia-ipx6-negro-1592228.html",
-      "fecha_visto_primera_vez": "2026-12-06 13:06:44",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Altavoz inalámbrico - LG XBOOM Go PN1, Hasta 5 h, 3 W, Bluetooth, USB-C, Azul",
       "precio": 19.0,
       "moneda": "EUR",
@@ -9910,19 +8883,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "PS5 BALL x PIT",
-      "precio": 21.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336919869650?itmmeta=01M95Q3DRSRTGD6XX2YMF8PCVJ&hash=item4e71fd38d2:g:D0EAAeSwiZ9rCbd~",
-      "imagen_url": "https://i.ebayimg.com/images/g/D0EAAeSwiZ9rCbd~/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-ball-x-pit-1620872.html",
-      "fecha_visto_primera_vez": "2026-12-06 13:04:20",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "PS5 I hate this place Elena's Edition",
       "precio": 25.99,
       "moneda": "EUR",
@@ -9956,34 +8916,8 @@
       "imagen_url": "https://i.ebayimg.com/images/g/4GQAAeSwHwlrCbYn/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-marvels-spiderman-2-1555834.html",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_juego-ps5-spider-man-2-accion-172916630.html",
       "fecha_visto_primera_vez": "2026-12-06 13:03:33",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "PS5 EA Sports FC™ 26",
-      "precio": 22.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336919832227?itmmeta=01M95Q3DRRT2BR6CHGJH1TG1S0&hash=item4e71fca6a3:g:6jgAAeSwFVVrCa2t",
-      "imagen_url": "https://i.ebayimg.com/images/g/6jgAAeSwFVVrCa2t/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-fc26-1603606.html",
-      "fecha_visto_primera_vez": "2026-12-06 13:03:17",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "PS5 NBA 2K26",
-      "precio": 11.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336919829040?itmmeta=01M95Q3DRRMB3BBQ8S9448TG87&hash=item4e71fc9a30:g:fk0AAeSwkKtrCazf",
-      "imagen_url": "https://i.ebayimg.com/images/g/fk0AAeSwkKtrCazf/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_ps5-nba-2k26-1603782.html",
-      "fecha_visto_primera_vez": "2026-12-06 13:03:00",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
     },
@@ -9995,7 +8929,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/SxcAAeSwHtNrCYnK/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-placa-induccion-balay-3eb965lr-3-zonas-zona-gigante-28-cm-control-tactil-negro-1588377.html",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-encimera-balay-3eb939lq-induccion-electrica-1-zona-negro-1552907.html",
       "fecha_visto_primera_vez": "2026-12-06 13:02:45",
       "seller_id": "mediamarktcalafell",
       "nombre_mostrado": null
@@ -19673,19 +18607,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "EXPOSICION Freidora de aire – Philips Airfryer NA231/00, Con ventana, 6.2 L",
-      "precio": 79.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/800900997267?itmmeta=01M73PR93X9G46W5K85JM2EQ09&hash=itemba796b6093:g:7wgAAeSwMHtq83E5",
-      "imagen_url": "https://i.ebayimg.com/images/g/7wgAAeSwMHtq83E5/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_freidora-de-aire-philips-na23100-170000-w-62-l-negro-plata-142487690.html",
-      "fecha_visto_primera_vez": "2026-11-10 21:45:24",
-      "seller_id": "mediamarktbadajoz",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Secador -  Rowenta x Karl Lagerfeld CV887LF0 K/Pro Stylist, 2200 W, Motor",
       "precio": 69.0,
       "moneda": "EUR",
@@ -21493,19 +20414,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Auriculares gaming - Corsair HS35 v2  Micrófono omnidireccional, Carbón",
-      "precio": 19.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/336853875706?itmmeta=01M5YVH0GAQZ0PZ8JTCC0T45HS&hash=item4e6e0e3bfa:g:TM0AAeSwHJRq10w4",
-      "imagen_url": "https://i.ebayimg.com/images/g/TM0AAeSwHJRq10w4/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": null,
-      "fecha_visto_primera_vez": "2026-10-27 14:16:48",
-      "seller_id": "mediamarktcalafell",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Auriculares gaming - Logitech G G522, RGB, Personalizable, Lightspeed",
       "precio": 109.0,
       "moneda": "EUR",
@@ -23257,19 +22165,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_tostadora-moulinex-subito-lt3408-850w-2-ranuras-7-niveles-de-tostado-descongelar-1365711.html",
       "fecha_visto_primera_vez": "2026-10-01 21:05:45",
-      "seller_id": "mediamarktalmeria",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Auriculares True Wireless - Vieta Pro Zen, 34 h Autonomía, Bluetooth, IPX4,",
-      "precio": 40.0,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/178545468782?itmmeta=01M3WM01DQVCG56786PR4QG5X0&hash=item299223a56e:g:~jgAAeSwwqpqvn5w",
-      "imagen_url": "https://i.ebayimg.com/images/g/~jgAAeSwwqpqvn5w/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-auriculares-true-wireless-vieta-pro-zen-34-h-autonomia-bluetooth-ipx4-control-tactil-cancelacion-de-ruido-1610817.html",
-      "fecha_visto_primera_vez": "2026-10-01 21:04:27",
       "seller_id": "mediamarktalmeria",
       "nombre_mostrado": null
     },
@@ -28266,19 +27161,6 @@
       "nombre_mostrado": null
     },
     {
-      "titulo": "Memoria USB 256GB - SanDisk Ultra Luxe Type-C, USB 3.2, Hasta 400 MB/s, Compatib",
-      "precio": 39.19,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/318843077697?itmmeta=01M2BDD3VAHNCZ256FJDY3A7YT&hash=item4a3c874441:g:giEAAeSwpZdqn~G1",
-      "imagen_url": "https://i.ebayimg.com/images/g/giEAAeSwpZdqn~G1/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_memoria-usb-256gb-sandisk-ultra-luxe-type-c-usb-32-hasta-400-mbs-compatible-smartphones-metalico-plata-1572569.html",
-      "fecha_visto_primera_vez": "2026-09-12 18:19:23",
-      "seller_id": "mediamarktbahiadecadiz",
-      "nombre_mostrado": null
-    },
-    {
       "titulo": "Impresora multifunción tinta - HP DeskJet 4222e, Serie 4220, Wi-Fi",
       "precio": 44.0,
       "moneda": "EUR",
@@ -28535,32 +27417,6 @@
       "precio_mediamarkt": null,
       "mediamarkt_url": "https://www.mediamarkt.es/es/product/_centro-de-planchado-rowenta-eco-steam-pro-dg9621-2800-w-78-bar-140-gmin-golpe-vapor-500-gmin-13-l-suela-microsteam-400-hd-3d-laser-verde-1563702.html",
       "fecha_visto_primera_vez": "2026-09-08 12:30:48",
-      "seller_id": "mediamarktbahiadecadiz",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Apple Funda de Silicona con MagSafe para el iPhone 15, Negro",
-      "precio": 37.99,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/318843077942?itmmeta=01M20FF7N0BPY19Z89SCG8EX9C&hash=item4a3c874536:g:poYAAeSwFdZqn~H7",
-      "imagen_url": "https://i.ebayimg.com/images/g/poYAAeSwFdZqn~H7/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-funda-de-silicona-con-magsafe-para-el-iphone-15-negro-1586695.html",
-      "fecha_visto_primera_vez": "2026-09-08 12:30:32",
-      "seller_id": "mediamarktbahiadecadiz",
-      "nombre_mostrado": null
-    },
-    {
-      "titulo": "Apple Funda de silicona con MagSafe, Para iPhone 17, Compatible con correa Cross",
-      "precio": 42.48,
-      "moneda": "EUR",
-      "url": "https://www.ebay.es/itm/318843077037?itmmeta=01M20FF7N0WGC0D2BGHEEYEP0N&hash=item4a3c8741ad:g:oSkAAeSw0JZqn~HK",
-      "imagen_url": "https://i.ebayimg.com/images/g/oSkAAeSw0JZqn~HK/s-l300.webp",
-      "ean": null,
-      "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_apple-funda-de-silicona-con-magsafe-para-iphone-17-pro-max-compatible-con-correa-crossbody-medianoche-1606211.html",
-      "fecha_visto_primera_vez": "2026-09-08 12:29:43",
       "seller_id": "mediamarktbahiadecadiz",
       "nombre_mostrado": null
     },
@@ -29755,7 +28611,7 @@
       "imagen_url": "https://i.ebayimg.com/images/g/YBsAAeSw47Fpyofd/s-l300.webp",
       "ean": null,
       "precio_mediamarkt": null,
-      "mediamarkt_url": "https://www.mediamarkt.es/es/search.html?query=REACONDICIONADO+Seminuevo+Muy+bueno+Purificador+de+aire+-+Cecotec+Totalpure+2500",
+      "mediamarkt_url": "https://www.mediamarkt.es/es/product/_reacondicionado-purificador-de-aire-cecotec-totalpure-2500-connected-20-w-wifi-4-velovidades-blanco-1535002.html",
       "fecha_visto_primera_vez": "2026-09-02 04:16:59",
       "seller_id": "mediamarktburgos",
       "nombre_mostrado": null
@@ -54408,38 +53264,6 @@
       ]
     },
     {
-      "clave": "apple funda de silicona con magsafe para el iphone 15, negro",
-      "criterio": "titulo",
-      "titulo": "Apple Funda de Silicona con MagSafe para el iPhone 15, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/ev0AAeSw8nxq6ycM/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktvelezmalaga",
-          "precio": 25.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/398148979190?itmmeta=01M8S2EWM70JN1SEP75MN1FR5F&hash=item5cb38749f6:g:ev0AAeSw8nxq6ycM"
-        },
-        {
-          "tienda": "mediamarktmassalfassar",
-          "precio": 35.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/397884617375?itmmeta=01M0K1T0C214R3JFBWR27XGVS5&hash=item5ca3c5729f:g:zX0AAeSwATdp717j"
-        },
-        {
-          "tienda": "mediamarktbahiadecadiz",
-          "precio": 37.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318843077942?itmmeta=01M20FF7N0BPY19Z89SCG8EX9C&hash=item4a3c874536:g:poYAAeSwFdZqn~H7"
-        },
-        {
-          "tienda": "mediamarktlorca",
-          "precio": 47.2,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318890877258?itmmeta=01M7Z0YSRHPX2KVC2P7VDWDND8&hash=item4a3f60a14a:g:HX8AAeSw97tqrozc"
-        }
-      ]
-    },
-    {
       "clave": "nintendo switch dora: rescate en el bosque tropical",
       "criterio": "titulo",
       "titulo": "Nintendo Switch Dora: Rescate en el Bosque Tropical",
@@ -54656,32 +53480,6 @@
           "precio": 16.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/336952104641?itmmeta=01MARCCADRBG0BW4JGD1B2EBBR&hash=item4e73e916c1:g:uhkAAeSwkZxrKAgo"
-        }
-      ]
-    },
-    {
-      "clave": "teclado gaming - isy igk 3500-es, cable 1.7 m usb, mini, retroiluminación, negro",
-      "criterio": "titulo",
-      "titulo": "Teclado gaming - ISY IGK 3500-ES, Cable 1.7 m USB, Mini, Retroiluminación, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/-fMAAeSwlslqXdYB/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalfafar",
-          "precio": 24.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/298502240626?itmmeta=01M08T49KMYNR5BH7QRY1VFC0D&hash=item45801eb972:g:5zEAAeSwlOZqVRsS"
-        },
-        {
-          "tienda": "mediamarktbahiadecadiz",
-          "precio": 27.19,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318843081717?itmmeta=01M20FF7N1DBQH1123EH8C0ATC&hash=item4a3c8753f5:g:kMwAAeSw0EJqn~No"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 28.79,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952106118?itmmeta=01MASDBJWR9FR8FVX92KFAMF79&hash=item4e73e91c86:g:U54AAeSwbvlrKAh6"
         }
       ]
     },
@@ -55072,32 +53870,6 @@
           "precio": 74.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/146573579772?itmmeta=01M08T62HVW5NNT6B2PD2CS8JN&hash=item22207755fc:g:QpwAAeSwVu9qT4H3"
-        }
-      ]
-    },
-    {
-      "clave": "auriculares true wireless - vieta pro zen, 34 h autonomía, bluetooth, ipx4,",
-      "criterio": "titulo",
-      "titulo": "Auriculares True Wireless - Vieta Pro Zen, 34 h Autonomía, Bluetooth, IPX4,",
-      "imagen_url": "https://i.ebayimg.com/images/g/~jgAAeSwwqpqvn5w/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalmeria",
-          "precio": 40.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/178545468782?itmmeta=01M3WM01DQVCG56786PR4QG5X0&hash=item299223a56e:g:~jgAAeSwwqpqvn5w"
-        },
-        {
-          "tienda": "mediamarktburgos",
-          "precio": 44.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/398145268366?itmmeta=01M201KPZBN1CCSH207SP3HWKJ&hash=item5cb34eaa8e:g:DvgAAeSwmbxqS24f"
-        },
-        {
-          "tienda": "mediamarktalicante",
-          "precio": 54.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/146569888195?itmmeta=01M08T67XP68PN6J2K3QSR12C8&hash=item22203f01c3:g:CAsAAeSwo4NqT4XV"
         }
       ]
     },
@@ -55596,28 +54368,28 @@
       ]
     },
     {
-      "clave": "recambio para afeitadora - braun 74s, compatible con afeitadoras series 7, plata",
+      "clave": "apple funda de silicona con magsafe para el iphone 15, negro",
       "criterio": "titulo",
-      "titulo": "Recambio para afeitadora - Braun 74S, Compatible con afeitadoras Series 7, Plata",
-      "imagen_url": "https://i.ebayimg.com/images/g/X58AAeSwt3lrKAw7/s-l300.webp",
+      "titulo": "Apple Funda de Silicona con MagSafe para el iPhone 15, Negro",
+      "imagen_url": "https://i.ebayimg.com/images/g/ev0AAeSw8nxq6ycM/s-l300.webp",
       "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 24.39,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952129690?itmmeta=01MASDBN6D5ECJ03WKKEQX0GCB&hash=item4e73e9789a:g:X58AAeSwt3lrKAw7"
-        },
         {
           "tienda": "mediamarktvelezmalaga",
           "precio": 25.0,
           "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/920016862876?itmmeta=01M8S2EWM6NXBDYE25EYHNY61H&hash=itemd635473e9c:g:aBQAAeSwtIlqxhJr"
+          "url": "https://www.ebay.es/itm/398148979190?itmmeta=01M8S2EWM70JN1SEP75MN1FR5F&hash=item5cb38749f6:g:ev0AAeSw8nxq6ycM"
         },
         {
-          "tienda": "mediamarktvigomeixoeiro",
-          "precio": 30.9,
+          "tienda": "mediamarktmassalfassar",
+          "precio": 35.99,
           "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/147366666329?itmmeta=01M0AXFA0DYT4C7SX7SA6Y1XZK&hash=item224fbce059:g:hwkAAeSwObdqWP9J"
+          "url": "https://www.ebay.es/itm/397884617375?itmmeta=01M0K1T0C214R3JFBWR27XGVS5&hash=item5ca3c5729f:g:zX0AAeSwATdp717j"
+        },
+        {
+          "tienda": "mediamarktlorca",
+          "precio": 47.2,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/318890877258?itmmeta=01M7Z0YSRHPX2KVC2P7VDWDND8&hash=item4a3f60a14a:g:HX8AAeSw97tqrozc"
         }
       ]
     },
@@ -55644,32 +54416,6 @@
           "precio": 24.29,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/336952142070?itmmeta=01MASDBQM3E5AK34FZZH5WGR7T&hash=item4e73e9a8f6:g:waoAAeSwZ5JrKA6R"
-        }
-      ]
-    },
-    {
-      "clave": "funda tablet - targus click-in, para ipad 10,9'' (10ª gen), con soporte, negro",
-      "criterio": "titulo",
-      "titulo": "Funda tablet - Targus Click-In, Para iPad 10,9'' (10ª Gen), Con soporte, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/~TEAAeSwZbpq6wYa/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktlloret",
-          "precio": 19.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/820314305265?itmmeta=01M7GG0ES64QDKX38NPJF3BD2X&hash=itembefe8af2f1:g:~TEAAeSwZbpq6wYa"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 22.49,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952109059?itmmeta=01MARCCADYB56AY3XS5G28RWNJ&hash=item4e73e92803:g:v1gAAeSwZzxrKAkh"
-        },
-        {
-          "tienda": "mediamarktsevillaairesur",
-          "precio": 26.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336423739212?itmmeta=01M169GBWCD0QCAG3YK5C02PV4&hash=item4e546adf4c:g:fQgAAeSwtuBphePK"
         }
       ]
     },
@@ -56108,6 +54854,26 @@
       ]
     },
     {
+      "clave": "teclado gaming - isy igk 3500-es, cable 1.7 m usb, mini, retroiluminación, negro",
+      "criterio": "titulo",
+      "titulo": "Teclado gaming - ISY IGK 3500-ES, Cable 1.7 m USB, Mini, Retroiluminación, Negro",
+      "imagen_url": "https://i.ebayimg.com/images/g/-fMAAeSwlslqXdYB/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktalfafar",
+          "precio": 24.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/298502240626?itmmeta=01M08T49KMYNR5BH7QRY1VFC0D&hash=item45801eb972:g:5zEAAeSwlOZqVRsS"
+        },
+        {
+          "tienda": "mediamarktbahiadecadiz",
+          "precio": 27.19,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/318843081717?itmmeta=01M20FF7N1DBQH1123EH8C0ATC&hash=item4a3c8753f5:g:kMwAAeSw0EJqn~No"
+        }
+      ]
+    },
+    {
       "clave": "micrófono - trust 21674, para pc, alámbrico, negro",
       "criterio": "titulo",
       "titulo": "Micrófono - Trust 21674, Para PC, Alámbrico, Negro",
@@ -56344,26 +55110,6 @@
           "precio": 8.9,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/298153686026?itmmeta=01M08T4FBWSG8B7SYVYJV8511Z&hash=item456b58340a:g:BxIAAeSw3nlqSoJa"
-        }
-      ]
-    },
-    {
-      "clave": "cápsulas monodosis - oquendo cappuccino clásico, 12 cápsulas, con sabor a chocol",
-      "criterio": "titulo",
-      "titulo": "Cápsulas monodosis - Oquendo Cappuccino Clásico, 12 Cápsulas, Con sabor a chocol",
-      "imagen_url": "https://i.ebayimg.com/images/g/BzwAAeSwTnJqSoF0/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalfafar",
-          "precio": 3.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/298314572383?itmmeta=01M08T4FBXYY7RB5M97SYGCJ6S&hash=item4574ef225f:g:jnsAAeSwA6hqSoIq"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 3.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952104810?itmmeta=01MASDBN6FRAR63GSN7AYVJ5S0&hash=item4e73e9176a:g:yf0AAeSw8i9rKAg2"
         }
       ]
     },
@@ -56784,6 +55530,26 @@
           "precio": 7.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/146923310884?itmmeta=01M0AXFA0EKD679MYQNGMXVEV6&hash=item22354fcf24:g:K0cAAeSwiwto~2sd"
+        }
+      ]
+    },
+    {
+      "clave": "auriculares true wireless - vieta pro zen, 34 h autonomía, bluetooth, ipx4,",
+      "criterio": "titulo",
+      "titulo": "Auriculares True Wireless - Vieta Pro Zen, 34 h Autonomía, Bluetooth, IPX4,",
+      "imagen_url": "https://i.ebayimg.com/images/g/DvgAAeSwmbxqS24f/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktburgos",
+          "precio": 44.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/398145268366?itmmeta=01M201KPZBN1CCSH207SP3HWKJ&hash=item5cb34eaa8e:g:DvgAAeSwmbxqS24f"
+        },
+        {
+          "tienda": "mediamarktalicante",
+          "precio": 54.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/146569888195?itmmeta=01M08T67XP68PN6J2K3QSR12C8&hash=item22203f01c3:g:CAsAAeSwo4NqT4XV"
         }
       ]
     },
@@ -57908,26 +56674,6 @@
       ]
     },
     {
-      "clave": "hervidor de agua - ok. owk 103 w, potencia de 2200w, capacidad de 1,7l, indicado",
-      "criterio": "titulo",
-      "titulo": "Hervidor de agua - ok. OWK 103 W, Potencia de 2200W, Capacidad de 1,7L, Indicado",
-      "imagen_url": "https://i.ebayimg.com/images/g/xEAAAeSwG6VrKAlo/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcastellon",
-          "precio": 8.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/188661032146?itmmeta=01M0A7HW0ZFCGC2MGZZ8YC3A3S&hash=item2bed12e4d2:g:ysUAAeSwfE5qW7oa"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 10.79,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952112247?itmmeta=01MARCCCRJPNBEW22RMVN6KCNC&hash=item4e73e93477:g:xEAAAeSwG6VrKAlo"
-        }
-      ]
-    },
-    {
       "clave": "ps4 lego dc super villanos",
       "criterio": "titulo",
       "titulo": "PS4 Lego DC Super Villanos",
@@ -58064,26 +56810,6 @@
           "precio": 8.99,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/396361000504?itmmeta=01M350W7QKBPAG2TQMQP0JBX35&hash=item5c48f4e638:g:b2IAAeSwWTFn4pRI"
-        }
-      ]
-    },
-    {
-      "clave": "repelente de mosquitos - nk pulseras cintronela, pack 4, hasta 250 h, aceite de",
-      "criterio": "titulo",
-      "titulo": "Repelente de mosquitos - NK Pulseras Cintronela, Pack 4, Hasta 250 h, Aceite de",
-      "imagen_url": "https://i.ebayimg.com/images/g/67YAAeSwXiNqZ1GC/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktgandia",
-          "precio": 1.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/396660872364?itmmeta=01M0A7NVMNV5WXRHXCAZ3J746C&hash=item5c5ad494ac:g:67YAAeSwXiNqZ1GC"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 3.59,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952109789?itmmeta=01MASDBQKV68DRF5JP2CZNRN79&hash=item4e73e92add:g:ys0AAeSw45JrKAkt"
         }
       ]
     },
@@ -58364,6 +57090,26 @@
           "precio": 89.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/307045972662?itmmeta=01M0AXEYZCWNMY2KYVFVGWEXVZ&hash=item477d5dbab6:g:aLUAAeSwtv9qS-9k"
+        }
+      ]
+    },
+    {
+      "clave": "recambio para afeitadora - braun 74s, compatible con afeitadoras series 7, plata",
+      "criterio": "titulo",
+      "titulo": "Recambio para afeitadora - Braun 74S, Compatible con afeitadoras Series 7, Plata",
+      "imagen_url": "https://i.ebayimg.com/images/g/aBQAAeSwtIlqxhJr/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktvelezmalaga",
+          "precio": 25.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/920016862876?itmmeta=01M8S2EWM6NXBDYE25EYHNY61H&hash=itemd635473e9c:g:aBQAAeSwtIlqxhJr"
+        },
+        {
+          "tienda": "mediamarktvigomeixoeiro",
+          "precio": 30.9,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/147366666329?itmmeta=01M0AXFA0DYT4C7SX7SA6Y1XZK&hash=item224fbce059:g:hwkAAeSwObdqWP9J"
         }
       ]
     },
@@ -58748,6 +57494,26 @@
       ]
     },
     {
+      "clave": "funda tablet - targus click-in, para ipad 10,9'' (10ª gen), con soporte, negro",
+      "criterio": "titulo",
+      "titulo": "Funda tablet - Targus Click-In, Para iPad 10,9'' (10ª Gen), Con soporte, Negro",
+      "imagen_url": "https://i.ebayimg.com/images/g/~TEAAeSwZbpq6wYa/s-l300.webp",
+      "ofertas": [
+        {
+          "tienda": "mediamarktlloret",
+          "precio": 19.99,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/820314305265?itmmeta=01M7GG0ES64QDKX38NPJF3BD2X&hash=itembefe8af2f1:g:~TEAAeSwZbpq6wYa"
+        },
+        {
+          "tienda": "mediamarktsevillaairesur",
+          "precio": 26.0,
+          "moneda": "EUR",
+          "url": "https://www.ebay.es/itm/336423739212?itmmeta=01M169GBWCD0QCAG3YK5C02PV4&hash=item4e546adf4c:g:fQgAAeSwtuBphePK"
+        }
+      ]
+    },
+    {
       "clave": "nintendo switch tee time golf (con palos de golf) (código de descarga)",
       "criterio": "titulo",
       "titulo": "Nintendo Switch Tee Time Golf (con palos de golf) (Código de descarga)",
@@ -59108,26 +57874,6 @@
       ]
     },
     {
-      "clave": "ps5 ball x pit",
-      "criterio": "titulo",
-      "titulo": "PS5 BALL x PIT",
-      "imagen_url": "https://i.ebayimg.com/images/g/D0EAAeSwiZ9rCbd~/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 21.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336919869650?itmmeta=01M95Q3DRSRTGD6XX2YMF8PCVJ&hash=item4e71fd38d2:g:D0EAAeSwiZ9rCbd~"
-        },
-        {
-          "tienda": "mediamarktmalagaplazamayor",
-          "precio": 22.49,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318861820614?itmmeta=01M2RE86GW3KCYTBXQEM35B6Z3&hash=item4a3da542c6:g:DooAAeSw2lNqpYYS"
-        }
-      ]
-    },
-    {
       "clave": "ps4 dark souls trilogy",
       "criterio": "titulo",
       "titulo": "PS4 Dark Souls Trilogy",
@@ -59144,26 +57890,6 @@
           "precio": 29.49,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/318057013493?itmmeta=01M301S53ZKRWZJ2VBZABZ31W7&hash=item4a0dace0f5:g:BXMAAeSw3bJqThRB"
-        }
-      ]
-    },
-    {
-      "clave": "funda móvil - cellularline, apple iphone 16 pro, tpu, trasera, transparente",
-      "criterio": "titulo",
-      "titulo": "Funda móvil - CellularLine, Apple iPhone 16 PRO, TPU, Trasera, Transparente",
-      "imagen_url": "https://i.ebayimg.com/images/g/xGQAAeSwn19rKAeg/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 13.59,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952100549?itmmeta=01MASDBQKTTMSJ64BN94M9E31Q&hash=item4e73e906c5:g:xGQAAeSwn19rKAeg"
-        },
-        {
-          "tienda": "mediamarktlorca",
-          "precio": 19.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/317891616654?itmmeta=01M3504QQMSZGGE7MES0TNYX67&hash=item4a03d11f8e:g:NJcAAeSwem9plItm"
         }
       ]
     },
@@ -59688,26 +58414,6 @@
       ]
     },
     {
-      "clave": "cable de red - isy ipc-1015, cat-8, 5m, rj-45 a rj-45, 40 gbps, negro",
-      "criterio": "titulo",
-      "titulo": "Cable de red - ISY IPC-1015, Cat-8, 5m, RJ-45 a RJ-45, 40 Gbps, Negro",
-      "imagen_url": "https://i.ebayimg.com/images/g/y0YAAeSw8i9rKAiM/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 17.09,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952106334?itmmeta=01MARCCADTB87RG0B206W6MTYK&hash=item4e73e91d5e:g:y0YAAeSw8i9rKAiM"
-        },
-        {
-          "tienda": "mediamarktlorca",
-          "precio": 18.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318890874120?itmmeta=01M7Z0YQEP4J014P48RFS6ZTZF&hash=item4a3f609508:g:ZvgAAeSw2aZqrowg"
-        }
-      ]
-    },
-    {
       "clave": "batería recargable - microsoft xbox kit play and charge + cable usb-c®, para man",
       "criterio": "titulo",
       "titulo": "Batería recargable - Microsoft Xbox Kit Play and Charge + Cable USB-C®, Para Man",
@@ -59908,26 +58614,6 @@
       ]
     },
     {
-      "clave": "soporte microondas - scanpart 7300005510, universal, regulable, blanco",
-      "criterio": "titulo",
-      "titulo": "Soporte microondas - Scanpart 7300005510, Universal, Regulable, Blanco",
-      "imagen_url": "https://i.ebayimg.com/images/g/cjsAAeSwW2dqrowU/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktlorca",
-          "precio": 17.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318890873115?itmmeta=01M7Z0YSRSS9MM868RVW29HKT2&hash=item4a3f60911b:g:cjsAAeSwW2dqrowU"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 22.49,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952110374?itmmeta=01MASDBQKWX272SFYE6Q731YNM&hash=item4e73e92d26:g:wyUAAeSw0vlrKAk5"
-        }
-      ]
-    },
-    {
       "clave": "walkie talkie - midland xt50 pro, carga rápida, 85 canales (69 lpd + 16 pmr446)",
       "criterio": "titulo",
       "titulo": "Walkie Talkie - Midland XT50 Pro, Carga Rápida, 85 canales (69 LPD + 16 PMR446)",
@@ -59988,26 +58674,6 @@
       ]
     },
     {
-      "clave": "microondas - ok. omw 2024-3 w, 700 w, 5 niveles de potencia, 20 l, control mecán",
-      "criterio": "titulo",
-      "titulo": "Microondas - ok. OMW 2024-3 W, 700 W, 5 Niveles de Potencia, 20 l, Control Mecán",
-      "imagen_url": "https://i.ebayimg.com/images/g/6P0AAeSwVxVrKA5N/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 35.91,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952140837?itmmeta=01MASDBN6JJX5YY6AZJYDEXM9S&hash=item4e73e9a425:g:6P0AAeSwVxVrKA5N"
-        },
-        {
-          "tienda": "mediamarktfanmallorca",
-          "precio": 39.9,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/960157385088?itmmeta=01M89GBAEE4HXWYE44X0R01C5T&hash=itemdf8dd70180:g:LjAAAeSwENRq-ARA"
-        }
-      ]
-    },
-    {
       "clave": "freidora de aire - cecotec cecofry advance 9000 window, 2200 w, 9 l, doble cesta",
       "criterio": "titulo",
       "titulo": "Freidora de aire - Cecotec Cecofry Advance 9000 Window, 2200 W, 9 L, Doble Cesta",
@@ -60024,26 +58690,6 @@
           "precio": 65.0,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/820389152277?itmmeta=01M89GNZ56C8FXEN6PFYAH4AZM&hash=itembf03010615:g:ib4AAeSw-9xrBG3b"
-        }
-      ]
-    },
-    {
-      "clave": "portátil - asus chromebook plus cx15 cx1505cta-s70119, 15.6\" full-hd, intel® cor",
-      "criterio": "titulo",
-      "titulo": "Portátil - ASUS Chromebook Plus CX15 CX1505CTA-S70119, 15.6\" Full-HD, Intel® Cor",
-      "imagen_url": "https://i.ebayimg.com/images/g/wc4AAeSwgtRq4ftY/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktmalagaplazamayor",
-          "precio": 319.2,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/318072366485?itmmeta=01M8AJW9GHSE700Z4H757C9ZG1&hash=item4a0e972595:g:wc4AAeSwgtRq4ftY"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 386.1,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952140571?itmmeta=01MASDBN6J5B99BNQJWRCPJWNE&hash=item4e73e9a31b:g:7eMAAeSwiCJrKA5D"
         }
       ]
     },
@@ -60228,26 +58874,6 @@
       ]
     },
     {
-      "clave": "ps5 ea sports fc™ 26",
-      "criterio": "titulo",
-      "titulo": "PS5 EA Sports FC™ 26",
-      "imagen_url": "https://i.ebayimg.com/images/g/6jgAAeSwFVVrCa2t/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 22.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336919832227?itmmeta=01M95Q3DRRT2BR6CHGJH1TG1S0&hash=item4e71fca6a3:g:6jgAAeSwFVVrCa2t"
-        },
-        {
-          "tienda": "mediamarkthuelva",
-          "precio": 26.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/377679554793?itmmeta=01M93J7NMCYW21PBDJ3J17DX4W&hash=item57ef74a8e9:g:sOgAAeSw2Q9rCI~5"
-        }
-      ]
-    },
-    {
       "clave": "ps5 sonic x shadow generations",
       "criterio": "titulo",
       "titulo": "PS5 Sonic X Shadow Generations",
@@ -60388,26 +59014,6 @@
       ]
     },
     {
-      "clave": "centro de planchado - philips psg6022/20, 2400 w, depósito de 1,8 l, 6.5 bares,",
-      "criterio": "titulo",
-      "titulo": "Centro de planchado - Philips PSG6022/20, 2400 W, Depósito de 1,8 L, 6.5 bares,",
-      "imagen_url": "https://i.ebayimg.com/images/g/yoQAAeSwftRrKAjR/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 161.1,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952107255?itmmeta=01MASDBQM2DDS25CQE4QDVMK4T&hash=item4e73e920f7:g:yoQAAeSwftRrKAjR"
-        },
-        {
-          "tienda": "mediamarktcartagena",
-          "precio": 189.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/147677790829?itmmeta=01M9MDM8CHT2GG7W9QD9BNPWET&hash=item226248426d:g:exQAAeSwvnRq9fXG"
-        }
-      ]
-    },
-    {
       "clave": "correa deportiva - samsung sport band, reemplazo fácil, textura suave, talla s/m",
       "criterio": "titulo",
       "titulo": "Correa deportiva - Samsung Sport Band, Reemplazo Fácil, Textura suave, Talla S/M",
@@ -60464,46 +59070,6 @@
           "precio": 48.59,
           "moneda": "EUR",
           "url": "https://www.ebay.es/itm/336952132048?itmmeta=01MASDBJWQP4EVFABJXTPTM320&hash=item4e73e981d0:g:tw4AAeSwhfFrKAxz"
-        }
-      ]
-    },
-    {
-      "clave": "secador - babyliss air wand, alisador y styler, de cabello mojado a peinado perf",
-      "criterio": "titulo",
-      "titulo": "Secador - BaByliss Air Wand, Alisador y Styler, De cabello mojado a peinado perf",
-      "imagen_url": "https://i.ebayimg.com/images/g/tJsAAeSw3h9rMVm9/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalcala",
-          "precio": 71.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/138034745570?itmmeta=01MAWK0GKYPY364M7F6XBFFK4M&hash=item20238310e2:g:tJsAAeSw3h9rMVm9"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 71.99,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336952107113?itmmeta=01MASDBJWQDP5EJ955DSFBWW5Q&hash=item4e73e92069:g:VE0AAeSwckprKAjH"
-        }
-      ]
-    },
-    {
-      "clave": "ps5 marvel: lobezno",
-      "criterio": "titulo",
-      "titulo": "PS5 Marvel: Lobezno",
-      "imagen_url": "https://i.ebayimg.com/images/g/meEAAeSwbAFrMplY/s-l300.webp",
-      "ofertas": [
-        {
-          "tienda": "mediamarktalcala",
-          "precio": 53.0,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/138036742435?itmmeta=01MAYZG9JJ8X04CEN2A8WA477H&hash=item2023a18923:g:meEAAeSwbAFrMplY"
-        },
-        {
-          "tienda": "mediamarktcalafell",
-          "precio": 63.89,
-          "moneda": "EUR",
-          "url": "https://www.ebay.es/itm/336954031067?itmmeta=01MASDBQM519SWW81KFPM46XM7&hash=item4e74067bdb:g:BFkAAeSwykFrKX7m"
         }
       ]
     },
